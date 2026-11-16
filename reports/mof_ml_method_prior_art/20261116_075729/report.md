@@ -1,13 +1,13 @@
 # Literature Update
 
-- Generated: `2026-11-09T07:55:18`
+- Generated: `2026-11-16T07:57:29`
 - Profile: `mof_ml_method_prior_art`
-- Since: `2016-11-11`
-- Papers retained: `12`
+- Since: `2016-11-18`
+- Papers retained: `16`
 
 ## Overview
 
-Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` appears in 5 papers and `DFT` in 3. `Adsorption/separation` themes appear more often (7) than `catalysis` themes (2). `Interatomic-potential` or MLIP-style work appears in 3 papers and is a notable transfer path from COF-side methods to MOFs.
+Collected 16 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` appears in 8 papers and `DFT` in 3. `Adsorption/separation` themes appear more often (8) than `catalysis` themes (4). `Interatomic-potential` or MLIP-style work appears in 2 papers and is a notable transfer path from COF-side methods to MOFs.
 
 ## Innovation Patterns
 
@@ -29,18 +29,18 @@ Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` app
 
 ## Paper Briefs
 
-### 1. Mechanism‐Guided and Data‐Driven Design of COF/MOF Photocatalysts Toward H 2 O 2 Production
+### 1. Toward Computationally Guided ATRP for Energy Materials: An Evidence-Graded Parameter–Structure–Function Framework
 
-- Date: `2026-10-22`
-- Journal: Chemistry - A European Journal
-- Link: https://doi.org/10.1002/chem.71815
-- Tags: adsorption, catalysis, cof, crystal, dft, h2, high_throughput, ml, mof, oxide, review, water
-- Authors: Shu‐Ya Guo, Guo‐Hong Ning, Dan Li
-- Why it matters: This review summarizes recent advances in COF/MOF photocatalysts for H 2 O 2 production, focusing on density functional theory (DFT)‐based mechanistic insights, descriptor construction, and data‐driven catalyst discovery enabled by artificial intelligence (AI) and machine learning (ML).
-- Innovation: This review summarizes recent advances in COF/MOF photocatalysts for H 2 O 2 production, focusing on density functional theory (DFT)‐based mechanistic insights, descriptor construction, and data‐driven catalyst discovery enabled by artificial intelligence (AI) and machine learning (ML).
-- Likely limitations: Likely sensitive to training-set coverage and transferability across chemistries. Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics.
-- Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.
-- MOF relevance: Directly relevant to MOF work, but likely less novel for this transfer-focused profile.
+- Date: `2026-11-01`
+- Journal: Progress in Polymer Science
+- Link: https://doi.org/10.1016/j.progpolymsci.2026.102206
+- Tags: active_learning, catalyst_descriptor, dft, h2, md, ml, mof, polymer, review, uncertainty
+- Authors: Hailing Ma, Minghai Shen, Rushik Radadiya, Yao Tong, Yew Mun Hung
+- Why it matters: Cu-ATRP model, in which DFT descriptors were evaluated against experimentally derived activation free energies and reactivities using a nine-ligand training set and a nine-ligand held-out set (mean unsigned error, 1.1 kcal mol−1 across all 18 ligands; 17/18 predictions within ±2 kcal mol−1).
+- Innovation: Cu-ATRP model, in which DFT descriptors were evaluated against experimentally derived activation free energies and reactivities using a nine-ligand training set and a nine-ligand held-out set (mean unsigned error, 1.1 kcal mol−1 across all 18 ligands; 17/18 predictions within ±2 kcal mol−1).
+- Likely limitations: Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.
+- Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
+- MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
 
 ### 2. Defect engineering in metal-organic frameworks for enhanced hydrogen storage: Unlocking hidden active sites – A review
 
@@ -81,7 +81,20 @@ Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` app
 - Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response.
 - MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
 
-### 5. Achieving Accurate Prediction of Water Adsorption in Mildly Hydrophobic MOFs
+### 5. ZeoBench: A Benchmark for Self-Supervised Learning on 3D Zeolite Representations
+
+- Date: `2026-11-06`
+- Journal: arXiv (Cornell University)
+- Link: https://arxiv.org/abs/2611.09880
+- Tags: adsorption, catalysis, crystal, high_throughput, ml, mof, self_supervised, separation, transfer_learning, zeolite
+- Authors: Aaron Sun, Yachan Liu, Ping Yang, Peng Bai, Subhransu Maji
+- Why it matters: We present ZeoBench, a benchmark for self-supervised learning on dense 3D representations of all-silica zeolites, and evaluate the resulting features on six existing downstream adsorption-property prediction tasks, across a range of training set sizes.
+- Innovation: We present ZeoBench, a benchmark for self-supervised learning on dense 3D representations of all-silica zeolites, and evaluate the resulting features on six existing downstream adsorption-property prediction tasks, across a range of training set sizes.
+- Likely limitations: Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Likely sensitive to training-set coverage and transferability across chemistries.
+- Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Test humid or multicomponent conditions and connect material metrics to process-level targets.
+- MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
+
+### 6. Achieving Accurate Prediction of Water Adsorption in Mildly Hydrophobic MOFs
 
 - Date: `2026-11-04`
 - Journal: ChemRxiv
@@ -94,7 +107,7 @@ Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` app
 - Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets. Extend training to guest-loaded, distorted, and diffusion-transition configurations.
 - MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
 
-### 6. RepMOBO: Representation-Guided Multi-Objective Bayesian Optimization for Pareto-Optimal MOF Discovery
+### 7. RepMOBO: Representation-Guided Multi-Objective Bayesian Optimization for Pareto-Optimal MOF Discovery
 
 - Date: `2026-11-03`
 - Journal: Research Square
@@ -107,7 +120,7 @@ Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` app
 - Next step: Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Test humid or multicomponent conditions and connect material metrics to process-level targets.
 - MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
 
-### 7. Reliable methane storage screening and inverse design of metal organic frameworks under distribution shift
+### 8. Reliable methane storage screening and inverse design of metal organic frameworks under distribution shift
 
 - Date: `2026-10-31`
 - Journal: Discover Artificial Intelligence
@@ -118,19 +131,6 @@ Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` app
 - Innovation: We study the methane deliverable (working) capacity across a public database of 252,353 frameworks described by 14 geometric and 148 chemical descriptors, with uptake from grand canonical Monte Carlo simulation at 5.8 and 65 bar.
 - Likely limitations: Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
 - Next step: Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Test humid or multicomponent conditions and connect material metrics to process-level targets.
-- MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
-
-### 8. Mechanical versus thermal amorphization of ZIF-4: from local rearrangements to network disorder
-
-- Date: `2026-10-21`
-- Journal: ChemRxiv
-- Link: https://doi.org/10.26434/chemrxiv.15010773/v1
-- Tags: crystal, h2, interatomic_potential, md, mof, porous_material, separation
-- Authors: Léna Triestram, François‐Xavier Coudert
-- Why it matters: Focusing on the two main synthesis methods, which are melt-quenching and ball-milling, we use molecular dynamics simulations with a machine-learning interatomic potential to compare different glasses obtained from ZIF-4.
-- Innovation: Focusing on the two main synthesis methods, which are melt-quenching and ball-milling, we use molecular dynamics simulations with a machine-learning interatomic potential to compare different glasses obtained from ZIF-4.
-- Likely limitations: Abstract-level evidence is promising, but validation breadth is unclear without reading the full paper.
-- Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets. Extend training to guest-loaded, distorted, and diffusion-transition configurations.
 - MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
 
 ### 9. Identifying Hidden Trends in Complex Data to Design Best Metal-Organic-Framework Catalysts for Oxygen Evolution Reaction
@@ -146,7 +146,46 @@ Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` app
 - Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Add kinetics, explicit environment effects, and active-site reconstruction checks.
 - MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
 
-### 10. Physicochemical Prioritization of Hypothetical Metal–Organic Frameworks for Experimental Synthesis
+### 10. Predictive Life Cycle Assessment of Metal-Organic Frameworks
+
+- Date: `2026-11-11`
+- Journal: ChemRxiv
+- Link: https://doi.org/10.26434/chemrxiv.15011987/v1
+- Tags: catalysis, crystal, h2, high_throughput, mof, separation, water
+- Authors: Julian Nöhl, Johannes Schilling, Georges Mouchaham, Shaohan Chen, Farid Nouar
+- Why it matters: This work presents a predictive life cycle assessment framework for estimating the environmental impacts of MOF synthesis and disposal directly from structural information: the Life Cycle Environmental Assessment Predictor for MOFs (LEAP-MOF).
+- Innovation: This work presents a predictive life cycle assessment framework for estimating the environmental impacts of MOF synthesis and disposal directly from structural information: the Life Cycle Environmental Assessment Predictor for MOFs (LEAP-MOF).
+- Likely limitations: Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.
+- Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.
+- MOF relevance: Directly relevant to MOF work, but likely less novel for this transfer-focused profile.
+
+### 11. ChemSPAR: An auditable, chemistry-constrained framework for sparsifying periodic graphs of metal–organic frameworks
+
+- Date: `2026-11-07`
+- Journal: Computational Materials Science
+- Link: https://doi.org/10.1016/j.commatsci.2026.115225
+- Tags: crystal, gnn, h2, ml, mof
+- Authors: Mehrdad Jalali, Binh Vu, Swati Chandna, Mohammad H. Nadimi-Shahraki
+- Why it matters: Graph neural networks (GNNs) for metal–organic frameworks (MOFs) usually connect every atom pair within a cutoff, so most edges are not chemical bonds.
+- Innovation: Graph neural networks (GNNs) for metal–organic frameworks (MOFs) usually connect every atom pair within a cutoff, so most edges are not chemical bonds.
+- Likely limitations: Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.
+- Next step: Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Benchmark uncertainty and out-of-domain behavior before broad screening claims.
+- MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
+
+### 12. Molecular dynamics simulation of gas diffusion in metal-organic frameworks based on a classical force field and machine-learned interatomic potential
+
+- Date: `2026-11-07`
+- Journal: Microporous and Mesoporous Materials
+- Link: https://doi.org/10.1016/j.micromeso.2026.114447
+- Tags: force_field, interatomic_potential, md, mof
+- Authors: Shayan Jalalmanesh, S. Mehdi Vaez Allaei, Muhammad Sahimi
+- Why it matters: Molecular dynamics simulation of gas diffusion in metal-organic frameworks based on a classical force field and machine-learned interatomic potential
+- Innovation: Molecular dynamics simulation of gas diffusion in metal-organic frameworks based on a classical force field and machine-learned interatomic potential
+- Likely limitations: Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
+- Next step: Extend training to guest-loaded, distorted, and diffusion-transition configurations.
+- MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
+
+### 13. Physicochemical Prioritization of Hypothetical Metal–Organic Frameworks for Experimental Synthesis
 
 - Date: `2026-11-05`
 - Journal: ChemRxiv
@@ -159,7 +198,7 @@ Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` app
 - Next step: Validate the method on a broader material set and compare against experimental observables.
 - MOF relevance: Directly relevant to MOF work, but likely less novel for this transfer-focused profile.
 
-### 11. An auditable multi-agent forum for scientific workflows with a computational MOF case study
+### 14. An auditable multi-agent forum for scientific workflows with a computational MOF case study
 
 - Date: `2026-11-03`
 - Journal: Materials Today Communications
@@ -172,15 +211,28 @@ Collected 12 deduplicated papers for profile `mof_ml_method_prior_art`. `ML` app
 - Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
 - MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
 
-### 12. Molecular dynamics simulation of gas diffusion in metal-organic frameworks based on a classical force field and machine-learned interatomic potential
+### 15. Topology-Based Generation of Hypothetical Metal−Organic Frameworks through Single-Metal Nodes and Symmetry-Aware Linker Rotation
 
-- Date: `2026-11-01`
-- Journal: Microporous and Mesoporous Materials
-- Link: https://doi.org/10.1016/j.micromeso.2026.114447
-- Tags: force_field, interatomic_potential, md, mof
-- Authors: Shayan Jalalmanesh, S. Mehdi Vaez Allaei, Muhammad Sahimi
-- Why it matters: Molecular dynamics simulation of gas diffusion in metal-organic frameworks based on a classical force field and machine-learned interatomic potential
-- Innovation: Molecular dynamics simulation of gas diffusion in metal-organic frameworks based on a classical force field and machine-learned interatomic potential
+- Date: `2026-11-14`
+- Journal: Chemistry of Materials
+- Link: https://doi.org/10.1021/acs.chemmater.6c02674
+- Tags: co2, h2, high_throughput, mof, oxide, physics_informed, separation
+- Authors: Jungwoo Lee, Young-Hun Kim, Gunho Lee, Jihan Kim
+- Why it matters: Here, we present PORMAKE2, an upgraded topology-based hypothetical MOF generator designed to improve both access to small-pore structures and geometric fidelity.
+- Innovation: Here, we present PORMAKE2, an upgraded topology-based hypothetical MOF generator designed to improve both access to small-pore structures and geometric fidelity.
 - Likely limitations: Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
-- Next step: Extend training to guest-loaded, distorted, and diffusion-transition configurations.
+- Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets.
 - MOF relevance: Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.
+
+### 16. Property-Defining Feature Extraction in Porous Crystalline Materials Using Attention-Guided Cooperative Game Theory
+
+- Date: `2026-11-08`
+- Journal: Journal of Chemical Information and Modeling
+- Link: https://doi.org/10.1021/acs.jcim.6c02337
+- Tags: adsorption, catalysis, co2, crystal, h2, high_throughput, ml, mof, separation
+- Authors: Kwabena Koranteng Asiedu, Luke E. K. Achenie, Nana Yaw Asiedu
+- Why it matters: To help researchers identify these features rapidly and inform next generation design, we introduce the Explainable Crystal Transformer (ExCT); an attention-guided cooperative game-theoretic workflow for extracting property-defining structural features in porous crystalline materials by combining attention-based representation learning, Shapley-style attribution, and local surrogate-fidelity screening.
+- Innovation: To help researchers identify these features rapidly and inform next generation design, we introduce the Explainable Crystal Transformer (ExCT); an attention-guided cooperative game-theoretic workflow for extracting property-defining structural features in porous crystalline materials by combining attention-based representation learning, Shapley-style attribution, and local surrogate-fidelity screening.
+- Likely limitations: Likely sensitive to training-set coverage and transferability across chemistries. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
+- Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.
+- MOF relevance: Directly relevant to MOF work, but likely less novel for this transfer-focused profile.

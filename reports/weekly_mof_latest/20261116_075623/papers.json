@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Property-Defining Feature Extraction in Porous Crystalline Materials Using Attention-Guided Cooperative Game Theory",
+    "authors": [
+      "Kwabena Koranteng Asiedu",
+      "Luke E. K. Achenie",
+      "Nana Yaw Asiedu"
+    ],
+    "journal": "Journal of Chemical Information and Modeling",
+    "publication_date": "2026-11-08",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jcim.6c02337",
+    "url": "https://doi.org/10.1021/acs.jcim.6c02337",
+    "abstract": "Abstract Porous crystalline materials assembled from molecular building blocks offer vast potential across applications such as gas storage, separation, and catalysis, yet their structural tunability creates an expansive design space that demands the systematic identification of their property-defining features. To help researchers identify these features rapidly and inform next generation design, we introduce the Explainable Crystal Transformer (ExCT); an attention-guided cooperative game-theoretic workflow for extracting property-defining structural features in porous crystalline materials by combining attention-based representation learning, Shapley-style attribution, and local surrogate-fidelity screening. Designed for broader use across reticular frameworks, ExCT is demonstrated here with metal–organic frameworks (MOFs) as a representative case study of H2, CH4, and CO2 adsorption: cooperative game-theoretic attributions highlight chemically plausible local regions in selected hypothetical MOFs and qualitatively correspond to reported adsorption environments in experimentally studied cases, whereas attention identifies broader property-associated regions. Strict held-out surrogate-fidelity screening retains only a subset of high-fidelity explanations, more frequently for H2 than CH4 and less frequently for CO2.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225592424",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework interatomic potential molecular dynamics adsorption"
+    ],
+    "citation_count": 0,
+    "score": 9.911111111111111,
+    "tags": [
+      "adsorption",
+      "catalysis",
+      "co2",
+      "crystal",
+      "h2",
+      "high_throughput",
+      "ml",
+      "mof",
+      "separation"
+    ],
+    "takeaway": "To help researchers identify these features rapidly and inform next generation design, we introduce the Explainable Crystal Transformer (ExCT); an attention-guided cooperative game-theoretic workflow for extracting property-defining structural features in porous crystalline materials by combining attention-based representation learning, Shapley-style attribution, and local surrogate-fidelity screening.",
+    "innovation": "To help researchers identify these features rapidly and inform next generation design, we introduce the Explainable Crystal Transformer (ExCT); an attention-guided cooperative game-theoretic workflow for extracting property-defining structural features in porous crystalline materials by combining attention-based representation learning, Shapley-style attribution, and local surrogate-fidelity screening.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Directly relevant to MOF work, but likely less novel for this transfer-focused profile.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Topology-Based Generation of Hypothetical Metal−Organic Frameworks through Single-Metal Nodes and Symmetry-Aware Linker Rotation",
+    "authors": [
+      "Jungwoo Lee",
+      "Young-Hun Kim",
+      "Gunho Lee",
+      "Jihan Kim"
+    ],
+    "journal": "Chemistry of Materials",
+    "publication_date": "2026-11-14",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.chemmater.6c02674",
+    "url": "https://doi.org/10.1021/acs.chemmater.6c02674",
+    "abstract": "Abstract Topology-based hypothetical metal−organic framework (MOF) generators enable scalable exploration of chemical space beyond experimentally reported structures, but their accessible design space is constrained by the building blocks and assembly rules they encode. Here, we present PORMAKE2, an upgraded topology-based hypothetical MOF generator designed to improve both access to small-pore structures and geometric fidelity. PORMAKE2 introduces an expanded building-block library, including single-metal nodes, and implements symmetry-aware linker rotation for higher-fidelity framework assembly. These upgrades substantially expand the accessible small-pore MOF space and enable MOF designs that were inaccessible to earlier workflows, including ZIF-type and CALF-20-like structures with improved geometrical agreement. Carbon dioxide direct air capture (DAC) and xenon/krypton separation are included as case studies demonstrating that an improved framework-generation workflow can influence downstream screening outcomes. These results establish PORMAKE2 as a more expressive and chemically faithful front-end platform for hypothetical MOF generation.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7212033715",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework adsorption machine learning density functional theory",
+      "metal-organic framework catalysis machine learning density functional theory",
+      "metal-organic framework water adsorption diffusion machine learning"
+    ],
+    "citation_count": 0,
+    "score": 7.977777777777778,
+    "tags": [
+      "co2",
+      "h2",
+      "high_throughput",
+      "mof",
+      "oxide",
+      "physics_informed",
+      "separation"
+    ],
+    "takeaway": "Here, we present PORMAKE2, an upgraded topology-based hypothetical MOF generator designed to improve both access to small-pore structures and geometric fidelity.",
+    "innovation": "Here, we present PORMAKE2, an upgraded topology-based hypothetical MOF generator designed to improve both access to small-pore structures and geometric fidelity.",
+    "limitations": "Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  }
+]

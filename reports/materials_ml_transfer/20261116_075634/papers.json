@@ -1,0 +1,1301 @@
+[
+  {
+    "title": "End-to-End Learning from Experimental Data: Integrating the PC-SAFT Equation of State into Neural Networks Training for Improved Polymer Parameter Estimation",
+    "authors": [
+      "Hasan Ismaeel",
+      "Eleonora Ricci",
+      "Panagiotis Krokidas",
+      "Vassilis Gkatsis",
+      "George Giannakopoulos",
+      "Maria Grazia De Angelis"
+    ],
+    "journal": "ChemRxiv",
+    "publication_date": "2026-11-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.26434/chemrxiv.15011908/v2",
+    "url": "https://doi.org/10.26434/chemrxiv.15011908/v2",
+    "abstract": "Accurate and computationally efficient thermodynamic models are essential for the design, optimization, and operation of many (bio)chemical processes involving polymer solutions, blends, and membranes. In this work, we combine machine learning (ML) with the PC-SAFT equation of state (EoS) to predict the non-associating pure component parameters for polymers, enabling the rapid evaluation of the pressure–volume–temperature (PVT) behavior of polymer melts and rubbers. Using a dataset of more than 5,400 PVT measurements for 78 chemically diverse polymers, we systematically evaluate the effects of EoS integration in the training process, the molecular representation, neural network architecture, and transfer learning. A baseline approach trained on pre-fitted PC-SAFT parameters is compared with a physics-informed approach that embeds the EoS in the training loop, enabling end-to-end training directly on experimental PVT data. Performance is assessed using 6-fold cross-validation. For a feed-forward neural network (FNN) using extended-connectivity fingerprints (ECFPs), embedding the EoS reduces the average mean absolute percentage error (MAPE) from 8.67% to 5.57%. Replacing the FNN and ECFP representation with a graph neural network (GNN) using cyclic polymer graphs further reduces the average MAPE to 2.58%. Pre-training the models on PC-SAFT parameters for small molecules, followed by fine-tuning on polymer PVT data, yields additional improvements, reducing the average MAPE to 5.06% for the FNN and 2.15% for the GNN. These results demonstrate the benefits of combining an embedded EoS with geometric deep learning, and transfer learning for accurate polymer PVT predictions.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7225712592",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials generative model diffusion inverse design crystal structure",
+      "materials graph neural network equivariant representation learning crystal",
+      "physics-informed machine learning symbolic regression materials descriptors"
+    ],
+    "citation_count": 0,
+    "score": 16.133333333333333,
+    "tags": [
+      "gnn",
+      "h2",
+      "ml",
+      "physics_informed",
+      "polymer",
+      "self_supervised",
+      "transfer_learning"
+    ],
+    "takeaway": "Accurate and computationally efficient thermodynamic models are essential for the design, optimization, and operation of many (bio)chemical processes involving polymer solutions, blends, and membranes.",
+    "innovation": "Accurate and computationally efficient thermodynamic models are essential for the design, optimization, and operation of many (bio)chemical processes involving polymer solutions, blends, and membranes.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "Equivariant Interatomic Potentials without Tensor Products",
+    "authors": [
+      "Thiago Reschützegger",
+      "Sarp Aykent",
+      "Gabriel Jacob Perin",
+      "Bruno Henrique Nunes",
+      "Flaviu S. Cipcigan",
+      "Rodrigo Neumann Barros Ferreira",
+      "Mathias Steiner",
+      "Fabian L. Thiemann"
+    ],
+    "journal": "Journal of Chemical Theory and Computation",
+    "publication_date": "2026-11-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jctc.6c00712",
+    "url": "https://doi.org/10.1021/acs.jctc.6c00712",
+    "abstract": "Abstract Foundational machine-learned interatomic potentials have emerged as powerful tools for atomistic simulations, promising near first-principles accuracy across diverse chemical spaces at a fraction of the cost of quantum-mechanical calculations. However, the most accurate equivariant architectures rely on Clebsch–Gordan tensor products whose computational cost scales steeply with angular resolution, creating a trade-off between model expressiveness and inference speed that ultimately limits practical applications. Here we introduce Geodite, an equivariant message-passing architecture that replaces tensor products while incorporating physical priors to ensure smooth, well-behaved potential energy surfaces. Trained on the Materials Project trajectories dataset of inorganic crystals, Geodite-MP achieves accuracy competitive with leading methods on benchmarks for materials stability prediction, thermal conductivity, phonon-derived properties, and nanosecond-scale molecular dynamics, while running 3–5× faster than models performing similarly. By combining predictive accuracy, computational efficiency, and physicality, Geodite enables faster large-scale atomistic simulations and high-throughput screening that would otherwise be computationally prohibitive.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7125490151",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials graph neural network equivariant representation learning crystal"
+    ],
+    "citation_count": 3,
+    "score": 15.919627694453224,
+    "tags": [
+      "crystal",
+      "dft",
+      "equivariant_ml",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "md"
+    ],
+    "takeaway": "Here we introduce Geodite, an equivariant message-passing architecture that replaces tensor products while incorporating physical priors to ensure smooth, well-behaved potential energy surfaces.",
+    "innovation": "Here we introduce Geodite, an equivariant message-passing architecture that replaces tensor products while incorporating physical priors to ensure smooth, well-behaved potential energy surfaces.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Extend training to guest-loaded, distorted, and diffusion-transition configurations.",
+    "mof_relevance": "Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Benchmark the representation on periodic MOF graphs with explicit node/linker chemistry and pore topology."
+  },
+  {
+    "title": "Unveiling catalytic microenvironments: the convergence of conventional computations and machine learning paradigms",
+    "authors": [
+      "Xiansheng Yu",
+      "Letian Chen",
+      "Xu Hu",
+      "Fengjuan Chen",
+      "Xu Zhang",
+      "Zhen Zhou"
+    ],
+    "journal": "AI Agent",
+    "publication_date": "2026-11-06",
+    "year": 2026,
+    "doi": "https://doi.org/10.20517/aiagent.2026.24",
+    "url": "https://doi.org/10.20517/aiagent.2026.24",
+    "abstract": "Electrocatalysis is central to energy conversion and chemical transformations needed for carbon neutrality. Yet static structural models remain common for rationalizing catalytic performance, despite growing evidence that activity depends on dynamic active-site microenvironments. In this Review, we synthesize recent advances from three connected perspectives. First, we examine structural regulation strategies, including defect engineering, coordination engineering, crystal-facet control and heterointerface construction. These approaches tune local coordination environments, electronic structures and intermediate adsorption, thereby lowering reaction barriers and reshaping catalytic pathways. Second, we highlight grand-canonical density functional theory, constant-potential molecular dynamics and explicit interfacial simulations. These methods show how applied potential, electrolyte composition, solvation structure and surface reconstruction jointly determine operando active-site configurations. They further suggest that true active sites often arise as potential-stabilized, dynamically reconstructed states rather than idealized as-prepared structures. Third, interpretable machine learning and symbolic regression are emerging as tools for identifying physically meaningful descriptors that connect local structural and electronic microenvironments with catalytic activity. In parallel, neural network potentials extend atomistic simulations to the spatial and temporal scales needed to resolve evolving interfacial microenvironments. Large language models, AI agents and automated laboratories further create opportunities to integrate heterogeneous mechanistic knowledge with simulations and experimental feedback. By linking rational structural design, operando analysis and data-driven automation, these advances are moving electrocatalysis beyond empirical trial-and-error toward microenvironment-informed, mechanism-guided discovery under realistic reaction conditions.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225395733",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "physics-informed machine learning symbolic regression materials descriptors"
+    ],
+    "citation_count": 0,
+    "score": 15.78888888888889,
+    "tags": [
+      "adsorption",
+      "battery",
+      "catalysis",
+      "crystal",
+      "dft",
+      "electrocatalysis",
+      "electrolyte",
+      "foundation_model",
+      "h2",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "review",
+      "symbolic_regression"
+    ],
+    "takeaway": "Third, interpretable machine learning and symbolic regression are emerging as tools for identifying physically meaningful descriptors that connect local structural and electronic microenvironments with catalytic activity.",
+    "innovation": "Third, interpretable machine learning and symbolic regression are emerging as tools for identifying physically meaningful descriptors that connect local structural and electronic microenvironments with catalytic activity.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Generative inverse estimation of 3D atomic coordination from near-edge spectra via equivariant diffusion models",
+    "authors": [
+      "Ren Okubo",
+      "Yu Fujikata",
+      "Izumi Takahara",
+      "Teruyasu Mizoguchi"
+    ],
+    "journal": "npj Computational Materials",
+    "publication_date": "2026-11-12",
+    "year": 2026,
+    "doi": "https://doi.org/10.1038/s41524-026-02384-4",
+    "url": "https://doi.org/10.1038/s41524-026-02384-4",
+    "abstract": "Abstract Extracting 3D atomic coordinates from spectroscopic data is a longstanding inverse problem. We present an equivariant diffusion model that generates the distribution of site-specific 3D structures directly from near-edge spectra (ELNES/XANES). Trained on Si–O crystals, the model achieves radial accuracy comparable to Extended X-ray Absorption Fine Structure (EXAFS) (bond-distance MAE ~ 0.04 Å) but with superior coordination number precision (errors < 2.0% vs. EXAFS ~ 20%). Crucially, it reconstructs full 3D geometries including bond angles, overcoming the limitations of 1D radial distribution analysis. The model shows encouraging, composition-dependent transferability to amorphous systems despite being trained exclusively on crystalline lattices. Application to experimental O K -edge spectra from α -quartz, cristobalite and stishovite demonstrates feasibility for experimental spectra. This generative approach goes beyond conventional template matching, which retrieves structures from predefined references, by enabling the exploration of candidate 3D structures within a learned structural space and providing a step toward automated, quantitative, 3D local-structure inference from spectroscopic data.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7130537381",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "machine learned interatomic potential active learning materials molecular dynamics",
+      "materials generative model diffusion inverse design crystal structure",
+      "materials graph neural network equivariant representation learning crystal"
+    ],
+    "citation_count": 1,
+    "score": 15.7487027361155,
+    "tags": [
+      "crystal",
+      "equivariant_ml",
+      "generative_model",
+      "md",
+      "priority_journal"
+    ],
+    "takeaway": "We present an equivariant diffusion model that generates the distribution of site-specific 3D structures directly from near-edge spectra (ELNES/XANES).",
+    "innovation": "We present an equivariant diffusion model that generates the distribution of site-specific 3D structures directly from near-edge spectra (ELNES/XANES).",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Adapt the generator to MOF topology, linker-node compatibility, charge balance, and synthesizability constraints."
+  },
+  {
+    "title": "Toward Computationally Guided ATRP for Energy Materials: An Evidence-Graded Parameter–Structure–Function Framework",
+    "authors": [
+      "Hailing Ma",
+      "Minghai Shen",
+      "Rushik Radadiya",
+      "Yao Tong",
+      "Yew Mun Hung",
+      "Dashuai Wang",
+      "Xin Wang",
+      "Krzysztof Aleksander Matyjaszewski"
+    ],
+    "journal": "Progress in Polymer Science",
+    "publication_date": "2026-11-01",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.progpolymsci.2026.102206",
+    "url": "https://doi.org/10.1016/j.progpolymsci.2026.102206",
+    "abstract": "Atom transfer radical polymerization (ATRP) offers a chemically and externally addressable parameter space for preparing polymeric energy materials, but the extent to which computation has prospectively guided ATRP decisions remains limited. This review organizes the literature using an ATRP-specific parameter–structure–function ( P − − S − − F ) evidence chain. Density functional theory, molecular and coarse-grained molecular dynamics, microkinetic modeling, kinetic Monte Carlo simulation, machine learning, and Bayesian optimization are compared in terms of accessible scales, outputs, validation requirements, uncertainty, and cost. Evidence is graded as demonstrated at an explicitly stated endpoint, partial or post hoc, or prospective. The strongest quantitative example considered is the Fang et al. Cu-ATRP model, in which DFT descriptors were evaluated against experimentally derived activation free energies and reactivities using a nine-ligand training set and a nine-ligand held-out set (mean unsigned error, 1.1 kcal mol−1 across all 18 ligands; 17/18 predictions within ±2 kcal mol−1). This constitutes held-out reaction-level validation, not prospective selection of an energy material or demonstration of device improvement. Photo-ATRP, surface-initiated ATRP, MOF-supported, interfacial-brush, and flow examples are therefore treated as partial evidence or transfer precedents where the computation-to-experiment decision sequence is incomplete. We further propose, rather than validate, a minimum-information reporting schema, topology-aware representations, and sustainability descriptors for future closed-loop studies. No reported study yet provides calibrated uncertainty propagation from electronic descriptors through ATRP kinetics and polymer structure to energy-device performance. The framework identifies the measurements, matched baselines, and external validation needed to close this gap.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225877191",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "battery catalyst perovskite oxide polymer machine learning transferable model"
+    ],
+    "citation_count": 0,
+    "score": 15.733333333333333,
+    "tags": [
+      "active_learning",
+      "catalyst_descriptor",
+      "dft",
+      "h2",
+      "md",
+      "ml",
+      "mof",
+      "polymer",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "Cu-ATRP model, in which DFT descriptors were evaluated against experimentally derived activation free energies and reactivities using a nine-ligand training set and a nine-ligand held-out set (mean unsigned error, 1.1 kcal mol−1 across all 18 ligands; 17/18 predictions within ±2 kcal mol−1).",
+    "innovation": "Cu-ATRP model, in which DFT descriptors were evaluated against experimentally derived activation free energies and reactivities using a nine-ligand training set and a nine-ligand held-out set (mean unsigned error, 1.1 kcal mol−1 across all 18 ligands; 17/18 predictions within ±2 kcal mol−1).",
+    "limitations": "Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Modeling the inner electric double layer using short-range machine learning potentials: A critical assessment",
+    "authors": [
+      "Lucas B. T. de Kam",
+      "Jiaxin Zhu",
+      "Ankit Mathanker",
+      "Katharina Doblhoff-Dier",
+      "Nitish Govindarajan"
+    ],
+    "journal": "The Journal of Chemical Physics",
+    "publication_date": "2026-11-11",
+    "year": 2026,
+    "doi": "https://doi.org/10.1063/5.0359674",
+    "url": "https://doi.org/10.1063/5.0359674",
+    "abstract": "Atomistic simulations of electrochemical interfaces typically require large system sizes and long simulation times to obtain reliable thermodynamic properties. In this context, machine learning interatomic potentials (MLIPs) allow for computationally efficient sampling compared to density functional theory-based molecular dynamics simulations. Although conventional short-range MLIPs are recognized as inadequate for modeling the (potentially nanometer-wide) diffuse layer, they may still be capable of describing the inner electric double layer that is relevant for electrochemical reactions. Here, we evaluate the performance of common (short-ranged) MLIP architectures [the deep potential DP, the (graph) atomic cluster expansion-based models GRACE and MACE, and the pre-trained eSEN-OC25] for charged Au/electrolyte interfaces. In the evaluation, we focus on the effect of message passing and on the potentially adverse effect of data interference when training for a broad range of surface charges. Our results suggest that both local and message-passing models are able to reliably learn the interfacial structure when training on a single charge state. However, when trained on datasets that span multiple charge states, the MLIPs tested yield inconsistent predictions of interfacial water orientation and ion distributions. This behavior can be traced to the MLIPs being \"blind\" to the actual surface charge. Message-passing models show somewhat greater robustness to mixed-charge training data, likely due to their larger receptive field, but are still prone to artifacts and errors in the description of the interfacial structure. Overall, our results provide practical guidance on the expected accuracy and cross-charge-state transferability of short-ranged MLIPs for the description of the inner layer of electrode/electrolyte interfaces that will be relevant to their use in computational electrocatalysis.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7131879110",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "machine learned interatomic potential active learning materials molecular dynamics"
+    ],
+    "citation_count": 4,
+    "score": 15.453882356878545,
+    "tags": [
+      "battery",
+      "catalysis",
+      "dft",
+      "electrocatalysis",
+      "electrolyte",
+      "equivariant_ml",
+      "gnn",
+      "h2",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "water"
+    ],
+    "takeaway": "Atomistic simulations of electrochemical interfaces typically require large system sizes and long simulation times to obtain reliable thermodynamic properties.",
+    "innovation": "Atomistic simulations of electrochemical interfaces typically require large system sizes and long simulation times to obtain reliable thermodynamic properties.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Data-Driven Design and Optimization of TPMS Structures: A Critical Review of Deep Learning, Inverse Design, and Multiscale Engineering Applications",
+    "authors": [
+      "Suriya Babu",
+      "Gopalakrishnan Thangavel",
+      "Abhishek Agarwal"
+    ],
+    "journal": "ACS Applied Engineering Materials",
+    "publication_date": "2026-11-11",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acsaenm.6c01418",
+    "url": "https://doi.org/10.1021/acsaenm.6c01418",
+    "abstract": "Abstract Triply periodic minimal surface (TPMS) structures provide a compact geometric platform for tailoring mechanical, thermal−hydraulic, transport, and energy absorption behaviors, but their coupled design space makes repeated numerical evaluation expensive, particularly for functionally graded and multiscale structures. Data-driven methods have therefore been increasingly used to approximate structure−property relationships and accelerate design exploration. This review critically examines how machine learning and deep learning are being used for TPMS design, with an emphasis on forward property prediction, inverse and generative design, surrogate-assisted optimization, and multiscale topology optimization. Studies from a documented search were classified by the role, demonstrated architecture, and reported validation level. Rather than treating model accuracy as the primary measure of progress, the review compares the reported approaches in terms of training-data requirements, extrapolation behavior, computational savings, design variables, physical constraints, manufacturability, and validation against high-fidelity simulation or experiment, and it separates results obtained on TPMS structures from methods transferred from strut, shell, spinodoid, and other architectures. Most TPMS models are tested on random splits within the sampled design space; few test extrapolation, and where this has been done, failure-related quantities degraded more than elastic properties. In the examples examined, the largest reported gains coincide with functionally graded designs and expanded spatial design freedom, but no study separates the contributions of geometry, search algorithm, and learning model under controlled conditions. Common limitations are the lack of shared benchmark problems, inconsistent simulation and homogenization assumptions, limited treatment of manufacturing variability, uncalibrated uncertainty estimates, and insufficient comparison with classical optimization under equivalent computational budgets. The review therefore positions data-driven methods as acceleration and design-exploration tools rather than replacements for physics-based analysis and established optimization methods, and it proposes a design workflow with explicit rules for accepting a prediction, requesting a high-fidelity evaluation, and accounting for manufacturing deviations.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225809447",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials generative model diffusion inverse design crystal structure",
+      "materials graph neural network equivariant representation learning crystal",
+      "physics-informed machine learning symbolic regression materials descriptors"
+    ],
+    "citation_count": 0,
+    "score": 15.344444444444445,
+    "tags": [
+      "force_field",
+      "generative_model",
+      "h2",
+      "high_throughput",
+      "ml",
+      "physics_informed",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "Abstract Triply periodic minimal surface (TPMS) structures provide a compact geometric platform for tailoring mechanical, thermal−hydraulic, transport, and energy absorption behaviors, but their coupled design space makes repeated numerical evaluation expensive, particularly for functionally graded and multiscale structures.",
+    "innovation": "Abstract Triply periodic minimal surface (TPMS) structures provide a compact geometric platform for tailoring mechanical, thermal−hydraulic, transport, and energy absorption behaviors, but their coupled design space makes repeated numerical evaluation expensive, particularly for functionally graded and multiscale structures.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Adapt the generator to MOF topology, linker-node compatibility, charge balance, and synthesizability constraints."
+  },
+  {
+    "title": "Governed Hybrid Agency: A Critical Evidence Map of Cognitive Architectures for Foundation-Model Agents",
+    "authors": [
+      "Darius Sabaliauskas",
+      "Aistė Diržytė"
+    ],
+    "journal": "Journal of Artificial Intelligence Research",
+    "publication_date": "2026-11-13",
+    "year": 2026,
+    "doi": "https://doi.org/10.1613/jair.1.23727",
+    "url": "https://doi.org/10.1613/jair.1.23727",
+    "abstract": "Background. Cognitive architectures specify the persistent memories, representations, learning processes, and control loops that allow an artificial agent to remain coherent across tasks and time. Foundation models provide broad generative competence, but do not by themselves ensure grounded action, reliable long-horizon memory, calibrated uncertainty, execution monitoring, or accountable learning. Objectives. This critical integrative review examines how cognitive-architecture principles are being used to govern foundation-model agents. Taking the last comprehensive pre-foundation-model survey of cognitive architectures (Kotseruba & Tsotsos, first published online in 2018) as its historical baseline, it maps developments across twelve ability channels, identifies recurring integration patterns, and derives testable design and evaluation requirements. Methods. We combined a historical-theoretical synthesis with a focused, PRISMA-informed evidence map of English-language records indexed in Scopus and the Web of Science Core Collection, searched in July 2026 over the 2018–2026 window. Queries required terms for cognitive architectures or architecture-level cognitive systems, foundation or generative models, and governance-relevant mechanisms. The searches identified 1,173 records; after deduplication, rule-based filtering, and LLMassisted title-and-abstract assessment, 119 works were retained and examined in full text. Because the 660 candidate records were not all independently human-rescreened, the corpus is interpreted as a reproducible focused evidence map rather than an exhaustive systematic review. Results. All included works were published or available online in 2023–2026. Five recurring integration patterns were identified: foundation models used for knowledge or generative memory, language or multimodal interfaces, heuristic proposal or planning, rule or model bootstrapping, and bidirectional neuro-symbolic coupling. Across these patterns, a recurring design principle is to place foundation models inside persistent control loops that provide explicit state, provenanceaware memory, verification, metacognitive arbitration, execution monitoring, and recovery. Evaluation remains uneven, particularly for calibration, retention, transfer, long-horizon robustness, disturbance recovery, and reproducibility. Conclusions. We propose governed hybrid agency, an Architectural Governance Stack, typed interface contracts, and a risk-based evaluation scorecard. These are integrative, falsifiable comparison targets rather than a validated universal architecture, and their value should be tested through matched ablations, intervention-sensitive evaluation, and cross-domain replication. A worked example instantiates the framework as a modular requirements-engineering reasoning architecture.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225983351",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "self-supervised transfer learning materials property prediction small data"
+    ],
+    "citation_count": 0,
+    "score": 15.166666666666668,
+    "tags": [
+      "foundation_model",
+      "generative_model",
+      "h2",
+      "multimodal",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "Background.",
+    "innovation": "Background.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response.",
+    "mof_relevance": "Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Adapt the generator to MOF topology, linker-node compatibility, charge balance, and synthesizability constraints."
+  },
+  {
+    "title": "Digital twins for intelligent intersections: A literature review",
+    "authors": [
+      "Alben Rome Bagabaldo",
+      "Jürgen Hackl"
+    ],
+    "journal": "Transportation Research Interdisciplinary Perspectives",
+    "publication_date": "2026-11-13",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.trip.2026.102352",
+    "url": "https://doi.org/10.1016/j.trip.2026.102352",
+    "abstract": "Digital twins (DTs) are increasingly proposed as a pathway toward safer, more adaptive, and more efficient intersection management, yet the literature remains conceptually uneven and methodologically fragmented. This review critically synthesizes 99 studies on DTs and closely related DT-enabling systems for intelligent intersections through five analytical dimensions, namely (i) Architectures and Integration Frameworks, (ii) Data Pipelines and Simulation Fidelity, (iii) Artificial Intelligence and Machine Learning (AI/ML) for Twin-Enabled Traffic Control, (iv) Human-Centered Safety, Vulnerable Road Users (VRUs), and Ethics, and (v) Scaling, Orchestration, and Network Integration. The review adopts a human-curated, multi-source screening and synthesis process in which large language models (LLMs) are used as bounded support tools for note taking, early screening, and draft synthesis, while all final interpretations, categorizations, and claims are validated against the source texts. Beyond summarizing recent work, the paper explicitly distinguishes digital models, digital shadows, and twin-complete systems, showing that many self-labeled transportation “digital twins” exhibit characteristics more consistent with digital shadows or advanced simulators, with only a smaller subset demonstrating operationally coupled twin functionality. The synthesis highlights major advances in modular architectures, multimodal sensing, co-simulation, reinforcement learning, and edge-to-cloud deployment, while also identifying persistent gaps in bidirectional synchronization, validation under real-world uncertainty, VRU-centered design, interoperability, governance, and large-scale deployment. The paper concludes with a sharper research agenda for moving DTs for intelligent intersections from promising prototypes toward operational, trustworthy, and human-centered urban systems.",
+    "type": "article",
+    "source_id": "https://openalex.org/W4414976416",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "self-supervised transfer learning materials property prediction small data"
+    ],
+    "citation_count": 4,
+    "score": 14.976104579100767,
+    "tags": [
+      "foundation_model",
+      "high_throughput",
+      "ml",
+      "multimodal",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "Digital twins (DTs) are increasingly proposed as a pathway toward safer, more adaptive, and more efficient intersection management, yet the literature remains conceptually uneven and methodologically fragmented.",
+    "innovation": "Digital twins (DTs) are increasingly proposed as a pathway toward safer, more adaptive, and more efficient intersection management, yet the literature remains conceptually uneven and methodologically fragmented.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "MatBind: a shared embedding space for multimodal materials characterization",
+    "authors": [
+      "L Yang",
+      "A Chandran",
+      "Jona Östreicher",
+      "Evgenii Sovetkin",
+      "Adrian Mirza",
+      "Sébastien Bompas",
+      "Bashir Kazimi",
+      "Pascal Friederich",
+      "Stefan Kesselheim",
+      "Kevin Maik Jablonka",
+      "Stefan Sandfeld"
+    ],
+    "journal": "npj Computational Materials",
+    "publication_date": "2026-11-14",
+    "year": 2026,
+    "doi": "https://doi.org/10.1038/s41524-026-02382-6",
+    "url": "https://doi.org/10.1038/s41524-026-02382-6",
+    "abstract": "Abstract Fully characterizing a crystalline material requires integrating heterogeneous data sources—atomic structures, diffraction patterns, electronic density of states, and natural language—each of which captures a different facet of the same physical object. In practice, however, these modalities are stored and analyzed in isolation, making it difficult to relate or query materials across representational boundaries. We present MatBind , a contrastive learning framework that aligns four material modalities—crystal structure, powder X-ray diffraction (pXRD) simulated from structures, density of states (DOS), and text—into a unified embedding space using crystal structure as the central physical anchor. The framework induces alignment between modalities never explicitly paired during training, enabling emergent zero-shot cross-modal retrieval as a direct consequence of the shared representation. The learned embedding space organizes materials according to physically meaningful properties without explicit supervision, and retrieval performance improves systematically when modalities are combined at query time. These results demonstrate that treating heterogeneous materials data as complementary projections of a single physical reality, rather than as isolated data sources, is not a practical choice but is consistent with the underlying physics.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7167928097",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials machine learning foundation model crystal property prediction"
+    ],
+    "citation_count": 3,
+    "score": 14.464072138897668,
+    "tags": [
+      "crystal",
+      "h2",
+      "multimodal",
+      "priority_journal",
+      "self_supervised",
+      "separation"
+    ],
+    "takeaway": "We present MatBind , a contrastive learning framework that aligns four material modalities—crystal structure, powder X-ray diffraction (pXRD) simulated from structures, density of states (DOS), and text—into a unified embedding space using crystal structure as the central physical anchor.",
+    "innovation": "We present MatBind , a contrastive learning framework that aligns four material modalities—crystal structure, powder X-ray diffraction (pXRD) simulated from structures, density of states (DOS), and text—into a unified embedding space using crystal structure as the central physical anchor.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery",
+    "authors": [
+      "Klemens Flöge",
+      "Simon Bing",
+      "Léo Grinsztajn",
+      "Eliott Kalfon",
+      "Lennart Purucker",
+      "Noah Hollmann",
+      "Frank Hutter"
+    ],
+    "journal": "arXiv (Cornell University)",
+    "publication_date": "2026-11-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.12491",
+    "url": "https://arxiv.org/abs/2611.12491",
+    "abstract": "Bayesian optimization is widely used in active learning loops for materials science. Gaussian processes serve as the de-facto surrogate model family, but require task-dependent kernel choices and can lack the modeling capacity for complex relationships. Tabular foundation models (TFMs) have recently emerged as the state-of-the-art for predictive tasks on structured data, without requiring bespoke kernels or hyperparameter tuning. We evaluate two TFMs, TabPFN and TabICL, as out-of-the-box surrogate models on two standard materials science benchmarks, comparing against a large field of baselines encompassing Gaussian processes, random forests, and CatBoost. Our findings indicate that TFMs are highly competitive surrogate models across the two benchmarks, without task-specific training for active learning or GP kernel selection. Our results motivate developing TFMs further as surrogates for active learning in materials discovery.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7225738061",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials discovery Bayesian optimization active learning autonomous laboratory"
+    ],
+    "citation_count": 0,
+    "score": 14.322222222222223,
+    "tags": [
+      "active_learning",
+      "foundation_model",
+      "h2",
+      "high_throughput",
+      "ml",
+      "surrogate_model"
+    ],
+    "takeaway": "Bayesian optimization is widely used in active learning loops for materials science.",
+    "innovation": "Bayesian optimization is widely used in active learning loops for materials science.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "Next-generation process monitoring and control for metal additive manufacturing: toward a physics-informed digital twin framework",
+    "authors": [
+      "Kunpeng Zhu",
+      "Yangkun Mao",
+      "Qi Zhou",
+      "Jiawei Yan",
+      "Jiangge Deng",
+      "Qisheng Wang",
+      "Meng Cheng",
+      "Ying-Hsi Jerry Fuh",
+      "Qing-Guo Wang",
+      "Xin Lin"
+    ],
+    "journal": "Virtual and Physical Prototyping",
+    "publication_date": "2026-11-06",
+    "year": 2026,
+    "doi": "https://doi.org/10.1080/17452759.2026.2751873",
+    "url": "https://doi.org/10.1080/17452759.2026.2751873",
+    "abstract": "Metal additive manufacturing (MAM) enables fabrication of geometrically complex components but faces process-induced defects that undermine quality consistency. The digital twin (DT) paradigm, a synchronised virtual counterpart of the physical process, offers a powerful framework for intelligent closed-loop quality assurance. However, MAM-DT’s full potential is limited by the divide between its two foundational modelling approaches: physics-based models offer accuracy but are computationally prohibitive for real-time use, while data-driven models are fast yet require extensive data and lack physical interpretability. Physics-informed machine learning (PIML) emerges as the pivotal technology for their fusion. This review first elaborates a four-layer MAM-DT system architecture. It then critically examines the virtual twin’s two pillars: accelerated physics-based and surrogate modelling, and data-driven in-situ monitoring and control, highlighting their limitations. The core contribution is a systematic taxonomy and analysis of PIML methodologies, categorised as Physics-Augmented Data, Physics-Constrained Learning, and Physics-Guided Architecture, which serve as the core fusion engine for MAM-DT. Their principles, applications in MAM, and roles in enhancing generalizability, data efficiency, and physical plausibility are detailed. Finally, the paper concludes with a critical discussion of current challenges and future research directions, outlining a path toward autonomous, self-optimizing, trustworthy intelligent manufacturing systems.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225403737",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "physics-informed machine learning symbolic regression materials descriptors"
+    ],
+    "citation_count": 0,
+    "score": 14.28888888888889,
+    "tags": [
+      "active_learning",
+      "ml",
+      "physics_informed",
+      "review",
+      "surrogate_model"
+    ],
+    "takeaway": "Metal additive manufacturing (MAM) enables fabrication of geometrically complex components but faces process-induced defects that undermine quality consistency.",
+    "innovation": "Metal additive manufacturing (MAM) enables fabrication of geometrically complex components but faces process-induced defects that undermine quality consistency.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  },
+  {
+    "title": "Transferable Machine Learning of Electronic Hamiltonians with Superposition-of-Atomic-Potentials Features",
+    "authors": [
+      "Chaoqun Zhang",
+      "Christian Venturella",
+      "Enzhi Chen",
+      "Tianyu Zhu"
+    ],
+    "journal": "Journal of Chemical Theory and Computation",
+    "publication_date": "2026-11-11",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jctc.6c01477",
+    "url": "https://doi.org/10.1021/acs.jctc.6c01477",
+    "abstract": "Abstract Machine learning of electronic Hamiltonians offers a unified route to electronic wave functions and physical observables. We introduce a Hamiltonian learning framework built on electronic features derived from the superposition-of-atomic-potentials (SAP) approximation, an efficient self-consistent-field initial guess that captures essential electron–electron screening. SAP quantities define a symmetry-adapted intrinsic atomic orbital learning basis and provide physics-informed inputs to an orbital-based graph neural network that predicts converged Kohn–Sham Fock matrices. To extend the approach to larger basis sets, we further develop a downfolding scheme that predicts large-basis electronic structure from minimal-basis features. On the QM9 data set, the model accurately reproduces frontier and core orbital energies, dipole moments, and the full density of states. For organic charge-transport materials, it yields accurate intermolecular transfer integrals for benzene, tetracyanoquinodimethane (TCNQ), and tetrathiafulvalene (TTF) dimers. The model also generalizes to unseen substituted-benzene heterodimers, with a mean absolute error of 4.8 meV. These results establish SAP-based Hamiltonian learning as a transferable and scalable tool for high-throughput electronic-structure prediction.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7164302485",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials graph neural network equivariant representation learning crystal"
+    ],
+    "citation_count": 1,
+    "score": 14.23759162500439,
+    "tags": [
+      "gnn",
+      "h2",
+      "high_throughput",
+      "ml",
+      "physics_informed",
+      "separation"
+    ],
+    "takeaway": "We introduce a Hamiltonian learning framework built on electronic features derived from the superposition-of-atomic-potentials (SAP) approximation, an efficient self-consistent-field initial guess that captures essential electron–electron screening.",
+    "innovation": "We introduce a Hamiltonian learning framework built on electronic features derived from the superposition-of-atomic-potentials (SAP) approximation, an efficient self-consistent-field initial guess that captures essential electron–electron screening.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Benchmark the representation on periodic MOF graphs with explicit node/linker chemistry and pore topology."
+  },
+  {
+    "title": "Agentic AI for intelligent battery management systems: From diagnosis to autonomous control",
+    "authors": [
+      "Hamidreza Namazi",
+      "Neha Sharma",
+      "Michal Schmirler",
+      "Mohamad Fani Sulaima"
+    ],
+    "journal": "Journal of Power Sources",
+    "publication_date": "2026-11-11",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.jpowsour.2026.241947",
+    "url": "https://doi.org/10.1016/j.jpowsour.2026.241947",
+    "abstract": "Battery management systems (BMSs) are evolving from threshold-based supervisory units and isolated predictive modules toward intelligent, closed-loop decision architectures capable of diagnosis, prognosis, optimization, and autonomous control. This review examines how agentic artificial intelligence extends conventional AI-enabled BMS research by integrating state awareness, risk-informed reasoning, goal-driven planning, and safety-constrained action across cell-, pack-, and system-level operations. Rather than merely cataloguing prior studies, the review compares major groups of works spanning data-driven state estimation, degradation modeling, reinforcement learning-based control, hybrid physics-informed methods, digital twins, and emerging multi-agent strategies, highlighting their respective strengths, operational assumptions, scalability limits, interpretability, and deployment readiness. The analysis shows that prediction-oriented approaches remain dominant, while comparatively fewer studies achieve robust closed-loop autonomy under uncertainty, aging, thermal coupling, and heterogeneous usage conditions. To address this gap, the paper proposes the Agentic Battery Management Stack (A-BMS), a six-layer framework linking multimodal sensing, health inference, predictive risk assessment, decision intelligence, autonomous control execution, and human oversight. The review concludes by identifying key barriers and research priorities for trustworthy, adaptive, and certifiable autonomous battery management.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225779310",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials discovery Bayesian optimization active learning autonomous laboratory"
+    ],
+    "citation_count": 0,
+    "score": 14.144444444444446,
+    "tags": [
+      "active_learning",
+      "battery",
+      "h2",
+      "ml",
+      "multimodal",
+      "physics_informed",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "Battery management systems (BMSs) are evolving from threshold-based supervisory units and isolated predictive modules toward intelligent, closed-loop decision architectures capable of diagnosis, prognosis, optimization, and autonomous control.",
+    "innovation": "Battery management systems (BMSs) are evolving from threshold-based supervisory units and isolated predictive modules toward intelligent, closed-loop decision architectures capable of diagnosis, prognosis, optimization, and autonomous control.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  },
+  {
+    "title": "Band gap predictions through transfer learning with hybrid crystal graph neural networks using Coulomb spectra and chemical statistics: a leave-one-out cross-validated assessment",
+    "authors": [
+      "Aytac Celik"
+    ],
+    "journal": "Gümüşhane Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+    "publication_date": "2026-11-11",
+    "year": 2026,
+    "doi": "https://doi.org/10.17714/gumusfenbil.1868489",
+    "url": "https://doi.org/10.17714/gumusfenbil.1868489",
+    "abstract": "Experimental band gaps are scarce, so most screening workflows fall back on Density Functional Theory (DFT), which is cheap enough to run at scale but systematically underestimates gaps. A two-step strategy, representation first and calibration second, is tested, aimed at the domain shift between biased DFT labels and sparse measurements. A crystal graph neural network handles local message passing, and a 54-dimensional global vector (Coulomb-spectrum eigenvalues plus electronegativity and atomic radius statistics) is fused with its embedding. The network was pretrained on 15,000 thermodynamically stable Materials Project entries, its feature extractors were frozen, and only the prediction head was fine-tuned on ten experimental band gaps. On that set the mean absolute error (MAE) against experiment falls from 2.98 eV for raw DFT to 1.55 eV under the fixed calibration. Leave-one-out cross-validation gives 1.78±0.08 eV, so the gain does not come from a single lucky split. It is concentrated in bonded semiconductors and wide-bandgap oxides, where the DFT error looks systematic and learnable. The model fails on Ti-based perovskites such as SrTiO3 and on ultrawide-bandgap insulators (LiF, BeO), and on five held-out materials it is less accurate than raw DFT (2.286 versus 1.446 eV). Transfer learning therefore corrects a global offset, but it breaks down when the error comes from localized d-state physics or when the target lies in a sparsely sampled part of the training range.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225794341",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials graph neural network equivariant representation learning crystal"
+    ],
+    "citation_count": 0,
+    "score": 13.844444444444445,
+    "tags": [
+      "crystal",
+      "dft",
+      "gnn",
+      "h2",
+      "high_throughput",
+      "ml",
+      "oxide",
+      "perovskite",
+      "transfer_learning",
+      "uncertainty"
+    ],
+    "takeaway": "Experimental band gaps are scarce, so most screening workflows fall back on Density Functional Theory (DFT), which is cheap enough to run at scale but systematically underestimates gaps.",
+    "innovation": "Experimental band gaps are scarce, so most screening workflows fall back on Density Functional Theory (DFT), which is cheap enough to run at scale but systematically underestimates gaps.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "Reweighting Free Energy Profiles with Universal Machine Learning Interatomic Potentials for Fast Consensus Building",
+    "authors": [
+      "Sauradeep Majumdar",
+      "Miguel Steiner",
+      "Johannes C. B. Dietschreit",
+      "Swagata Roy",
+      "Daniel Willimetz",
+      "Lukáš Grajciar",
+      "Rafael Gómez‐Bombarelli"
+    ],
+    "journal": "Journal of Chemical Theory and Computation",
+    "publication_date": "2026-11-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jctc.6c02044",
+    "url": "https://doi.org/10.1021/acs.jctc.6c02044",
+    "abstract": "Abstract Universal machine learning interatomic potentials (MLIPs) have made density functional theory (DFT)-level molecular dynamics highly affordable. However, their rapid proliferation makes it prohibitively expensive to benchmark every new model against the potential of mean force (PMF), the bridge between microscopic atomic fluctuations and macroscopic thermodynamic and kinetic observables. Reweighting the trajectory of a single “source” MLIP onto a suite of target potentials offers a cheaper route, but it is hindered by the statistical collapse of exponential free energy perturbation when the phase-space overlap between potentials is low. We show that for system sizes of practical interest, this collapse is essentially unavoidable, and we quantify it with an information-theoretic diagnostic, the reweighting entropy, that indicates when reweighting can be trusted. To sidestep the collapse, we introduce a systematic, scalable reweighting framework spanning exponential reweighting, the Gaussian approximation, and the energy-only estimator. When applied to the intramolecular radical cyclization of hexenyl (17 atoms), all three estimators perform well and reproduce the target ωB97M-V/def2-TZVP PMF. However, when extended to Li+ transport through a water-solvated zeolite (601 atoms), only the energy-only estimator recovers the PMFs of a diverse suite of MLIPs from a single source simulation by discarding the noisy entropic contribution to the free energy correction. An independent, brute-force umbrella sampling of one of the most divergent targets (MACE-MATPES-r2SCAN) for this system confirms it: beyond the shape of the PMF, both the reaction and activation free energies are recovered within chemical accuracy. The same analysis reveals that the studied MLIPs partition into two clusters, one of plain generalized gradient approximation (GGA) models (PBE, PBE-sol) and one of meta-GGA and/or dispersion-corrected models (PBE-D3, r2SCAN, r2SCAN-D4), reflecting differences in their training data and DFT reference. The resulting protocol thus offers an affordable and reliable route to cross-model consensus on materials properties, even when exact reweighting is statistically intractable.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7161545211",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "machine learned interatomic potential active learning materials molecular dynamics"
+    ],
+    "citation_count": 1,
+    "score": 13.715369402782168,
+    "tags": [
+      "dft",
+      "equivariant_ml",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "zeolite"
+    ],
+    "takeaway": "To sidestep the collapse, we introduce a systematic, scalable reweighting framework spanning exponential reweighting, the Gaussian approximation, and the energy-only estimator.",
+    "innovation": "To sidestep the collapse, we introduce a systematic, scalable reweighting framework spanning exponential reweighting, the Gaussian approximation, and the energy-only estimator.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Extend training to guest-loaded, distorted, and diffusion-transition configurations.",
+    "mof_relevance": "Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Benchmark the representation on periodic MOF graphs with explicit node/linker chemistry and pore topology."
+  },
+  {
+    "title": "Predictive Modelling of Electronic Materials: A Review of Deep Learning Techniques in Computer Engineering",
+    "authors": [
+      "Agis Abhi Rafdhi",
+      "Hanhan Maulana",
+      "Senny Luckyardi",
+      "Eddy Soeryanto Soegoto",
+      "Dostnazar Ximmataliyev",
+      "Goh Kang Wen",
+      "Tomáš Chochole",
+      "Hewa Majeed Zangana"
+    ],
+    "journal": "ASEAN Journal for Science and Engineering in Materials",
+    "publication_date": "2026-12-01",
+    "year": 2026,
+    "doi": null,
+    "url": "https://ejournal.bumipublikasinusantara.id/index.php/ajsem/article/view/938",
+    "abstract": "This review evaluates the application of deep learning (DL) for the predictive modeling of electronic materials in computer engineering. We analyzed peer-reviewed literature across four major databases, focusing exclusively on advanced architectures like Graph Neural Networks (GNNs) and Generative models. Results indicate these models accurately predict critical properties, such as band gaps and thermal conductivity, for next-generation semiconductors, 2D materials, and memristors. These high accuracies are achieved because architectures like GNNs effectively capture complex 3D spatial interactions without requiring manual feature engineering. However, practical fabrication remains hindered by data scarcity, algorithmic opacity, and a profound \"Sim-to-Real Gap\". While DL accelerates predictive design, sustaining Moore's Law ultimately requires developing autonomous \"Self-Driving Labs\" and Large Material Models to bridge digital predictions with physical synthesis.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7220267638",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials graph neural network equivariant representation learning crystal",
+      "materials machine learning foundation model crystal property prediction"
+    ],
+    "citation_count": 0,
+    "score": 13.6,
+    "tags": [
+      "generative_model",
+      "gnn",
+      "h2",
+      "high_throughput",
+      "ml",
+      "review",
+      "separation",
+      "two_d_material"
+    ],
+    "takeaway": "This review evaluates the application of deep learning (DL) for the predictive modeling of electronic materials in computer engineering.",
+    "innovation": "This review evaluates the application of deep learning (DL) for the predictive modeling of electronic materials in computer engineering.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Adapt the generator to MOF topology, linker-node compatibility, charge balance, and synthesizability constraints."
+  },
+  {
+    "title": "Performance of two machine-learning interatomic potentials for studying hydrogen isotope diffusion in vanadium",
+    "authors": [
+      "Prashanth Srinivasan",
+      "Krishna Chaitanya Pitike",
+      "Wahyu Setyawan",
+      "Mark R. Gilbert",
+      "D. Nguyen-Manh"
+    ],
+    "journal": "Computational Materials Science",
+    "publication_date": "2026-11-12",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.commatsci.2026.115194",
+    "url": "https://doi.org/10.1016/j.commatsci.2026.115194",
+    "abstract": "Vanadium (V) is a candidate structural material for liquid lithium tritium breeder blankets. There is a likelihood for the tritium generated in the lithium to diffuse across interfaces into the V structural material. It is crucial to model the transport in the surrounding material to enable accurate accounting of the generated tritium within the breeder blanket assembly. In this work, we develop two machine-learning interatomic potentials (MLIPs) – an atomic cluster expansion (ACE) potential and a deep-learning neural network (DeepMD) potential – to study the behavior of hydrogen (H) isotopes in irradiated V. Specifically, we compare the formation and migration energies of interstitial H and the incremental binding energy of H clusters in V monovacancies predicted by the two potentials to density functional theory (DFT) calculations. We perform molecular dynamics (MD) simulations using the potentials to study the temperature-dependent de-trapping rate of each H atom in a monovacancy, and the effective diffusivity of H in V. Monovacancies act as H traps, reducing the effective diffusivity compared to defect-free V. We also perform path integral molecular dynamics (PIMD) using the ACE potential to analyze the effect of nuclear quantum effects on hydrogen diffusion, specifically at low temperatures. To study the difference between the H isotopes, we include the zero-point energy contributions to the DFT energetics, and perform classical MD and PIMD explicitly for the different isotopes. Diffusivity is found to drop with increasing H-isotope mass, with the differences increasing at low temperatures. We also compare the computational cost of using the ACE and DeepMD potentials, and discuss the performance of a set of graphical atomic cluster expansion (GRACE) universal machine-learning interatomic potential foundation models for studying H in V, finding that the accuracy of the latter is strongly influenced by the source training database.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225916672",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "machine learned interatomic potential active learning materials molecular dynamics",
+      "materials graph neural network equivariant representation learning crystal"
+    ],
+    "citation_count": 0,
+    "score": 13.355555555555556,
+    "tags": [
+      "dft",
+      "foundation_model",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "md",
+      "uncertainty"
+    ],
+    "takeaway": "In this work, we develop two machine-learning interatomic potentials (MLIPs) – an atomic cluster expansion (ACE) potential and a deep-learning neural network (DeepMD) potential – to study the behavior of hydrogen (H) isotopes in irradiated V.",
+    "innovation": "In this work, we develop two machine-learning interatomic potentials (MLIPs) – an atomic cluster expansion (ACE) potential and a deep-learning neural network (DeepMD) potential – to study the behavior of hydrogen (H) isotopes in irradiated V.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "Elucidation of Mg-Ion Diffusion Factors in Mg–O-Based Materials Using Machine-Learning Interatomic Potentials and Causal Analysis",
+    "authors": [
+      "Keisuke Makino",
+      "Koichi Gocho",
+      "Haruka Okada",
+      "Naoto Tanibata",
+      "Hayami Takeda",
+      "Ryo Kobayashi",
+      "Masayuki Karasuyama",
+      "Masanobu Nakayama"
+    ],
+    "journal": "The Journal of Physical Chemistry C",
+    "publication_date": "2026-11-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jpcc.6c04722",
+    "url": "https://doi.org/10.1021/acs.jpcc.6c04722",
+    "abstract": "Abstract Mg-ion batteries are promising next-generation energy-storage systems because Mg metal offers high volumetric capacity, abundant resources, and intrinsic safety. However, Mg2+ usually diffuses slowly in solids because of its strong interaction with surrounding anion frameworks and cation environments. Here, Mg–O-based candidate materials extracted from The Materials Project were investigated to clarify the compositional and structural factors governing Mg-ion diffusion. Representative materials were selected by clustering composition descriptors and structural descriptors derived from radial distribution functions (RDFs) and angular distribution functions (ADFs). High-throughput molecular dynamics simulations using an M3GNet-based machine-learning interatomic potential were then performed to construct a Mg-ion diffusion-coefficient data set. LightGBM regression, SHAP-based feature importance analysis, and nonlinear NOTEARS causal discovery were integrated to analyze the hierarchical relationships among descriptors and log D. The inferred causal structure indicates that Mg-ion diffusion is not governed by a single compositional factor. Instead, composition affects the short- and medium-range order of the oxygen framework, which regulates the local Mg environment and migration-pathway connectivity. Excessively close-packed and ordered oxygen frameworks restrict Mg-ion migration, whereas moderately disordered oxygen frameworks can promote continuous migration-accessible sites around Mg ions. These results suggest that Mg-ion-conducting oxides should be designed by controlling the oxygen framework and Mg local environment through host-cation selection, particularly using lightweight host materials containing d-block cations with sizes similar to that of Mg.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225729041",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "machine learned interatomic potential active learning materials molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 13.333333333333334,
+    "tags": [
+      "battery",
+      "catalyst_descriptor",
+      "foundation_model",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "md",
+      "oxide"
+    ],
+    "takeaway": "Representative materials were selected by clustering composition descriptors and structural descriptors derived from radial distribution functions (RDFs) and angular distribution functions (ADFs).",
+    "innovation": "Representative materials were selected by clustering composition descriptors and structural descriptors derived from radial distribution functions (RDFs) and angular distribution functions (ADFs).",
+    "limitations": "Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures.",
+    "next_steps": "Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response.",
+    "mof_relevance": "Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Adapt active-site model-selection and descriptor mining to MOF metal nodes, defects, bimetallic sites, or local-field catalytic motifs."
+  },
+  {
+    "title": "Physics-informed symbolic regression for predicting the glass transition temperature of alkali borate glasses",
+    "authors": [
+      "Leonardo dos Santos Vitoria",
+      "Márcio Luis Ferreira Nascimento",
+      "Susana de Souza Lalic",
+      "Daniel R. Cassar"
+    ],
+    "journal": "Journal of Non-Crystalline Solids",
+    "publication_date": "2026-11-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.jnoncrysol.2026.124419",
+    "url": "https://doi.org/10.1016/j.jnoncrysol.2026.124419",
+    "abstract": "The glass transition temperature ( T g ) of alkali borate glasses is strongly composition-dependent and difficult to predict from first principles due to the structural complexity of the boron network. Here, we apply physics-informed symbolic regression (combining evolutionary search with physically meaningful descriptors) to derive an interpretable closed-form expression for T g for the x M 2 O ⋅ ( 100 − x ) B 2 O 3 glass family, with M = Li, Na and K, and x expressed in mol%, followed by extrapolation to M = Rb and Cs. The resulting model achieves a root mean square error of 14–16 K while maintaining clear physical interpretability, explicitly capturing the interplay among T g , structural dissociation energy, and network packing. Critically, models built on the Rigid Unit Packing Fraction (RUPF) yield substantially more realistic T g predictions than those using the conventional Atomic Packing Fraction (APF), as APF overestimates structural rigidity at intermediate compositions. The fitted dissociation energies are further validated against the revised Makishima–Mackenzie model, confirming that the inferred parameters are physically consistent, not merely statistically effective, within the alkali borate family. Finally, Monte Carlo uncertainty quantification reveals that prediction uncertainty is highest in the compositional regions associated with the boron anomaly, directly linking model limitations to a known structural transition in these glasses. This result highlights the potential of physics-informed symbolic regression as a transparent and interpretable alternative to black-box models for property prediction in glass systems.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7203702275",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "physics-informed machine learning symbolic regression materials descriptors"
+    ],
+    "citation_count": 0,
+    "score": 13.322222222222223,
+    "tags": [
+      "dft",
+      "h2",
+      "physics_informed",
+      "symbolic_regression",
+      "uncertainty"
+    ],
+    "takeaway": "Here, we apply physics-informed symbolic regression (combining evolutionary search with physically meaningful descriptors) to derive an interpretable closed-form expression for T g for the x M 2 O ⋅ ( 100 − x ) B 2 O 3 glass family, with M = Li, Na and K, and x expressed in mol%, followed by extrapolation to M = Rb and Cs.",
+    "innovation": "Here, we apply physics-informed symbolic regression (combining evolutionary search with physically meaningful descriptors) to derive an interpretable closed-form expression for T g for the x M 2 O ⋅ ( 100 − x ) B 2 O 3 glass family, with M = Li, Na and K, and x expressed in mol%, followed by extrapolation to M = Rb and Cs.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  },
+  {
+    "title": "Percolation and site energy distribution jointly control Li+ transport in disordered rocksalt positive electrodes",
+    "authors": [
+      "Junhong Liao",
+      "Zihui Li",
+      "Hao Chen",
+      "Yaoshu Xie",
+      "Ziyi Man",
+      "Shendong Tan",
+      "Yi Qu",
+      "Shixi Zhao",
+      "Zhengyan Lun",
+      "Tingzheng Hou"
+    ],
+    "journal": "Nature Communications",
+    "publication_date": "2026-11-13",
+    "year": 2026,
+    "doi": "https://doi.org/10.1038/s41467-026-79420-w",
+    "url": "https://doi.org/10.1038/s41467-026-79420-w",
+    "abstract": "Abstract Disordered rocksalt positive electrodes are promising candidates for high-energy batteries, yet their ion transport kinetics is constrained by an incomplete understanding of Li transport in disordered environments. Conventional percolation theory focuses on topological connectivity but often overlooks the critical role of the energy landscape. Here, leveraging actively fine-tuned machine learning interatomic potentials combined with experimental validation, we quantitatively resolve the interplay between Li percolation connectivity and the Li-site energy distribution. We reveal a trade-off whereby increasing cation disorder enhances topological connectivity but concurrently broadens the site energy distribution, inducing a rugged energy landscape that suppresses overall diffusion. To reconcile these conflicting factors, we construct a design map spanning the full Li–Mn–Ti–O composition space, establishing a Li-site energy rectified percolation metric that transforms their interaction into a quantifiable descriptor. This framework enables the identification of Li 1.3 Mn 0.4 Ti 0.3 O 2 , which delivers a specific capacity of 294 mAh g −1 . Furthermore, we demonstrate that inducing a phase transition toward a partially disordered spinel-like state simultaneously enhances percolation connectivity and narrows the energy landscape, achieving a specific capacity of 316 mAh g −1 . This work provides insights into the ion transport mechanisms in disordered electrode materials and offers practical design principles for battery systems.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7226012029",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "machine learned interatomic potential active learning materials molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 13.266666666666667,
+    "tags": [
+      "battery",
+      "h2",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "priority_journal"
+    ],
+    "takeaway": "To reconcile these conflicting factors, we construct a design map spanning the full Li–Mn–Ti–O composition space, establishing a Li-site energy rectified percolation metric that transforms their interaction into a quantifiable descriptor.",
+    "innovation": "To reconcile these conflicting factors, we construct a design map spanning the full Li–Mn–Ti–O composition space, establishing a Li-site energy rectified percolation metric that transforms their interaction into a quantifiable descriptor.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Extend training to guest-loaded, distorted, and diffusion-transition configurations. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "MLIP route can transfer to MOFs if trained on flexible, guest-loaded, and charged configurations.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use the MLIP workflow for flexible, guest-loaded, charged, or diffusion-transition MOF configurations."
+  },
+  {
+    "title": "Orchestr.AI: A Unified Workflow for Training and Benchmarking of Machine-Learned Interatomic Potentials",
+    "authors": [
+      "Zain Ul Abideen",
+      "Mario Fernández-Pendás",
+      "Muhammad Usman",
+      "Camilo Rodríguez Quintero",
+      "Masuma Suleymanova",
+      "Ignacio Arganda‐Carreras",
+      "Ivan Infante"
+    ],
+    "journal": "arXiv (Cornell University)",
+    "publication_date": "2026-11-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.13898",
+    "url": "https://arxiv.org/abs/2611.13898",
+    "abstract": "Machine-learning force fields enable atomistic simulations at near-reference accuracy and substantially reduced computational cost, but their development remains fragmented across software frameworks with incompatible data formats, configuration schemes, dependencies, and execution procedures. Orchestr.AI addresses this limitation through a unified workflow that coordinates different MLIP software frameworks, referred to as engines, for data preparation, model training, fine-tuning, evaluation, and deployment. A common YAML interface defines each experiment, while engine-specific environment profiles preserve compatible software stacks and avoid dependency conflicts. The platform currently supports five MLIP model architectures, namely SchNet, PaiNN, NequIP, Allegro, and MACE, through their corresponding software implementations, providing automated configuration mapping and standardized dataset handling across these frameworks. Benchmarks on the rMD17 and 3BPA datasets show that Orchestr.AI reproduces the expected performance trends while enabling controlled cross-engine comparisons. Repeated executions with fixed configurations and engine profiles produce highly consistent results, demonstrating practical workflow reproducibility. Beyond training, Orchestr.AI provides modular architectural interfaces that connect trained models to ASE-based simulations, batch inference, epistemic uncertainty estimation, calibration, and active-learning workflows. The platform therefore provides a reproducible and extensible infrastructure for developing, comparing, and deploying machine-learning interatomic potentials, which we validate here through cross-engine accuracy and repeatability benchmarks.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7225782318",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "machine learned interatomic potential active learning materials molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 13.133333333333333,
+    "tags": [
+      "equivariant_ml",
+      "force_field",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "transfer_learning",
+      "uncertainty"
+    ],
+    "takeaway": "Machine-learning force fields enable atomistic simulations at near-reference accuracy and substantially reduced computational cost, but their development remains fragmented across software frameworks with incompatible data formats, configuration schemes, dependencies, and execution procedures.",
+    "innovation": "Machine-learning force fields enable atomistic simulations at near-reference accuracy and substantially reduced computational cost, but their development remains fragmented across software frameworks with incompatible data formats, configuration schemes, dependencies, and execution procedures.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "In the age of big data and AI: do we still need chemical bonds?",
+    "authors": [
+      "Mohammed Al-Fahdi",
+      "Aakash Naik",
+      "Katharina Ueltzen",
+      "Luc Walterbos",
+      "Tom Demeyere",
+      "Philipp Benner",
+      "Janine George"
+    ],
+    "journal": "arXiv (Cornell University)",
+    "publication_date": "2026-10-30",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.00228",
+    "url": "https://arxiv.org/abs/2611.00228",
+    "abstract": "Chemical bonding is the language through which chemistry rationalizes materials structure, stability, properties, and reactivity. Meanwhile, modern deep-learning models achieve remarkable predictive performance using representations based largely on compositional and structural information, raising the question of whether explicit bonding concepts remain necessary. In this work, we argue that artificial intelligence does not render chemical bonding obsolete but provides a new framework for evaluating and refining bonding concepts. We show that, through linear probing, Allegro and MACE embeddings recover bonding descriptors with (R^2 > 0.95), indicating that bonding emerges naturally from Allegro's and MACE's latent spaces. We also show that bonding descriptors provide information beyond bond distance in our electronic-structure-featurized MEGNet (ESF-MEGNet) model, reducing prediction error for properties including bulk and shear moduli by 15%. We discuss implications for interpretable machine learning, synthesizability prediction, and generative materials design, and suggest joint-embedding approaches for learning more general bonding representations. More broadly, we propose that chemical bonding can be understood as a learnable representation of electronic structure. From this perspective, different bonding models represent alternative compressions of the underlying electronic information and can be evaluated through their predictive power, dimensionality, and complexity. The age of machine learning shifts the focus from whether a bonding model is physically motivated to whether it captures the information required to explain and predict materials behavior. If a materials genome exists, it should be encodable through a representation of chemical bonding. If no bonding representation can capture this information, our understanding of the chemical bond may require revision.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7225195625",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "battery catalyst perovskite oxide polymer machine learning transferable model"
+    ],
+    "citation_count": 0,
+    "score": 13.01111111111111,
+    "tags": [
+      "equivariant_ml",
+      "gnn",
+      "h2",
+      "ml",
+      "review",
+      "separation",
+      "symbolic_regression",
+      "uncertainty"
+    ],
+    "takeaway": "We show that, through linear probing, Allegro and MACE embeddings recover bonding descriptors with (R^2 > 0.95), indicating that bonding emerges naturally from Allegro's and MACE's latent spaces.",
+    "innovation": "We show that, through linear probing, Allegro and MACE embeddings recover bonding descriptors with (R^2 > 0.95), indicating that bonding emerges naturally from Allegro's and MACE's latent spaces.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  },
+  {
+    "title": "Capabilities and limitations of MACE interatomic potentials for Fe-Ni alloys: a systematic benchmark",
+    "authors": [
+      "Kushal Ramakrishna",
+      "Mani Lokamani",
+      "Attila Cangi"
+    ],
+    "journal": "Modelling and Simulation in Materials Science and Engineering",
+    "publication_date": "2026-11-12",
+    "year": 2026,
+    "doi": "https://doi.org/10.1088/1361-651x/aec186",
+    "url": "https://doi.org/10.1088/1361-651x/aec186",
+    "abstract": "Abstract We present a systematic benchmark of MACE interatomic potentials for iron–nickel alloys, focusing on structural, elastic, and finite-temperature properties of chemically disordered body-centered-cubic (bcc) and face-centered-cubic (fcc) phases. The reference dataset comprises spin-polarized PBE density-functional-theory (DFT) calculations for special quasirandom structures (SQS) span- ning composition, volume, and shear deformation. A system-specific MACE–sqs model trained on this dataset achieves validation errors of 2.0 meV/atom for energies and 24.3 meV/Å for forces. We compare MACE–sqs with several MACE foundation models, including models trained using Hubbard corrections, through equations of state, equilibrium volumes, cubic elastic properties, and thermal lattice expansion. MACE–sqs gives the most consistent overall performance for several zero-temperature structural and elastic benchmarks, although its relative performance depends on property and composition and it does not reproduce all experimental elastic trends. In the finite-temperature comparison, no single model is uniformly superior, and MACE–matpes agrees more closely with experiment for some compositions and comparison metrics. Finite-temperature calculations yield reasonable thermal-expansion coefficients near 300 K, while deviations at elevated temperatures and for magnetovolume sensitive compositions highlight the limitation of representing magnetic effects only implicitly through the spin-polarized reference data. These results define the tested application domain in which targeted SQS-based training improves upon broad foundation models and identify explicit magnetic degrees of freedom and broader configurational sampling as priorities for future development.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7162686819",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials graph neural network equivariant representation learning crystal"
+    ],
+    "citation_count": 0,
+    "score": 12.355555555555556,
+    "tags": [
+      "alloy",
+      "dft",
+      "equivariant_ml",
+      "foundation_model",
+      "h2",
+      "high_throughput",
+      "interatomic_potential"
+    ],
+    "takeaway": "Abstract We present a systematic benchmark of MACE interatomic potentials for iron–nickel alloys, focusing on structural, elastic, and finite-temperature properties of chemically disordered body-centered-cubic (bcc) and face-centered-cubic (fcc) phases.",
+    "innovation": "Abstract We present a systematic benchmark of MACE interatomic potentials for iron–nickel alloys, focusing on structural, elastic, and finite-temperature properties of chemically disordered body-centered-cubic (bcc) and face-centered-cubic (fcc) phases.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "A Charge-Consistent Long-Range Machine-Learned Interatomic Potential Compatible with Quantum Linear System Algorithms",
+    "authors": [
+      "Da Bean Han",
+      "Hyun Woo Kim"
+    ],
+    "journal": "Journal of Chemical Theory and Computation",
+    "publication_date": "2026-11-12",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jctc.6c01621",
+    "url": "https://doi.org/10.1021/acs.jctc.6c01621",
+    "abstract": "Abstract Charge equilibration in machine-learned interatomic potentials (MLIPs) requires repeatedly solving linear systems, providing a promising target for quantum linear-system algorithms (QLSAs). However, conventional electronegativity equalization schemes suffer from spurious fractional charges between neutral fragments at large separations. To address this limitation, we incorporate atom-condensed Kohn–Sham density functional theory approximated to second order (ACKS2) into a long-range equivariant neural-network MLIP. Across benchmark systems, the ACKS2-based model improves energy, force, and charge predictions. At a molecule–metal interface, ACKS2 restores molecular fragments to near-neutral charge states upon separation while preserving local charge redistribution near adsorption. Because ACKS2 charge equilibration reduces to solving a linear system, the classical solver can be directly replaced with the Harrow–Hassidim–Lloyd algorithm during inference, demonstrating compatibility with quantum linear-system solvers. These results indicate that ACKS2 provides a promising framework for charge-aware MLIPs and highlight a potential pathway toward atomistic simulations based on QLSAs.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7165145573",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "machine learned interatomic potential active learning materials molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 12.355555555555556,
+    "tags": [
+      "adsorption",
+      "dft",
+      "equivariant_ml",
+      "force_field",
+      "high_throughput",
+      "interatomic_potential",
+      "physics_informed",
+      "separation"
+    ],
+    "takeaway": "Abstract Charge equilibration in machine-learned interatomic potentials (MLIPs) requires repeatedly solving linear systems, providing a promising target for quantum linear-system algorithms (QLSAs).",
+    "innovation": "Abstract Charge equilibration in machine-learned interatomic potentials (MLIPs) requires repeatedly solving linear systems, providing a promising target for quantum linear-system algorithms (QLSAs).",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Benchmark the representation on periodic MOF graphs with explicit node/linker chemistry and pore topology."
+  },
+  {
+    "title": "A Physically Consistent AI Framework for Predictive Design of Microfluidic Double Emulsions Toward Precision Liposome Fabrication",
+    "authors": [
+      "S. Morteza Mousavi",
+      "Milad Razbin",
+      "Robert A. Taylor",
+      "Ming Li"
+    ],
+    "journal": "Small Methods",
+    "publication_date": "2026-11-13",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/smtd.71198",
+    "url": "https://doi.org/10.1002/smtd.71198",
+    "abstract": "Microfluidic double emulsions offer a powerful route for templated liposome fabrication; however, precise and reproducible control over droplet architecture remains challenging due to the highly nonlinear coupling between flow dynamics and interfacial phenomena. Here, we present a physics-consistent, data-driven framework that combines artificial neural networks (ANNs) with genetic algorithms (GAs) to enable predictive inverse design and target-driven optimization of double-emulsion generation. By systematically varying lipid concentration, surfactant concentration, and flow-rate parameters within a flow-focusing microfluidic platform, the ANN model learns the underlying relationships governing droplet formation with near-unity predictive accuracy. Coupling the trained model with a GA enables precise control of droplet morphology, demonstrated here by the generation of droplets with a targeted 30 µm core diameter and 5 µm shell thickness, resulting in liposomes with diameters of approximately 30 µm after solvent extraction. Experimental results closely matched the model predictions for both the selected processing conditions and the resulting droplet properties, confirming the reliability of the proposed framework. The flow-related parameters had the greatest impact on droplet diameter and production frequency. This study demonstrates a practical, interpretable AI-guided optimization approach for complex microfluidic platforms, while offering a scalable route for the fabrication of liposomes and other structured soft-material systems.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225989285",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "self-supervised transfer learning materials property prediction small data"
+    ],
+    "citation_count": 0,
+    "score": 12.266666666666667,
+    "tags": [
+      "generative_model",
+      "h2",
+      "md",
+      "ml",
+      "priority_journal"
+    ],
+    "takeaway": "Here, we present a physics-consistent, data-driven framework that combines artificial neural networks (ANNs) with genetic algorithms (GAs) to enable predictive inverse design and target-driven optimization of double-emulsion generation.",
+    "innovation": "Here, we present a physics-consistent, data-driven framework that combines artificial neural networks (ANNs) with genetic algorithms (GAs) to enable predictive inverse design and target-driven optimization of double-emulsion generation.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Adapt the generator to MOF topology, linker-node compatibility, charge balance, and synthesizability constraints."
+  },
+  {
+    "title": "PaddleMaterials: An End-to-End Deep Learning Toolkit for Materials Science",
+    "authors": [
+      "Xuwei Liu",
+      "Zhimin Zhang",
+      "Xiaoguang Hu",
+      "Zhongwei Liu",
+      "Yuanhui Sun",
+      "Jun Huo",
+      "Hua Wu",
+      "Haifeng Wang"
+    ],
+    "journal": "arXiv (Cornell University)",
+    "publication_date": "2026-11-02",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2611.03154",
+    "url": "https://arxiv.org/abs/2611.03154",
+    "abstract": "Machine learning supports materials design, atomistic simulation and experimental characterization, yet models and workflows remain fragmented. We present PaddleMaterials, an open-source framework integrating heterogeneous materials-learning tasks while preserving task-specific representations and scientific semantics. It unifies data processing, training, evaluation, pretrained-model management and workflows across six task classes: property prediction, structure generation, machine-learning interatomic potentials, electronic-structure fields, spectrum elucidation and microscopy image processing. Task interfaces record physical quantities, units, aggregation conventions and references, making cross-task composition verifiable. A shared compiler backend enables switching from dynamic-graph to compiled execution through one setting, using graph optimization, operator fusion and hardware-targeted code generation without changing model definitions. Across 65 model instances in 11 groups, compiled execution accelerated every instance in eight groups, with group median speedups of 11%-224% and group maximum speedups of 11%-336%. Case studies on LiMnO2 and toluene link structure generation or spectrum elucidation, interatomic-potential relaxation, property prediction and electron-density prediction, using same-geometry density functional theory (DFT) calculations as references. For LiMnO2, predicted formation energies for generated and relaxed structures differed from same-geometry PBE+U references by at most 7 meV per atom, while the computational cost of model steps was less than one-twentieth of a DFT single-point calculation. PaddleMaterials extends unified materials workflows beyond conventional property, potential and structure-generation tasks while supporting verifiable cross-task operations and compiled execution.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7225137352",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "physics-informed machine learning symbolic regression materials descriptors"
+    ],
+    "citation_count": 0,
+    "score": 12.144444444444446,
+    "tags": [
+      "dft",
+      "interatomic_potential",
+      "ml"
+    ],
+    "takeaway": "We present PaddleMaterials, an open-source framework integrating heterogeneous materials-learning tasks while preserving task-specific representations and scientific semantics.",
+    "innovation": "We present PaddleMaterials, an open-source framework integrating heterogeneous materials-learning tasks while preserving task-specific representations and scientific semantics.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries. Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics.",
+    "next_steps": "Extend training to guest-loaded, distorted, and diffusion-transition configurations. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "MLIP route can transfer to MOFs if trained on flexible, guest-loaded, and charged configurations.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Use the MLIP workflow for flexible, guest-loaded, charged, or diffusion-transition MOF configurations."
+  },
+  {
+    "title": "Interpretable and transferable machine learning for solute segregation in γ-Fe grain boundaries",
+    "authors": [
+      "Ho Lee",
+      "Kwang Hee Lee",
+      "Liang Qi",
+      "Sangtae Kim"
+    ],
+    "journal": "Materials & Design",
+    "publication_date": "2026-11-01",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.matdes.2026.117423",
+    "url": "https://doi.org/10.1016/j.matdes.2026.117423",
+    "abstract": "Grain-boundary segregation in metastable γ-Fe is difficult to predict because local environments and solute chemistry jointly control segregation energetics. We train an interpretable multi-solute machine-learning model on 612 density-functional-theory segregation energies for 12 transition-metal solutes at five grain boundaries. Site-grouped cross-validation yields a mean absolute error of 0.11 eV. The model predicts broad, often bimodal solute-dependent spectra for 22 additional ab initio-relaxed grain boundaries and retains qualitative trends when applied to 39,695 sites in 11 classically generated structures within the sampled descriptor domain. The predicted effective segregation energies reproduce the experimental ordering of Ti, Mo, Cr, and Ni. Feature analysis and symbolic regression identify site–solute size-misfit accommodation as dominant, with a strain-related contribution approximately five times the electronic correction on average and larger for every grain boundary. The compact relation couples local grain-boundary geometry and stiffness with solute size, while electronic descriptors refine the remaining site- and element-dependent variation. This strain-first hierarchy establishes a design rule in which grain-boundary-site capacity and solute size demand guide initial screening, followed by electronic refinement. The resulting framework bridges first-principles fidelity and microstructural realism, providing an interpretable route to large-scale segregation screening and composition design in metastable austenitic alloys.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7150960248",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "physics-informed machine learning symbolic regression materials descriptors"
+    ],
+    "citation_count": 0,
+    "score": 11.933333333333332,
+    "tags": [
+      "alloy",
+      "catalyst_descriptor",
+      "dft",
+      "high_throughput",
+      "ml",
+      "symbolic_regression"
+    ],
+    "takeaway": "The model predicts broad, often bimodal solute-dependent spectra for 22 additional ab initio-relaxed grain boundaries and retains qualitative trends when applied to 39,695 sites in 11 classically generated structures within the sampled descriptor domain.",
+    "innovation": "The model predicts broad, often bimodal solute-dependent spectra for 22 additional ab initio-relaxed grain boundaries and retains qualitative trends when applied to 39,695 sites in 11 classically generated structures within the sampled descriptor domain.",
+    "limitations": "Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Adapt active-site model-selection and descriptor mining to MOF metal nodes, defects, bimetallic sites, or local-field catalytic motifs."
+  },
+  {
+    "title": "Defect‐Conditioned Machine Learning for Molecular Passivator Design in Stable Perovskite Solar Cells",
+    "authors": [
+      "Chengzhi Ruan",
+      "Haotian Luo",
+      "Zhengpei Cai",
+      "Lingchuang Liu",
+      "Abuzar Abduhappar",
+      "Wenya Yang",
+      "Chunhu Zhao",
+      "Jiahua Tao",
+      "Bingwen Hu",
+      "Junhao Chu"
+    ],
+    "journal": "Advanced Functional Materials",
+    "publication_date": "2026-11-13",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/adfm.79647",
+    "url": "https://doi.org/10.1002/adfm.79647",
+    "abstract": "ABSTRACT Dynamic defects, mobile ions, and evolving interfaces remain major obstacles to efficient and stable perovskite photovoltaics. Molecular passivation can mitigate these losses, but its efficacy is a conditional response rather than an intrinsic molecular property. It depends on defect identity and charge state, molecular conformation, adsorption geometry, interfacial composition, processing history, and operating conditions. This review therefore defines a defect‐molecule‐interface configuration as the learning object for machine‐learning‐assisted passivator design. We show how molecular, defect, interface, process, and device variables can be encoded without conflating passivation with platform‐dependent changes in film quality or architecture. Representative studies are compared by dataset size and scope, representation, prediction target, internal data split, external validation, and prospective experimental evidence. We further establish practical requirements for group‐aware validation, uncertainty calibration, applicability‐domain testing, and physics‐constrained learning. This framework positions machine learning as a decision tool for defect‐selective and experimentally verifiable interface design rather than as a ranking engine for isolated molecules.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7226016304",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials discovery Bayesian optimization active learning autonomous laboratory",
+      "materials generative model diffusion inverse design crystal structure",
+      "materials machine learning foundation model crystal property prediction"
+    ],
+    "citation_count": 0,
+    "score": 11.766666666666667,
+    "tags": [
+      "adsorption",
+      "h2",
+      "ml",
+      "perovskite",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "ABSTRACT Dynamic defects, mobile ions, and evolving interfaces remain major obstacles to efficient and stable perovskite photovoltaics.",
+    "innovation": "ABSTRACT Dynamic defects, mobile ions, and evolving interfaces remain major obstacles to efficient and stable perovskite photovoltaics.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  },
+  {
+    "title": "Lubricant Oil Degradation, Condition Monitoring, and Service Life Estimation: A Review",
+    "authors": [
+      "Laith Shatnawi",
+      "Niels Ockert",
+      "Sebastian Lenz",
+      "Patrick Harfmann",
+      "Markus Kley",
+      "Steffen Schwarzer"
+    ],
+    "journal": "Journal of the American Oil Chemists Society",
+    "publication_date": "2026-11-13",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/aocs.70179",
+    "url": "https://doi.org/10.1002/aocs.70179",
+    "abstract": "ABSTRACT Lubricant oil is often changed on fixed time schedules, even though its real condition depends on load, temperature, and contamination, so good oil is discarded in some cases and degraded oil stays in service in others, which adds cost and waste and raises the risk of gearbox and hydraulic system failures. Degradation, monitoring, and life prediction are usually reviewed separately, so the links between them remain unclear. This review summarizes how oil type, including mineral, synthetic, bio‐based, nano‐, and ionic‐liquid lubricants, and operating loads cause degradation, including thermal‐oxidative degradation, additive depletion, viscosity breakdown, acid number increase, and water and particle contamination. It compares offline monitoring methods such as viscometry, Fourier‐transform infrared spectroscopy (FTIR), ferrography, particle counting, elemental analysis, and online methods such as dielectric, capacitive, inductive, optical, and multi‐sensor fusion by what they measure and where they can be used. It also assesses health index and RUL models, including machine learning, deep learning, fuzzy logic, stochastic degradation models, and digital twins, regarding how they support oil change decisions within one life cycle framework. The literature, which comprises about 230 sources from 2017 to the present, was collected from Scopus, IEEE Xplore, and SpringerLink. No single method, sensor, or model captures lubricant degradation under real operating conditions. Condition monitoring is shifting from laboratory analysis to integrated online multi‐sensor systems, and predictive models must balance accuracy, interpretability, data demand, and industrial readiness. The main gap is the limited integration across degradation, sensing, and prediction, together with the lack of standardized benchmarking and laboratory‐to‐field validation. Hybrid physics‐informed and data‐driven models, virtual sensors, and digital twins are promising routes to condition‐based and predictive maintenance and to optimizing oil change intervals, additives, and formulations, with potential environmental and economic benefits.",
+    "type": "review",
+    "source_id": "https://openalex.org/W7226032669",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "materials machine learning foundation model crystal property prediction"
+    ],
+    "citation_count": 0,
+    "score": 11.766666666666667,
+    "tags": [
+      "h2",
+      "high_throughput",
+      "ml",
+      "review",
+      "separation",
+      "uncertainty",
+      "water"
+    ],
+    "takeaway": "ABSTRACT Lubricant oil is often changed on fixed time schedules, even though its real condition depends on load, temperature, and contamination, so good oil is discarded in some cases and degraded oil stays in service in others, which adds cost and waste and raises the risk of gearbox and hydraulic system failures.",
+    "innovation": "ABSTRACT Lubricant oil is often changed on fixed time schedules, even though its real condition depends on load, temperature, and contamination, so good oil is discarded in some cases and degraded oil stays in service in others, which adds cost and waste and raises the risk of gearbox and hydraulic system failures.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  }
+]
