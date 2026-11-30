@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Data Infrastructure and Inverse Design in Metal‐Organic Framework‑Based Energy Storage Materials",
+    "authors": [
+      "Qixian Huang",
+      "Guoqiang Yuan",
+      "Shu Jiang",
+      "Jie Liu",
+      "Qianli Ma",
+      "Tingting Lv",
+      "Huan Pang"
+    ],
+    "journal": "The Chemical Record",
+    "publication_date": "2026-11-25",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/tcr.70279",
+    "url": "https://doi.org/10.1002/tcr.70279",
+    "abstract": "The integration of artificial intelligence (AI) and metal-organic frameworks (MOFs) is driving the shift of energy storage material research from trial-and-error screening to on-demand creation. This article systematically reviews the latest advancements in data infrastructure (including structural descriptors, text representations, and knowledge graphs) and inverse design methods, and summarizes typical applications of AI in the fields of gas storage and electrochemical energy storage. Traditional screening methods can only optimize within predefined spaces and are unable to create truly unknown structures. Inverse design, powered by generative models, is gradually achieving an inverse mapping from target properties to target structures. Finally, key challenges for moving from theory to practice are discussed, including synthesizability assessment, real‑condition adaptation, and closed‑loop validation with self‑driving labs. The goal is to provide a theoretical reference for intelligent materials design.",
+    "type": "review",
+    "source_id": "https://openalex.org/W7240037313",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework interatomic potential molecular dynamics adsorption"
+    ],
+    "citation_count": 0,
+    "score": 8.944444444444445,
+    "tags": [
+      "electrocatalysis",
+      "generative_model",
+      "high_throughput",
+      "mof",
+      "review"
+    ],
+    "takeaway": "This article systematically reviews the latest advancements in data infrastructure (including structural descriptors, text representations, and knowledge graphs) and inverse design methods, and summarizes typical applications of AI in the fields of gas storage and electrochemical energy storage.",
+    "innovation": "This article systematically reviews the latest advancements in data infrastructure (including structural descriptors, text representations, and knowledge graphs) and inverse design methods, and summarizes typical applications of AI in the fields of gas storage and electrochemical energy storage.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  }
+]
