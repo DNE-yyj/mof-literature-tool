@@ -1,0 +1,40 @@
+{
+  "report_path": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/method_transfer_novelty/20261207_094552/report.md",
+  "counts": {
+    "fresh": 9,
+    "prior_art": 21,
+    "recent_active": 27
+  },
+  "top_ideas": [
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "New insight to large deformation analysis of hyperelastic solids with a coupled ANN-SR method",
+      "candidate_source": "Cross-material ML transfer",
+      "transfer_distance": "distant method analogy"
+    },
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Computational Discovery of Two-Dimensional Carbon Nitride-Supported Single-Atom Catalysts for Efficient Oxygen Evolution and Reduction",
+      "candidate_source": "Reaction/catalyst ML transfer",
+      "transfer_distance": "adjacent materials"
+    },
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Microscale high-throughput screening-assisted discovery of a photo/copper dual catalytic system for benzylic C(sp 2)–C(sp 3) Suzuki–Miyaura coupling: data mining and mechanistic insights",
+      "candidate_source": "Reaction/catalyst ML transfer",
+      "transfer_distance": "adjacent materials"
+    },
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Underexplored Catalysts as General Structures: Application of Machine Learning Techniques for Reaction‐Specific Datasets",
+      "candidate_source": "Reaction/catalyst ML transfer",
+      "transfer_distance": "adjacent materials"
+    },
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Machine learning-guided tuning of coordination environment in tungsten single-atom catalysts for enhanced polysulfide conversion in Li–S batteries",
+      "candidate_source": "Cross-material ML transfer",
+      "transfer_distance": "adjacent materials"
+    }
+  ]
+}

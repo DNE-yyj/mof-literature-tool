@@ -1,13 +1,13 @@
 # Literature Update
 
-- Generated: `2026-11-30T09:48:59`
+- Generated: `2026-12-07T09:46:51`
 - Profile: `reaction_catalyst_ml_transfer`
-- Since: `2016-12-02`
+- Since: `2016-12-09`
 - Papers retained: `29`
 
 ## Overview
 
-Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. This transfer profile keeps non-MOF ML papers when they carry a concrete method signal; 29 retained papers are outside direct MOF literature. 29 papers contain transferable method tags and 8 appear in priority journals or major venue families. 26 papers also carry explicit material-system tags, helping judge whether the chemistry is close enough to MOFs.
+Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. This transfer profile keeps non-MOF ML papers when they carry a concrete method signal; 29 retained papers are outside direct MOF literature. 29 papers contain transferable method tags and 8 appear in priority journals or major venue families. 24 papers also carry explicit material-system tags, helping judge whether the chemistry is close enough to MOFs.
 
 ## Innovation Patterns
 
@@ -44,7 +44,20 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
 - MOF relevance: Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.
 
-### 2. Machine learning-accelerated inverse design of energy materials: A critical review of graph neural networks, physics-informed models, and generative AI for batteries, perovskite solar cells, and electrocatalysts
+### 2. Descriptors for High‐Entropy Electrocatalysis: Linking Mechanisms to Inverse Design
+
+- Date: `2026-12-04`
+- Journal: Advanced Energy Materials
+- Link: https://doi.org/10.1002/aenm.71867
+- Tags: adsorption, catalysis, electrocatalysis, generative_model, h2, ml, priority_journal, review, separation
+- Authors: Jin Wang, Qiyang Cheng, Mengfan Wang, Yanzheng He, Yunfei Huan
+- Why it matters: This Review develops a descriptor‐centered framework that connects the compositional complexity of high‐entropy electrocatalysts with their catalytic mechanisms and rational design.
+- Innovation: This Review develops a descriptor‐centered framework that connects the compositional complexity of high‐entropy electrocatalysts with their catalytic mechanisms and rational design.
+- Likely limitations: Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Likely sensitive to training-set coverage and transferability across chemistries.
+- Next step: Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Test humid or multicomponent conditions and connect material metrics to process-level targets.
+- MOF relevance: Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.
+
+### 3. Machine learning-accelerated inverse design of energy materials: A critical review of graph neural networks, physics-informed models, and generative AI for batteries, perovskite solar cells, and electrocatalysts
 
 - Date: `2026-07-30`
 - Journal: Next Materials
@@ -57,7 +70,7 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
 - MOF relevance: Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.
 
-### 3. Machine Learning for Synthetic Organic Chemistry: Methods, Applications, and Best Practices
+### 4. Machine Learning for Synthetic Organic Chemistry: Methods, Applications, and Best Practices
 
 - Date: `2026-08-28`
 - Journal: Angewandte Chemie Novit
@@ -70,33 +83,33 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark uncertainty and out-of-domain behavior before broad screening claims.
 - MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
 
-### 4. Autonomous Scanning Electrochemical Cell Microscopy Enables Rapid Exploration of Large Compositionally Complex Material Spaces
+### 5. Developing reaction generality through substrate-adaptive optimization: Modular access to functionalized activated olefins
 
-- Date: `2026-11-20`
-- Journal: Angewandte Chemie
-- Link: https://doi.org/10.1002/ange.6024376
-- Tags: active_learning, alloy, catalysis, electrocatalysis, h2, high_throughput, priority_journal, transfer_learning
-- Authors: Felix Thelen, Moonjoo Kim, Geovane Arruda de Oliveira, Jan Lukas Bürgel, Wolfgang W. Schuhmann
-- Why it matters: We present an autonomous scanning electrochemical cell microscopy (SECCM) system for ultrahigh-throughput and large-scale CCSS activity screening.
-- Innovation: We present an autonomous scanning electrochemical cell microscopy (SECCM) system for ultrahigh-throughput and large-scale CCSS activity screening.
-- Likely limitations: Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
-- Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
-- MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
+- Date: `2026-12-01`
+- Journal: Cell Reports Physical Science
+- Link: https://doi.org/10.1016/j.xcrp.2026.103695
+- Tags: active_learning, h2, ml, reaction_dataset, transfer_learning
+- Authors: Shaoting Peng, Woonkee S. Jo, Daniel Pacheco Gutiérrez, Chaemin Kim, Alan R. Healy
+- Why it matters: Here, we demonstrate how accessible machine learning tools can use compact reaction-development datasets as reusable prior knowledge to enable substrate-adaptive optimization.
+- Innovation: Here, we demonstrate how accessible machine learning tools can use compact reaction-development datasets as reusable prior knowledge to enable substrate-adaptive optimization.
+- Likely limitations: Catalyst generality inferred from sparse historical reaction data can still reflect reporting bias and needs targeted validation. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.
+- Next step: Rebuild the workflow on MOF catalytic reaction families with explicit scaffold generality, reporting-bias, and validation splits. Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response.
+- MOF relevance: Reaction-specific small-data workflow is useful for MOF catalysis if catalyst generality, literature bias, and scaffold validation are made explicit.
 
-### 5. Dynamic Oxygen Spillover–Structure Feedback in Asymmetric Site Catalysts: Stability Regimes and Design Principles
+### 6. Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements
 
-- Date: `2026-11-24`
-- Journal: Angewandte Chemie International Edition
-- Link: https://doi.org/10.1002/anie.7668493
-- Tags: battery, catalysis, catalyst_descriptor, electrolyte, h2, md, priority_journal, review
-- Authors: Zhaodi He, Qiangli Lv, Mengyang Zhang, Fanjiao Chen, Rui Cai
-- Why it matters: Oxygen spillover refers to the transfer of oxygen-containing species, including adsorbed intermediates and lattice-derived oxygen, from a donor site/domain to a functionally nonequivalent acceptor through interfacial or connected surface pathways.
-- Innovation: Oxygen spillover refers to the transfer of oxygen-containing species, including adsorbed intermediates and lattice-derived oxygen, from a donor site/domain to a functionally nonequivalent acceptor through interfacial or connected surface pathways.
-- Likely limitations: Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments.
-- Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Add kinetics, explicit environment effects, and active-site reconstruction checks.
-- MOF relevance: Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.
+- Date: `2026-11-29`
+- Journal: Advanced Energy Materials
+- Link: https://doi.org/10.1002/aenm.71878
+- Tags: battery, electrocatalysis, electrolyte, h2, priority_journal, review, uncertainty
+- Authors: Yuhao Wang, Yang Shao‐Horn, Ju Li, Weiran Zhang
+- Why it matters: Solid‐state batteries offer enhanced safety and higher energy density.
+- Innovation: Solid‐state batteries offer enhanced safety and higher energy density.
+- Likely limitations: Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.
+- Next step: Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
+- MOF relevance: Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.
 
-### 6. Computational Discovery of Two-Dimensional Carbon Nitride-Supported Single-Atom Catalysts for Efficient Oxygen Evolution and Reduction
+### 7. Computational Discovery of Two-Dimensional Carbon Nitride-Supported Single-Atom Catalysts for Efficient Oxygen Evolution and Reduction
 
 - Date: `2026-11-28`
 - Journal: ACS Catalysis
@@ -108,19 +121,6 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Likely limitations: Likely sensitive to training-set coverage and transferability across chemistries. Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics.
 - Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.
 - MOF relevance: Potentially useful as a neighboring-method reference.
-
-### 7. Recent Advances in Mesoporous Catalysts for Polyolefin Upcycling
-
-- Date: `2026-11-26`
-- Journal: ACS Central Science
-- Link: https://doi.org/10.1021/acscentsci.6c01292
-- Tags: catalysis, catalyst_descriptor, h2, polymer, porous_material, priority_journal, review
-- Authors: Yiyue Zhao, Yan Ai, Tianyu Gai, Kailin Li, Ben Liu
-- Why it matters: Polyolefins account for the largest fraction of global plastic production, yet traditional disposal methods like landfilling and incineration cause severe pollution and resource waste.
-- Innovation: Polyolefins account for the largest fraction of global plastic production, yet traditional disposal methods like landfilling and incineration cause severe pollution and resource waste.
-- Likely limitations: Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.
-- Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Add kinetics, explicit environment effects, and active-site reconstruction checks.
-- MOF relevance: Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.
 
 ### 8. ReConLiG: Reaction-Guided Design of Organometallic Ligands via Decoupled Generative Pretraining and Contrastive Alignment
 
@@ -135,7 +135,20 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Rebuild the workflow on MOF catalytic reaction families with explicit scaffold generality, reporting-bias, and validation splits. Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints.
 - MOF relevance: Reaction-specific small-data workflow is useful for MOF catalysis if catalyst generality, literature bias, and scaffold validation are made explicit.
 
-### 9. Microscale high-throughput screening-assisted discovery of a photo/copper dual catalytic system for benzylic C(sp 2)–C(sp 3) Suzuki–Miyaura coupling: data mining and mechanistic insights
+### 9. Scalable Prediction of Complex Surface Reconstructions under Reaction Conditions via Variable-Lattice Harmony-Search-Based Global Optimization
+
+- Date: `2026-12-04`
+- Journal: Journal of Chemical Theory and Computation
+- Link: https://doi.org/10.1021/acs.jctc.6c01917
+- Tags: catalysis, dft, h2, interatomic_potential, ml, oxide, transfer_learning, uncertainty
+- Authors: Shi-Yang Chen, Xiao-Ming Cao
+- Why it matters: Here, we develop variable-lattice Harmony-search-based Atomic Structural Global Optimization (HASGO) to identify catalyst active phases under reaction conditions.
+- Innovation: Here, we develop variable-lattice Harmony-search-based Atomic Structural Global Optimization (HASGO) to identify catalyst active phases under reaction conditions.
+- Likely limitations: Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.
+- Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
+- MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
+
+### 10. Microscale high-throughput screening-assisted discovery of a photo/copper dual catalytic system for benzylic C(sp 2)–C(sp 3) Suzuki–Miyaura coupling: data mining and mechanistic insights
 
 - Date: `2026-10-22`
 - Journal: Chemical Science
@@ -148,7 +161,7 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Add kinetics, explicit environment effects, and active-site reconstruction checks.
 - MOF relevance: Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.
 
-### 10. Assessing the Transferability of General-Purpose MachineLearning Interatomic Potentials for Heterogeneous Catalysis with HetCat26
+### 11. Assessing the Transferability of General-Purpose MachineLearning Interatomic Potentials for Heterogeneous Catalysis with HetCat26
 
 - Date: `2026-09-24`
 - Journal: arXiv
@@ -161,7 +174,7 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.
 - MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
 
-### 11. Physics-based molecular fingerprints from spectral graph theory provide efficient geometry-aware measures of chemical similarity
+### 12. Physics-based molecular fingerprints from spectral graph theory provide efficient geometry-aware measures of chemical similarity
 
 - Date: `2026-10-15`
 - Journal: Chemical Science
@@ -174,7 +187,7 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Benchmark uncertainty and out-of-domain behavior before broad screening claims.
 - MOF relevance: Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.
 
-### 12. Underexplored Catalysts as General Structures: Application of Machine Learning Techniques for Reaction‐Specific Datasets
+### 13. Underexplored Catalysts as General Structures: Application of Machine Learning Techniques for Reaction‐Specific Datasets
 
 - Date: `2026-07-10`
 - Journal: Angewandte Chemie
@@ -187,20 +200,33 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Rebuild the workflow on MOF catalytic reaction families with explicit scaffold generality, reporting-bias, and validation splits. Add kinetics, explicit environment effects, and active-site reconstruction checks.
 - MOF relevance: Reaction-specific small-data workflow is useful for MOF catalysis if catalyst generality, literature bias, and scaffold validation are made explicit.
 
-### 13. Multimodal Machine Learning and AI‐Accelerated Electrocatalytic CO 2 Reduction Towards Self‐Interpretable Discovery Loops
+### 14. Data-driven dimensionless analysis of CO 2 conversion and plasma non-equilibrium in plasma-catalytic systems
 
-- Date: `2026-11-08`
-- Journal: ChemSusChem
-- Link: https://doi.org/10.1002/cssc.71200
-- Tags: catalysis, co2, dft, electrocatalysis, h2, high_throughput, md, ml, multimodal, oxide, review
-- Authors: Shuhao Wang, Dazhi Yao, Aoni Xu, Qian Sun, Chuan Zhao
-- Why it matters: Herein, we present machine learning (ML) as a practical data-driven toolkit for integrating information from simulations, operando characterization, microscopy, and the literature to develop quantitative descriptions of CO2RR.
-- Innovation: Herein, we present machine learning (ML) as a practical data-driven toolkit for integrating information from simulations, operando characterization, microscopy, and the literature to develop quantitative descriptions of CO2RR.
-- Likely limitations: Likely sensitive to training-set coverage and transferability across chemistries. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
-- Next step: Add kinetics, explicit environment effects, and active-site reconstruction checks. Benchmark uncertainty and out-of-domain behavior before broad screening claims.
-- MOF relevance: Potentially useful as a neighboring-method reference.
+- Date: `2026-12-02`
+- Journal: Physica Scripta
+- Link: https://doi.org/10.1088/1402-4896/aec9af
+- Tags: catalysis, co2, h2, ml, reaction_dataset, surrogate_model, uncertainty
+- Authors: Haoyue Liu, Yiming Yao, Daqian Zhu, Zeming Zhang, Yuhai Ding
+- Why it matters: Based on datasets generated from zero-dimensional plasma kinetic simulations, the framework integrates adaptive dimensionless surrogate modeling, uncertainty quantification, active-subspace analysis, and explicit dimensionless correlation modeling to identify response-specific dominant dimensionless descriptors for CO2 conversion and the electron-to-gas temperature ratio (Te/Tg).
+- Innovation: Based on datasets generated from zero-dimensional plasma kinetic simulations, the framework integrates adaptive dimensionless surrogate modeling, uncertainty quantification, active-subspace analysis, and explicit dimensionless correlation modeling to identify response-specific dominant dimensionless descriptors for CO2 conversion and the electron-to-gas temperature ratio (Te/Tg).
+- Likely limitations: Catalyst generality inferred from sparse historical reaction data can still reflect reporting bias and needs targeted validation. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.
+- Next step: Rebuild the workflow on MOF catalytic reaction families with explicit scaffold generality, reporting-bias, and validation splits. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
+- MOF relevance: Reaction-specific small-data workflow is useful for MOF catalysis if catalyst generality, literature bias, and scaffold validation are made explicit.
 
-### 14. Unveiling Nonlinear Driving Mechanisms of the Popularity of Internet-Famous Spaces: An Empirical Study of Nanjing Based on Social Media Data and Explainable Machine Learning
+### 15. Work Function and High‐Coverage Adsorption Energy as Hydrogen‐Evolution Descriptors on Ag‐Au‐Pd‐Pt Alloys
+
+- Date: `2026-12-03`
+- Journal: Angewandte Chemie
+- Link: https://doi.org/10.1002/ange.2886310
+- Tags: adsorption, alloy, electrocatalysis, gnn, h2, ml, priority_journal
+- Authors: Zacharias Liasi, Ridha Zerdoumi, Felix Thelen, Geovane Arruda de Oliveira, Rico Zehl
+- Why it matters: Hydrogen-evolution activity is commonly rationalized through hydrogen adsorption energies and the Sabatier principle, yet this descriptor picture becomes ambiguous on multimetallic surfaces, where each composition exposes a distribution of local adsorption environments.
+- Innovation: Hydrogen-evolution activity is commonly rationalized through hydrogen adsorption energies and the Sabatier principle, yet this descriptor picture becomes ambiguous on multimetallic surfaces, where each composition exposes a distribution of local adsorption environments.
+- Likely limitations: Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.
+- Next step: Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Test humid or multicomponent conditions and connect material metrics to process-level targets.
+- MOF relevance: Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.
+
+### 16. Unveiling Nonlinear Driving Mechanisms of the Popularity of Internet-Famous Spaces: An Empirical Study of Nanjing Based on Social Media Data and Explainable Machine Learning
 
 - Date: `2027-06-01`
 - Journal: Journal of Urban Planning and Development
@@ -213,20 +239,20 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Add kinetics, explicit environment effects, and active-site reconstruction checks. Benchmark uncertainty and out-of-domain behavior before broad screening claims.
 - MOF relevance: Potentially useful as a neighboring-method reference.
 
-### 15. Suppressing Hydrogen Evolution Reaction on Zinc Anodes: A Catalysis Perspective
+### 17. Machine learning-guided tuning of coordination environment in tungsten single-atom catalysts for enhanced polysulfide conversion in Li–S batteries
 
-- Date: `2026-11-27`
-- Journal: Batteries & Supercaps
-- Link: https://doi.org/10.1002/batt.70535
-- Tags: adsorption, alloy, battery, catalysis, catalyst_descriptor, electrocatalysis, electrolyte, h2, ml, review, water
-- Authors: Meiyu Liu, Jun Mei
-- Why it matters: In this perspective, a catalysis‐centered framework for understanding and mitigating HER on zinc anodes is demonstrated, in which the catalytic nature of HER on zinc surfaces is first established by introducing the d ‐band center theory as a descriptor for hydrogen intermediate adsorption and HER activity, and then three catalysis‐inspired suppression strategies, including alloying, interface engineering, and electrolyte additives, are systematically reviewed.
-- Innovation: In this perspective, a catalysis‐centered framework for understanding and mitigating HER on zinc anodes is demonstrated, in which the catalytic nature of HER on zinc surfaces is first established by introducing the d ‐band center theory as a descriptor for hydrogen intermediate adsorption and HER activity, and then three catalysis‐inspired suppression strategies, including alloying, interface engineering, and electrolyte additives, are systematically reviewed.
-- Likely limitations: Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Likely sensitive to training-set coverage and transferability across chemistries.
-- Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Test humid or multicomponent conditions and connect material metrics to process-level targets.
-- MOF relevance: Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.
+- Date: `2027-01-01`
+- Journal: Digital Discovery
+- Link: https://doi.org/10.1039/d6dd00509h
+- Tags: battery, catalysis, ml, symbolic_regression
+- Authors: Wenwu Zhang, Hailin Gong, Zijun Yang, Yan Dong, Jiayi Qin
+- Why it matters: A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.
+- Innovation: A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.
+- Likely limitations: Likely sensitive to training-set coverage and transferability across chemistries. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.
+- Next step: Add kinetics, explicit environment effects, and active-site reconstruction checks. Benchmark uncertainty and out-of-domain behavior before broad screening claims.
+- MOF relevance: Potentially useful as a neighboring-method reference.
 
-### 16. Tailorable deep eutectic solvents for sustainable lignocellulose refining: from platform design to value-added products
+### 18. Tailorable deep eutectic solvents for sustainable lignocellulose refining: from platform design to value-added products
 
 - Date: `2026-11-26`
 - Journal: National Science Review
@@ -239,46 +265,7 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Add kinetics, explicit environment effects, and active-site reconstruction checks.
 - MOF relevance: Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.
 
-### 17. A green solvent screening tool for emerging materials via uncertainty aware, transformer enhanced transfer learning
-
-- Date: `2026-09-28`
-- Journal: Scientific Reports
-- Link: https://doi.org/10.1038/s41598-026-72415-z
-- Tags: battery, catalysis, h2, high_throughput, ml, transfer_learning, uncertainty
-- Authors: Ioannis Kouroudis, Simon Ternes, Zhaosu Gu, Gohar Ali Siddiqui, Marina Igorevna Ustinova
-- Why it matters: Overall, we augment data on solubility descriptors by up to two orders of magnitude with high-quality predictions.
-- Innovation: Overall, we augment data on solubility descriptors by up to two orders of magnitude with high-quality predictions.
-- Likely limitations: Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.
-- Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
-- MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
-
-### 18. A‐Site Vacancies and Cu‐Doping in Lanthanum‐Based Perovskite Anodes for Selective H 2 O 2 Oxidation to O 2: A Descriptor‐Based Approach
-
-- Date: `2026-11-24`
-- Journal: Advanced Science
-- Link: https://doi.org/10.1002/advs.78896
-- Tags: adsorption, battery, catalysis, catalyst_descriptor, dft, electrocatalysis, h2, high_throughput, md, oxide, perovskite, uncertainty, water
-- Authors: Arupjyoti Pathak, Sreeram Jayan, Ngoc Quang Tran, Yoshiyuki Kawazoe, Ranjit Thapa
-- Why it matters: Electronic descriptor analysis revealed that defect engineering decreases d-orbital occupancy up to the Fermi level(Oe) while increasing the d-orbital density of states at the Fermi level(Dπ(EF)) compared to the pristine surface, thereby enhancing catalytic activity.
-- Innovation: Electronic descriptor analysis revealed that defect engineering decreases d-orbital occupancy up to the Fermi level(Oe) while increasing the d-orbital density of states at the Fermi level(Dπ(EF)) compared to the pristine surface, thereby enhancing catalytic activity.
-- Likely limitations: Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.
-- Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
-- MOF relevance: Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.
-
-### 19. Fine-tuning large language models to generate single-atom catalyst synthesis procedures
-
-- Date: `2026-06-19`
-- Journal: Communications Chemistry
-- Link: https://doi.org/10.1038/s42004-026-02046-y
-- Tags: catalysis, foundation_model, h2, review, transfer_learning
-- Authors: Manu Suvarna, Matteo Manica, Fillipo Ficarra, Andres M Bran, Andrea Ruiz‐Ferrando
-- Why it matters: We demonstrate the model's practicality through a user interface allowing researchers to query procedures tailored to their design conditions.
-- Innovation: We demonstrate the model's practicality through a user interface allowing researchers to query procedures tailored to their design conditions.
-- Likely limitations: Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.
-- Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Add kinetics, explicit environment effects, and active-site reconstruction checks.
-- MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
-
-### 20. Construction of Reliable Vertical Large Language Model Systems for Sustainable Catalysis: From Evidence‐Bound Knowledge Extraction to Closed‐Loop Catalyst Discovery
+### 19. Construction of Reliable Vertical Large Language Model Systems for Sustainable Catalysis: From Evidence‐Bound Knowledge Extraction to Closed‐Loop Catalyst Discovery
 
 - Date: `2026-11-18`
 - Journal: ChemSusChem
@@ -291,7 +278,33 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.
 - MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
 
-### 21. Ioc-Mldroid: a Hybrid Approach for Detection of Android Based Malicious Applications Using Indicators of Compromise (Iocs) and Machine Learning
+### 20. Role of Hydrogen Coverage and Surface Atom Arrangement in Predicting the Composition-Dependent Activity of Au–Pd/Pd(111) Surface Alloys for Hydrogen Evolution
+
+- Date: `2026-11-30`
+- Journal: ChemRxiv
+- Link: https://doi.org/10.26434/chemrxiv.15013066/v1
+- Tags: adsorption, alloy, catalysis, dft, h2, interatomic_potential, ml
+- Authors: Leonardo Henrique de Morais, Mailde S. Ozório, Zacharias Liasi, Henrik H. Kristoffersen, Alfred Ludwig
+- Why it matters: We computationally investigate Au–Pd/Pd(111) surface alloys in which surface Pd atoms are replaced by Au, generating representative low-energy surface atom arrangements between 4 and 72% Au, using a machine learning interatomic potential validated with DFT.
+- Innovation: We computationally investigate Au–Pd/Pd(111) surface alloys in which surface Pd atoms are replaced by Au, generating representative low-energy surface atom arrangements between 4 and 72% Au, using a machine learning interatomic potential validated with DFT.
+- Likely limitations: Likely sensitive to training-set coverage and transferability across chemistries. Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics.
+- Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.
+- MOF relevance: MLIP route can transfer to MOFs if trained on flexible, guest-loaded, and charged configurations.
+
+### 21. Electronic and spin-state origins of catalytic activity in single-atom-doped RuO 2 for Mg–CO 2 batteries
+
+- Date: `2027-01-01`
+- Journal: Industrial Chemistry and Materials
+- Link: https://doi.org/10.1039/d6im00401f
+- Tags: battery, catalysis, symbolic_regression
+- Authors: Satheesh Mani, Md Mahbubul Islam
+- Why it matters: Dopant-specific spin and oxidation-state evolution controls Mg–CO 2 overpotential, distilled by SISSO into for rational single-atom catalyst design.
+- Innovation: Dopant-specific spin and oxidation-state evolution controls Mg–CO 2 overpotential, distilled by SISSO into for rational single-atom catalyst design.
+- Likely limitations: Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.
+- Next step: Add kinetics, explicit environment effects, and active-site reconstruction checks.
+- MOF relevance: Potentially useful as a neighboring-method reference.
+
+### 22. Ioc-Mldroid: a Hybrid Approach for Detection of Android Based Malicious Applications Using Indicators of Compromise (Iocs) and Machine Learning
 
 - Date: `2027-06-15`
 - Journal: i-manager's Journal on Computer Science
@@ -304,7 +317,7 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Benchmark uncertainty and out-of-domain behavior before broad screening claims.
 - MOF relevance: Potentially useful as a neighboring-method reference.
 
-### 22. Composable physicochemical intelligence guides catalyst discovery for chemical synthesis
+### 23. Composable physicochemical intelligence guides catalyst discovery for chemical synthesis
 
 - Date: `2026-11-27`
 - Journal: Research Square
@@ -317,20 +330,20 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Add kinetics, explicit environment effects, and active-site reconstruction checks.
 - MOF relevance: Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.
 
-### 23. Beyond nitrogen: an oxygen-chemical-potential framework for defect-engineered TiO 2 nanotube architectures in energy conversion and environmental catalysis
+### 24. Learning Physically Meaningful and Actionable Key Geometries via Multimodal Information Bottlenecks for Molecule--Surface System Discovery
 
-- Date: `2026-11-24`
-- Journal: Nanoscale Advances
-- Link: https://doi.org/10.1039/d6na00756b
-- Tags: active_learning, catalysis, electrocatalysis, h2, oxide, photocatalysis, review, water
-- Authors: Hakimeh Ghazaie, Shahab A. S. L. Khameneh, ُshahin khameneh, Nurbek Rakhimov, Shohruh SAYFULLOEV
-- Why it matters: Here we argue for a different reading.
-- Innovation: Here we argue for a different reading.
-- Likely limitations: Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.
-- Next step: Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Add kinetics, explicit environment effects, and active-site reconstruction checks.
-- MOF relevance: Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.
+- Date: `2026-11-26`
+- Journal: arXiv
+- Link: https://arxiv.org/abs/2611.35504
+- Tags: catalysis, h2, high_throughput, ml, multimodal
+- Authors: Zhenzhong Wang, Nianze Wu, Chenggong Huang, Lu Qiu, Min Jiang
+- Why it matters: Specifically, Geomo formulates motif discovery as a multimodal information bottleneck problem, aiming to identify the motifs that maximally correlate with the target property while closely aligning with textual expert-crafted descriptors.
+- Innovation: Specifically, Geomo formulates motif discovery as a multimodal information bottleneck problem, aiming to identify the motifs that maximally correlate with the target property while closely aligning with textual expert-crafted descriptors.
+- Likely limitations: Likely sensitive to training-set coverage and transferability across chemistries. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
+- Next step: Add kinetics, explicit environment effects, and active-site reconstruction checks. Benchmark uncertainty and out-of-domain behavior before broad screening claims.
+- MOF relevance: Potentially useful as a neighboring-method reference.
 
-### 24. MultiCat-KG: An Intelligent System Integrating Knowledge Graph and Large Language Model for Recommendation of Tandem Reaction Pathways Across Electro-, Photo- and Thermocatalysis
+### 25. MultiCat-KG: An Intelligent System Integrating Knowledge Graph and Large Language Model for Recommendation of Tandem Reaction Pathways Across Electro-, Photo- and Thermocatalysis
 
 - Date: `2026-11-23`
 - Journal: ACS Applied Catalysis
@@ -343,33 +356,33 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Test humid or multicomponent conditions and connect material metrics to process-level targets.
 - MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
 
-### 25. Advancing CO 2 Electroreduction Toward Multicarbon Products via Catalyst Engineering and Integrated Paired Electrolysis
+### 26. Descriptor-Based Pre-Training Improves Reaction Property Prediction
 
-- Date: `2026-11-10`
-- Journal: Advanced Functional Materials
-- Link: https://doi.org/10.1002/adfm.79178
-- Tags: battery, catalysis, catalyst_descriptor, co2, electrocatalysis, high_throughput, oxide, review, separation
-- Authors: Feng Ming Yap, Jian Yiing Loh, Shaoyu Yuan, Xianhai Zeng, Wee‐Jun Ong
-- Why it matters: Electrochemical carbon dioxide reduction (CO 2 RR) provides a compelling pathway for converting CO 2 into value‐added multicarbon (C 2+) products using renewable electricity, yet its technological translation remains limited by coupled challenges spanning catalyst chemistry, reaction microenvironments, reactor architecture, and cathode‐anode integration.
-- Innovation: Electrochemical carbon dioxide reduction (CO 2 RR) provides a compelling pathway for converting CO 2 into value‐added multicarbon (C 2+) products using renewable electricity, yet its technological translation remains limited by coupled challenges spanning catalyst chemistry, reaction microenvironments, reactor architecture, and cathode‐anode integration.
-- Likely limitations: Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
-- Next step: Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Test humid or multicomponent conditions and connect material metrics to process-level targets.
-- MOF relevance: Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.
+- Date: `2026-09-11`
+- Journal: ChemRxiv
+- Link: https://doi.org/10.26434/chemrxiv.15008692/v1
+- Tags: gnn, h2, ml, self_supervised, transfer_learning
+- Authors: Akshat Shirish Zalte, Cheng FANG, Yiting Zheng, Essam Metwally, Alan G. Cheng
+- Why it matters: We introduce CheMeleon-Rxn, a pre-trained reaction graph neural network that adapts the CheMeleon framework to condensed graphs of reaction (CGR) and demonstrates that descriptor-regression is an effective pre-training strategy for low-data reaction property prediction.
+- Innovation: We introduce CheMeleon-Rxn, a pre-trained reaction graph neural network that adapts the CheMeleon framework to condensed graphs of reaction (CGR) and demonstrates that descriptor-regression is an effective pre-training strategy for low-data reaction property prediction.
+- Likely limitations: Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.
+- Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.
+- MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
 
-### 26. OCCat: A Software Package for Optimization of Cluster Catalyst
+### 27. Mechanistic and data-driven investigation of copper (II) removal from wastewater onto a cellulose nanocrystal–chitosan composite: DFT, soft computing, and Monte Carlo simulation
 
-- Date: `2026-11-13`
-- Journal: Journal of Computational Chemistry
-- Link: https://doi.org/10.1002/jcc.70583
-- Tags: adsorption, alloy, catalysis, dft, h2, high_throughput, interatomic_potential, oxide, surrogate_model
-- Authors: Yuqi Wang, Haoxiang Xu, Daojian Cheng
-- Why it matters: Here, we present OCCat, an open-source package unifying GM exploration with automated catalytic assessment.
-- Innovation: Here, we present OCCat, an open-source package unifying GM exploration with automated catalytic assessment.
-- Likely limitations: Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
-- Next step: Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.
-- MOF relevance: MLIP route can transfer to MOFs if trained on flexible, guest-loaded, and charged configurations.
+- Date: `2026-12-03`
+- Journal: Cleaner Water
+- Link: https://doi.org/10.1016/j.clwat.2026.100359
+- Tags: adsorption, crystal, dft, h2, ml, uncertainty
+- Authors: Banza Jean Claude, Vhahangwele Masindi, Georgina Calypso Kalogerakis
+- Why it matters: The production of sustainable and efficient adsorbents for the removal of heavy metals from industrial wastewater is still indispensable.
+- Innovation: The production of sustainable and efficient adsorbents for the removal of heavy metals from industrial wastewater is still indispensable.
+- Likely limitations: Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.
+- Next step: Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Test humid or multicomponent conditions and connect material metrics to process-level targets.
+- MOF relevance: Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.
 
-### 27. Machine learning approaches to predicting metal catalyst performance in olefin polymerization
+### 28. Machine learning approaches to predicting metal catalyst performance in olefin polymerization
 
 - Date: `2026-07-01`
 - Journal: Inorganic Chemistry Frontiers
@@ -381,19 +394,6 @@ Collected 29 deduplicated papers for profile `reaction_catalyst_ml_transfer`. Th
 - Likely limitations: Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.
 - Next step: Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Add kinetics, explicit environment effects, and active-site reconstruction checks.
 - MOF relevance: Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.
-
-### 28. Interpretable ensemble learning of adsorption energies on MXene water–gas shift catalysts and diagnosis of transfer failure on doped MXenes
-
-- Date: `2026-11-26`
-- Journal: Materials Today Communications
-- Link: https://doi.org/10.1016/j.mtcomm.2026.116762
-- Tags: adsorption, catalysis, dft, high_throughput, transfer_learning, two_d_material
-- Authors: Chong Liu, Qi Yang, Eryu Zhu, Paramasivan Balasubramanian, Guilherme Luiz Dotto
-- Why it matters: Machine-learning surrogates of density functional theory (DFT) are used to screen MXene catalysts, but their accuracy is usually tested only within the training chemistry.
-- Innovation: Machine-learning surrogates of density functional theory (DFT) are used to screen MXene catalysts, but their accuracy is usually tested only within the training chemistry.
-- Likely limitations: Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.
-- Next step: Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Test humid or multicomponent conditions and connect material metrics to process-level targets.
-- MOF relevance: Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.
 
 ### 29. Diatom‐Inspired Hierarchical Macro‐Mesoporous AuPd/ZnO with Topology‑Induced Metal‐Support Interactions for Ultrasensitive Monitoring of Bacterial Volatile Biomarkers
 

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T09:48:49",
+  "generated_at": "2026-12-07T09:46:13",
   "profile": "materials_ml_transfer",
-  "from_date": "2023-12-01",
+  "from_date": "2023-12-08",
   "paper_count": 30,
   "queries": [
     "materials machine learning foundation model crystal property prediction",
@@ -14,8 +14,8 @@
     "battery catalyst perovskite oxide polymer machine learning transferable model"
   ],
   "outputs": {
-    "report": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/materials_ml_transfer/20261130_094849/report.md",
-    "json": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/materials_ml_transfer/20261130_094849/papers.json",
-    "tsv": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/materials_ml_transfer/20261130_094849/papers.tsv"
+    "report": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/materials_ml_transfer/20261207_094613/report.md",
+    "json": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/materials_ml_transfer/20261207_094613/papers.json",
+    "tsv": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/materials_ml_transfer/20261207_094613/papers.tsv"
   }
 }

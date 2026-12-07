@@ -1,0 +1,184 @@
+[
+  {
+    "title": "Intranodal Proton Hopping in Nearly Defect-Free UiO-66: Evidence from Operando Nuclear Magnetic Resonance and Machine Learning-Accelerated Enhanced Sampling",
+    "authors": [
+      "Jian Zhi Hu",
+      "Yinan Xu",
+      "Jireh S. García Sánchez",
+      "Julian Schmid",
+      "Yinjie Ji",
+      "Yezhi Jin",
+      "David Jonathan Bazak",
+      "Sungmin Kim",
+      "Radha Kishan Motkuri",
+      "Huamin Wang",
+      "Joseph T. Hupp",
+      "Ksenija D. Glusac",
+      "Johannes A. Lercher",
+      "Juan Pablo",
+      "Karl Todd Mueller"
+    ],
+    "journal": "Journal of the American Chemical Society",
+    "publication_date": "2026-12-02",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/jacs.6c13778",
+    "url": "https://doi.org/10.1021/jacs.6c13778",
+    "abstract": "Proton mobility in metal-organic frameworks (MOFs) is frequently attributed to defects or guest molecules, leaving the intrinsic behavior of pristine frameworks unresolved. Here, we combine operando 1H MAS NMR, DFT-NMR calculations, and machine learning-accelerated molecular dynamics simulations to characterize water-framework interactions and proton dynamics in nearly defect-free UiO-66. Operando NMR shows that μ3-OH groups remain intact up to 250 °C but reversibly rearrange to yield a distinct ∼6.4 ppm resonance and EXSY cross-peaks, providing direct spectroscopic evidence for localized intranodal proton exchange. DFT-NMR supports the assignments of μ3-OH and proton-rearranged μ3-O-H-like environments, while simulations using machine-learned interatomic potentials reproduce water-adsorption isotherms and identify a stepwise, linker-mediated local proton-transfer mechanism. These results suggest that UiO-66 is not simply an inert scaffold in which proton motion is controlled only by guests or defects; instead, the native μ3-OH groups and adjacent carboxylate linkers define an intrinsic proton-transfer coordinate that can be detected directly by operando solid-state NMR and characterized through enhanced-sampling simulations.",
+    "type": "article",
+    "source_id": "https://openalex.org/W4414924540",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework interatomic potential molecular dynamics adsorption"
+    ],
+    "citation_count": 1,
+    "score": 15.63759162500439,
+    "tags": [
+      "adsorption",
+      "dft",
+      "h2",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "mof",
+      "priority_journal"
+    ],
+    "takeaway": "Proton mobility in metal-organic frameworks (MOFs) is frequently attributed to defects or guest molecules, leaving the intrinsic behavior of pristine frameworks unresolved.",
+    "innovation": "Proton mobility in metal-organic frameworks (MOFs) is frequently attributed to defects or guest molecules, leaving the intrinsic behavior of pristine frameworks unresolved.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Extend training to guest-loaded, distorted, and diffusion-transition configurations.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Strategies for stable metal–organic framework–based Type III porous liquids: a comprehensive review",
+    "authors": [
+      "Shengjie Song",
+      "Juan Tao",
+      "Liangjun Li",
+      "Douglas Sie Nguong Law",
+      "Chen Qu"
+    ],
+    "journal": "Science and Technology of Advanced Materials",
+    "publication_date": "2026-12-03",
+    "year": 2026,
+    "doi": "https://doi.org/10.1080/14686996.2026.2767983",
+    "url": "https://doi.org/10.1080/14686996.2026.2767983",
+    "abstract": "Metal–organic framework (MOF)-based Type III porous liquids combine permanent porosity with liquid fluidity, showing broad potential for gas adsorption, separation, and catalysis. However, their preparation faces challenges such as solvent intrusion into pores, particle aggregation, and high viscosity. This review systematically summarizes the stabilization strategies, characterization methods, and applications of these materials. Stabilization strategies are primarily divided into solvent engineering and interface engineering. The former strategy prevents solvent intrusion into MOF pores via size exclusion, high cohesive energy of ionic liquids (ILs), or the hydrogen-bonding networks of deep eutectic solvents (DESs). In contrast, the latter strategy inhibits MOF particle aggregation via covalent grafting, core–shell encapsulation, noncovalent functionalization, or wet pre-dispersion. Key characterization techniques, including positron annihilation lifetime spectroscopy, electron paramagnetic resonance, and rheological analysis, are introduced for evaluating porosity, stability, and processability. These porous liquids are mainly used for CO2 capture, gas separation, catalytic conversion, and the fabrication of functional composite materials. Future research should focus on high-throughput screening, the development of low-viscosity solvents, standardized evaluation methods, and the fabrication of stimuli-responsive porous liquids.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7240104907",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework adsorption machine learning density functional theory",
+      "metal-organic framework catalysis machine learning density functional theory",
+      "metal-organic framework water adsorption diffusion machine learning"
+    ],
+    "citation_count": 0,
+    "score": 14.455555555555556,
+    "tags": [
+      "adsorption",
+      "catalysis",
+      "co2",
+      "h2",
+      "high_throughput",
+      "mof",
+      "porous_material",
+      "priority_journal",
+      "review",
+      "separation"
+    ],
+    "takeaway": "Future research should focus on high-throughput screening, the development of low-viscosity solvents, standardized evaluation methods, and the fabrication of stimuli-responsive porous liquids.",
+    "innovation": "Future research should focus on high-throughput screening, the development of low-viscosity solvents, standardized evaluation methods, and the fabrication of stimuli-responsive porous liquids.",
+    "limitations": "Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Directly relevant to MOF work, but likely less novel for this transfer-focused profile.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms",
+    "authors": [
+      "Nancy Semwal",
+      "Utkarsh Bhardwaj",
+      "Manoj Kumar Warrier"
+    ],
+    "journal": "arXiv",
+    "publication_date": "2026-12-03",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2612.05566",
+    "url": "https://arxiv.org/abs/2612.05566",
+    "abstract": "Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature. Grand-canonical Monte Carlo simulations are an established method for obtaining adsorption properties of MOFs and recently, machine-learning interatomic potentials (MLIPs) have been aiming to bring first-principles energetics to these simulations at a fraction of the cost. Universal MLIPs are trained on broad, diverse chemistry and their pretrained weights already encode transferable physics, but none is specialised to a given system. Fine-tuning pretrained models is a proven machine learning practice for improving accuracy in a specific domain with less data and compute when compared with training from scratch. In this work, we fine-tune the foundational models UMA-S and UMA-M on a Density Functional Theory (DFT) dataset for CO$_2$ in Mg-MOF-74 and evaluate their energies, forces and adsorption predictions. Fine-tuning substantially reduces interaction-energy and adsorbate-force errors for both models, improves agreement with experimental uptake, and brings the predicted heat of adsorption closer to experiment. Both models capture Mg-MOF-74's signature open metal sites which are the driver behind its exemplary low-pressure uptake. To assess the amount of reference data needed to achieve these improvements, we fine-tune UMA-S on nested subsets of different sizes spanning a range of CO$_2$ loadings. These subsets recover much of the improvement in adsorption predictions using fewer trajectories than the full dataset. The proposed methodology once again demonstrates the efficacy of targeted fine tuning and can be extended to more such host-guest pairs.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7242615922",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework interatomic potential molecular dynamics adsorption"
+    ],
+    "citation_count": 0,
+    "score": 12.455555555555556,
+    "tags": [
+      "adsorption",
+      "dft",
+      "foundation_model",
+      "h2",
+      "interatomic_potential",
+      "ml",
+      "mof",
+      "separation",
+      "transfer_learning"
+    ],
+    "takeaway": "Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature.",
+    "innovation": "Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Adsorption-based Hydrogen Storage with Metal-Organic Frameworks using Deep Learning and Monte Carlo Simulation",
+    "authors": [
+      "Yuting Bai"
+    ],
+    "journal": "Curtin University Research Data Collection",
+    "publication_date": "2026-12-03",
+    "year": 2026,
+    "doi": "https://doi.org/10.25917/curtin.35200717",
+    "url": "https://doi.org/10.25917/curtin.35200717.v1",
+    "abstract": "Safe, efficient, and economical hydrogen storage remains a major barrier to achieving a carbonneutral energy system. Metal–organic frameworks (MOFs) offer substantial promise due to their adjustable porosity and high surface areas, but the vast design space renders exhaustive molecular simulations impractical. Here, a hybrid deep-learning framework was introduced that leverages multi-level structural descriptors—including geometric descriptors, atomic-level structural information, and crystallographic features—to predict hydrogen uptake in MOFs. The training set comprises 10,736 experimentally synthesised MOFs, while hydrogen storage capacities were obtained from Grand-Canonical Monte Carlo (GCMC) simulations. Three neural architectures were benchmarked: a multilayer perceptron (MLP), a Transformer, and an edge-free MEGNet—a simplified variant that omits edge features. All three models performed comparably, with high prediction accuracy across gravimetric and volumetric capacities under both pressure-swing and temperature–pressure-swing conditions. The multi-target edge-free MEGNet, which predicts all four storage metrics simultaneously (mean R² = 0.95, MAE = 1.11), was used for screening. Applying this model to 137,953 hypothetical MOFs (hMOFs) identified 630 candidates exceeding 50g H₂/L (77 K/100 bar to 160 K/5 bar), with all predictions completed within five minutes. Analysis of the top-performing structures reveals that multinuclear Zn clusters, aromatic carboxylate linkers, nitrogen incorporation, and selective halogen functionalization are key features associated with high hydrogen uptake. These findings demonstrate that multi-level structural descriptors support both rapid computational screening and structural analysis of candidate MOFs, prioritising them for further simulation and experimental evaluation.",
+    "type": "dissertation",
+    "source_id": "https://openalex.org/W7242538766",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework interatomic potential molecular dynamics adsorption"
+    ],
+    "citation_count": 0,
+    "score": 8.955555555555556,
+    "tags": [
+      "adsorption",
+      "crystal",
+      "gcmc",
+      "gnn",
+      "h2",
+      "high_throughput",
+      "ml",
+      "mof",
+      "porous_material"
+    ],
+    "takeaway": "Here, a hybrid deep-learning framework was introduced that leverages multi-level structural descriptors—including geometric descriptors, atomic-level structural information, and crystallographic features—to predict hydrogen uptake in MOFs.",
+    "innovation": "Here, a hybrid deep-learning framework was introduced that leverages multi-level structural descriptors—including geometric descriptors, atomic-level structural information, and crystallographic features—to predict hydrogen uptake in MOFs.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  }
+]

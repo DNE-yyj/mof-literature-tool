@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T09:49:11",
+  "generated_at": "2026-12-07T09:47:25",
   "profile": "mof_ml_method_prior_art",
-  "from_date": "2016-12-02",
-  "paper_count": 11,
+  "from_date": "2016-12-09",
+  "paper_count": 16,
   "queries": [
     "metal-organic framework graph neural network property prediction",
     "metal-organic framework foundation model deep learning materials",
@@ -15,8 +15,8 @@
     "metal-organic framework catalysis reaction-specific dataset machine learning active site descriptor"
   ],
   "outputs": {
-    "report": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/mof_ml_method_prior_art/20261130_094911/report.md",
-    "json": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/mof_ml_method_prior_art/20261130_094911/papers.json",
-    "tsv": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/mof_ml_method_prior_art/20261130_094911/papers.tsv"
+    "report": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/mof_ml_method_prior_art/20261207_094725/report.md",
+    "json": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/mof_ml_method_prior_art/20261207_094725/papers.json",
+    "tsv": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/mof_ml_method_prior_art/20261207_094725/papers.tsv"
   }
 }

@@ -1,12 +1,12 @@
 ## Latest combined report
-- Report: `/home/runner/work/mof-literature-tool/mof-literature-tool/reports/method_transfer_novelty/20261130_094845/report.md`
-- Fresh MOF transfer candidates: `10`
-- Older MOF prior art exists: `34`
-- Already active in recent MOF literature: `14`
+- Report: `/home/runner/work/mof-literature-tool/mof-literature-tool/reports/method_transfer_novelty/20261207_094552/report.md`
+- Fresh MOF transfer candidates: `9`
+- Older MOF prior art exists: `21`
+- Already active in recent MOF literature: `27`
 
 ## Top opportunities
-1. `Fresh MOF transfer candidate` `distant method analogy` `Cross-material ML transfer` - Generalizable machine learning framework for half-Heusler thermoelectrics
-2. `Fresh MOF transfer candidate` `adjacent materials` `Cross-material ML transfer` - Defect-aware graph learning of unified vacancy thermodynamics and kinetics in Nb–Mo–Ta refractory alloys
-3. `Fresh MOF transfer candidate` `adjacent materials` `Cross-material ML transfer` - Artificial Intelligence in Physics Research: Foundations, Applications and Challenges for Autonomous Scientific Discovery
-4. `Fresh MOF transfer candidate` `adjacent materials` `Reaction/catalyst ML transfer` - Computational Discovery of Two-Dimensional Carbon Nitride-Supported Single-Atom Catalysts for Efficient Oxygen Evolution and Reduction
-5. `Fresh MOF transfer candidate` `distant method analogy` `Cross-material ML transfer` - Physics-based molecular fingerprints from spectral graph theory provide efficient geometry-aware measures of chemical similarity
+1. `Fresh MOF transfer candidate` `distant method analogy` `Cross-material ML transfer` - New insight to large deformation analysis of hyperelastic solids with a coupled ANN-SR method
+2. `Fresh MOF transfer candidate` `adjacent materials` `Reaction/catalyst ML transfer` - Computational Discovery of Two-Dimensional Carbon Nitride-Supported Single-Atom Catalysts for Efficient Oxygen Evolution and Reduction
+3. `Fresh MOF transfer candidate` `adjacent materials` `Reaction/catalyst ML transfer` - Microscale high-throughput screening-assisted discovery of a photo/copper dual catalytic system for benzylic C(sp 2)–C(sp 3) Suzuki–Miyaura coupling: data mining and mechanistic insights
+4. `Fresh MOF transfer candidate` `adjacent materials` `Reaction/catalyst ML transfer` - Underexplored Catalysts as General Structures: Application of Machine Learning Techniques for Reaction‐Specific Datasets
+5. `Fresh MOF transfer candidate` `adjacent materials` `Cross-material ML transfer` - Machine learning-guided tuning of coordination environment in tungsten single-atom catalysts for enhanced polysulfide conversion in Li–S batteries
