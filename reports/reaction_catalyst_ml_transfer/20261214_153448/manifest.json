@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T09:46:51",
+  "generated_at": "2026-12-14T15:34:48",
   "profile": "reaction_catalyst_ml_transfer",
-  "from_date": "2016-12-09",
-  "paper_count": 29,
+  "from_date": "2016-12-16",
+  "paper_count": 27,
   "queries": [
     "underexplored catalysts general structures machine learning reaction-specific datasets",
     "reaction-specific datasets machine learning catalyst generality underexplored catalysts",
@@ -14,8 +14,8 @@
     "electrocatalysis active-site descriptor machine learning structure activity relationship"
   ],
   "outputs": {
-    "report": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/reaction_catalyst_ml_transfer/20261207_094651/report.md",
-    "json": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/reaction_catalyst_ml_transfer/20261207_094651/papers.json",
-    "tsv": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/reaction_catalyst_ml_transfer/20261207_094651/papers.tsv"
+    "report": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/reaction_catalyst_ml_transfer/20261214_153448/report.md",
+    "json": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/reaction_catalyst_ml_transfer/20261214_153448/papers.json",
+    "tsv": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/reaction_catalyst_ml_transfer/20261214_153448/papers.tsv"
   }
 }

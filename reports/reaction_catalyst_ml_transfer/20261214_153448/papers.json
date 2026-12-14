@@ -1,0 +1,1182 @@
+[
+  {
+    "title": "Strength of Interlayer Metal–Metal Coupling as Key Active Site Configuration and Atomic Descriptor for Single-Atom Catalysts",
+    "authors": [
+      "Liangliang Xu",
+      "Jiankang Wang",
+      "Hanxu Yao",
+      "Jinpei Huang",
+      "Zijing Li",
+      "Xingkun Wang",
+      "Linguo Lu",
+      "Jian Zhou",
+      "Peixin Cui",
+      "Heqing Jiang",
+      "Zhengxiao Guo"
+    ],
+    "journal": "Journal of the American Chemical Society",
+    "publication_date": "2026-07-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/jacs.6c04989",
+    "url": "https://doi.org/10.1021/jacs.6c04989",
+    "abstract": "Single-atom catalysts (SACs) are widely considered for large-scale applications due to their exceptional activity, selectivity, and near-unity atom economy, where active-site configuration is critical. Yet how the active site regulates catalytic performance remains incompletely understood. A long-standing example is layered Fe-N-C, which shows a large discrepancy between theoretical predictions and experimental oxygen reduction reaction (ORR) activity, limiting rational design and predictability. Here, guided by X-ray absorption fine structure (XAFS) observations and supported by simulations and machine learning, we identify a stacked bilayer metal-metal coupling (MMC) configuration as an important active-site motif in these catalysts. Without invoking constant-potential treatments or surface hydroxyl coverage, our model, constructed within the standard computational hydrogen electrode (CHE) framework, reproduces the experimental activity and reconciles theory with experiment, supporting MMC as a plausible and important mechanistic contributor to ORR. By constructing and comparing 15 single-layer (SL) and MMC configurations, we quantify how metal-metal coupling strength governs activity and establish a criterion for selecting appropriate modeling strategies based on coupling intensity. Using machine learning and data mining, we further identify local electronic-structure descriptors that enable quantitative structure-activity relationships to guide catalyst design. Finally, we synthesize a series of molecular catalysts featuring bilayer MMC motifs or isolated single-metal sites, thereby experimentally validating the proposed structural motif and its role in ORR characteristics. This discovery provides guidance for the rational design of SACs and highlights that physically faithful active-site modeling is a prerequisite for predictive theory, with transferable implications for electrocatalytic systems beyond ORR.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7167821804",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "10.1021/jacs.6c04989"
+    ],
+    "citation_count": 5,
+    "score": 20.1362039136725,
+    "tags": [
+      "catalysis",
+      "catalyst_descriptor",
+      "electrocatalysis",
+      "h2",
+      "ml",
+      "priority_journal",
+      "separation",
+      "uncertainty"
+    ],
+    "takeaway": "Using machine learning and data mining, we further identify local electronic-structure descriptors that enable quantitative structure-activity relationships to guide catalyst design.",
+    "innovation": "Using machine learning and data mining, we further identify local electronic-structure descriptors that enable quantitative structure-activity relationships to guide catalyst design.",
+    "limitations": "Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Adapt active-site model-selection and descriptor mining to MOF metal nodes, defects, bimetallic sites, or local-field catalytic motifs."
+  },
+  {
+    "title": "Descriptors for High‐Entropy Electrocatalysis: Linking Mechanisms to Inverse Design",
+    "authors": [
+      "Jin Wang",
+      "Qiyang Cheng",
+      "Mengfan Wang",
+      "Yanzheng He",
+      "Yunfei Huan",
+      "Chenglin Yan"
+    ],
+    "journal": "Advanced Energy Materials",
+    "publication_date": "2026-12-04",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/aenm.71867",
+    "url": "https://doi.org/10.1002/aenm.71867",
+    "abstract": "Electrocatalysis underpins sustainable energy conversion and chemical manufacturing, yet conventional metallic catalysts face limited site diversity and adsorption‐energy scaling relations that hinder simultaneous optimization of activity, selectivity, and durability. High‐entropy electrocatalysts create diverse local environments, but their compositional disorder and surface evolution complicate the relationships among composition, structure, operating states, and catalytic performance. This Review develops a descriptor‐centered framework that connects the compositional complexity of high‐entropy electrocatalysts with their catalytic mechanisms and rational design. Descriptors for phase formation and structural accessibility define the conditions under which multicomponent structures can form; electronic and adsorption descriptors resolve local reactivity and reaction energetics; and surface‐evolution descriptors characterize dissolution, atomic retention, and segregation under operating conditions. These functions are connected to local coordination, multisite cooperation, and interfacial coupling, linking surface heterogeneity to intermediate binding, pathway regulation, and transport across distinct catalytic environments. By integrating descriptors with thermodynamic modeling, atomistic simulation, machine learning, and experimental validation, this framework connects mechanistic understanding with inverse design and iterative refinement. It also highlights the need to identify active sites under operating conditions, relate operando signals to atomic motifs, standardize state‐resolved data, and assess model transferability. This perspective provides a basis for designing efficient, selective, and durable high‐entropy electrocatalysts.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7242612483",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 16.18888888888889,
+    "tags": [
+      "adsorption",
+      "catalysis",
+      "electrocatalysis",
+      "generative_model",
+      "h2",
+      "ml",
+      "priority_journal",
+      "review",
+      "separation"
+    ],
+    "takeaway": "This Review develops a descriptor‐centered framework that connects the compositional complexity of high‐entropy electrocatalysts with their catalytic mechanisms and rational design.",
+    "innovation": "This Review develops a descriptor‐centered framework that connects the compositional complexity of high‐entropy electrocatalysts with their catalytic mechanisms and rational design.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Machine learning-accelerated inverse design of energy materials: A critical review of graph neural networks, physics-informed models, and generative AI for batteries, perovskite solar cells, and electrocatalysts",
+    "authors": [
+      "Ignatius Echezona Ekengwu",
+      "Bonaventure Onyeka Ekengwu"
+    ],
+    "journal": "Next Materials",
+    "publication_date": "2026-07-30",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.nxmate.2026.102969",
+    "url": "https://doi.org/10.1016/j.nxmate.2026.102969",
+    "abstract": "The global urgency to transition away from fossil fuels has placed extraordinary pressure on materials scientists to deliver breakthroughs in energy storage, solar energy conversion, and electrocatalysis — and to deliver them faster than the conventional trial-and-error research cycle allows. This review examines, critically and in depth, how machine learning is reshaping that cycle for three pivotal material families: lithium-ion and solid-state battery electrodes and electrolytes, halide perovskite solar absorbers, and transition-metal electrocatalysts for the hydrogen and oxygen evolution reactions. We pay particular attention to three classes of algorithm that have proven most consequential: graph neural networks (GNNs), which learn directly from the topology and chemistry of crystal structures; physics-informed neural networks and symmetry-constrained architectures, which embed conservation laws and quantum-mechanical constraints into the learning process; and generative models — variational autoencoders, generative adversarial networks, and diffusion-based frameworks — which can propose novel structures with pre-specified target properties. We trace the intellectual evolution of these methods, benchmark their performance on standardized datasets, and situate them within the broader context of active-learning workflows where computational prediction and experimental feedback operate in a closed loop. The evidence confirms substantial progress: GNN-based property predictors now routinely approach density functional theory accuracy at a tiny fraction of the computational expense, and conditional generative frameworks are beginning to propose experimentally synthesizable candidates that fall outside previously known chemical families. We are equally candid about what remains unresolved: the synthesis reality gap, systematic biases in training databases, poorly calibrated uncertainty estimates, and the still-limited ability to extract physically interpretable insight from deep architectures. The review closes with concrete recommendations for how the field should evolve — algorithmically, experimentally, and in terms of data infrastructure — if machine learning-guided inverse design is to deliver materials that meaningfully advance the clean energy transition.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7171773090",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "reaction-specific datasets machine learning catalyst generality underexplored catalysts"
+    ],
+    "citation_count": 1,
+    "score": 14.670924958337723,
+    "tags": [
+      "active_learning",
+      "battery",
+      "catalysis",
+      "crystal",
+      "dft",
+      "electrocatalysis",
+      "electrolyte",
+      "generative_model",
+      "gnn",
+      "h2",
+      "high_throughput",
+      "md",
+      "ml",
+      "perovskite",
+      "physics_informed",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "The global urgency to transition away from fossil fuels has placed extraordinary pressure on materials scientists to deliver breakthroughs in energy storage, solar energy conversion, and electrocatalysis — and to deliver them faster than the conventional trial-and-error research cycle allows.",
+    "innovation": "The global urgency to transition away from fossil fuels has placed extraordinary pressure on materials scientists to deliver breakthroughs in energy storage, solar energy conversion, and electrocatalysis — and to deliver them faster than the conventional trial-and-error research cycle allows.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "AI-enabled reasoning bridges the realization gap for computationally designed electrocatalysts",
+    "authors": [
+      "Xingyu Wang",
+      "Xinyue Wang",
+      "Shijia Li",
+      "Yuanjun Chen",
+      "Ziyun Wang"
+    ],
+    "journal": "Nature Communications",
+    "publication_date": "2026-12-07",
+    "year": 2026,
+    "doi": "https://doi.org/10.1038/s41467-026-79906-7",
+    "url": "https://doi.org/10.1038/s41467-026-79906-7",
+    "abstract": "Computational screening can now propose thousands of candidate catalysts, but converting such predictions into materials that can be made in the laboratory remains difficult, and this gap limits the experimental validation of computational catalyst design. Here we show that combining data-driven screening with rule-constrained chemical reasoning narrows this gap. We couple a graph neural network (GNN), a machine-learning model that predicts adsorption energetics directly from atomic structure, with a large language model (LLM) trained to follow physicochemical synthesis rules extracted from the electrocatalysis literature. The GNN screens 3,927 bimetallic surfaces using density functional theory-derived descriptors of carbon–carbon coupling and ethylene selectivity and prioritizes CuHf for experimental assessment; the rule-constrained model then infers a synthesis route that avoids direct co-reduction of two metals with widely different reduction potentials. The resulting CuHf catalyst reaches an ethylene Faradaic efficiency of 63% ± 2% and an energy efficiency of 21% ± 1% at 300 mA cm −2 in acidic electrolyte, competitive with previously reported acidic CO 2 reduction electrodes.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7247761522",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 14.522222222222222,
+    "tags": [
+      "adsorption",
+      "battery",
+      "catalysis",
+      "dft",
+      "electrocatalysis",
+      "electrolyte",
+      "foundation_model",
+      "gnn",
+      "h2",
+      "high_throughput",
+      "ml",
+      "priority_journal",
+      "separation"
+    ],
+    "takeaway": "Here we show that combining data-driven screening with rule-constrained chemical reasoning narrows this gap.",
+    "innovation": "Here we show that combining data-driven screening with rule-constrained chemical reasoning narrows this gap.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Machine Learning for Synthetic Organic Chemistry: Methods, Applications, and Best Practices",
+    "authors": [
+      "Niklas Hölter",
+      "Felix Katzenburg",
+      "Florian Boser",
+      "Frank Glorius"
+    ],
+    "journal": "Angewandte Chemie Novit",
+    "publication_date": "2026-08-28",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/anov.70032",
+    "url": "https://doi.org/10.1002/anov.70032",
+    "abstract": "The growing integration of artificial intelligence (AI) and machine learning (ML) is transforming experimental chemistry laboratories. Especially in synthetic chemistry, researchers routinely handle complex and high‐dimensional data, fostering meaningful synergies between chemistry and data science. This review is intended as a practical overview that connects the everyday challenges of synthetic chemists with the digital tools available to address them. It does not seek to explain theoretical foundations of ML or to provide a comprehensive survey of all recent studies in the field. Rather, our goal is to highlight emerging technologies, discuss key considerations for their application, and present a selection of illustrative examples. To begin, we outline the prerequisites for successfully applying data science in synthetic chemistry. Next, we give a realistic overview of strategies and bottlenecks in predictive modeling of molecular properties, reaction outcomes and reaction conditions. We further highlight data‐driven approaches that can be applied in the development of new chemical reactions and synthetic methodologies, including all relevant stages from reaction discovery and optimization to substrate scope evaluation and mechanistic analyses. Finally, we briefly discuss the transformative role of large language models and agentic workflows in synthetic chemistry, focusing on opportunities and challenges in the laboratories of the future.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7204565139",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "reaction-specific datasets machine learning catalyst generality underexplored catalysts"
+    ],
+    "citation_count": 6,
+    "score": 14.045910149055313,
+    "tags": [
+      "foundation_model",
+      "h2",
+      "ml",
+      "priority_journal",
+      "review"
+    ],
+    "takeaway": "The growing integration of artificial intelligence (AI) and machine learning (ML) is transforming experimental chemistry laboratories.",
+    "innovation": "The growing integration of artificial intelligence (AI) and machine learning (ML) is transforming experimental chemistry laboratories.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "Molecular dynamics simulations of MXenes: interatomic potentials, predictive reliability, and machine-learning opportunities",
+    "authors": [
+      "Md Ashikur Rahman",
+      "Ning Zhang"
+    ],
+    "journal": "Nanoscale Advances",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6na00908e",
+    "url": "https://doi.org/10.1039/d6na00908e",
+    "abstract": "MXenes exhibit exceptional compositional and surface-chemical diversity, enabling applications in energy storage, separation, thermal management, sensing, catalysis, and structural materials. Molecular dynamics (MD) simulations can reveal the atomic-scale mechanisms underlying these functions at length and time scales inaccessible to first-principles calculations. Their predictive value, however, depends fundamentally on whether the interatomic potential and structural model adequately represent the relevant chemistry, defects, interfaces, and operating environment. At the same time, machine learning (ML) creates opportunities not only to accelerate atomistic simulations but also to extract knowledge from their increasingly large and complex datasets. This review, therefore, critically evaluates MXene MD from the connected perspectives of interatomic potentials, predictive reliability, and ML-enabled discovery. Classical, reactive, and machine-learning interatomic potentials (MLIPs) are compared in terms of their physical descriptions, applicable domains, computational efficiency, and validation requirements. We assess MD-derived understanding of structural and chemical evolution, mechanical response, thermal transport, interfacial ion and molecular transport, and tribological behavior, with particular attention to surface terminations, vacancies, stacking, confined water, intercalated species, temperature, and loading conditions. Persistent limitations include narrow potential transferability, idealized structures, insufficient sampling of rare events, restricted length and time scales, and limited condition-matched experimental validation. Building on these challenges, we explore how ML can support active and uncertainty-guided dataset generation, transferable potential development, identification of structure-mechanism-property relationships from MD trajectories, and accelerated screening of the vast compositional and configurational spaces of mixed-termination and high-entropy MXenes. We further discuss integrating high-throughput DFT and MD datasets with ML for property prediction, mechanism discovery, and inverse design. By establishing a reciprocal framework in which physics-based simulations generate data, ML identifies patterns and promising candidates, and targeted simulations and experiments validate the predictions, this review outlines a pathway toward more reliable atomistic understanding and data-enabled discovery of MXenes.",
+    "type": "review",
+    "source_id": "https://openalex.org/W7239434912",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-metal coupling active site descriptor machine learning single-atom catalysts"
+    ],
+    "citation_count": 0,
+    "score": 13.9,
+    "tags": [
+      "catalysis",
+      "dft",
+      "force_field",
+      "generative_model",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "review",
+      "separation",
+      "two_d_material",
+      "uncertainty"
+    ],
+    "takeaway": "We further discuss integrating high-throughput DFT and MD datasets with ML for property prediction, mechanism discovery, and inverse design.",
+    "innovation": "We further discuss integrating high-throughput DFT and MD datasets with ML for property prediction, mechanism discovery, and inverse design.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Generative or inverse-design idea may transfer to MOFs if topology, charge, and synthesizability constraints are made explicit.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Integrating Molecular Simulations and Machine Learning to Understand and Predict Pollutant Degradation by Electrochemical Advanced Oxidation Processes",
+    "authors": [
+      "Thuat Thanh Trinh"
+    ],
+    "journal": "Electrochem",
+    "publication_date": "2026-12-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.3390/electrochem7040049",
+    "url": "https://doi.org/10.3390/electrochem7040049",
+    "abstract": "Emerging contaminants such as pharmaceuticals, per- and polyfluoroalkyl substances (PFAS), and pesticides persist through conventional treatment, and electrochemical advanced oxidation processes (EAOPs) address them by generating reactive oxygen species, notably the hydroxyl radical (.OH), directly at electrode surfaces. Despite this promise, EAOP development remains largely empirical, with performance tuned through one-factor-at-a-time experiments because the chemistry that controls radical generation and pollutant degradation occurs at nanometer scales that experiments resolve only indirectly. This review examines how molecular simulations and machine learning (ML) close that gap. Density functional theory quantifies radical generation and oxidant activation at catalyst surfaces; reactive molecular dynamics traces fragmentation pathways of whole pollutants; interface simulations establish the electric double layer and interfacial water as active determinants of reactivity; and microkinetic modeling converts atomistic energetics into rates. ML complements this mechanistic depth by predicting degradation kinetics and efficiencies, discovering electrode and electrocatalyst materials through descriptor-based screening and active learning, and accelerating simulation itself through machine learning interatomic potentials. Hybrid frameworks couple the two, with simulation supplying descriptors and training labels while ML accelerates potentials and kinetic solvers. Key challenges remain, including simulation under applied potential, scale bridging with uncertainty quantification, shared benchmarks, universal pretrained potentials, and FAIR-compliant data cyberinfrastructure, which together define the outlook for predictive EAOP design.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7250212109",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "electrocatalysis active-site descriptor machine learning structure activity relationship",
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 13.644444444444446,
+    "tags": [
+      "active_learning",
+      "catalysis",
+      "dft",
+      "electrocatalysis",
+      "equivariant_ml",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "review",
+      "uncertainty",
+      "water"
+    ],
+    "takeaway": "ML complements this mechanistic depth by predicting degradation kinetics and efficiencies, discovering electrode and electrocatalyst materials through descriptor-based screening and active learning, and accelerating simulation itself through machine learning interatomic potentials.",
+    "innovation": "ML complements this mechanistic depth by predicting degradation kinetics and efficiencies, discovering electrode and electrocatalyst materials through descriptor-based screening and active learning, and accelerating simulation itself through machine learning interatomic potentials.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Developing reaction generality through substrate-adaptive optimization: Modular access to functionalized activated olefins",
+    "authors": [
+      "Shaoting Peng",
+      "Woonkee S. Jo",
+      "Daniel Pacheco Gutiérrez",
+      "Chaemin Kim",
+      "Alan R. Healy"
+    ],
+    "journal": "Cell Reports Physical Science",
+    "publication_date": "2026-12-01",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.xcrp.2026.103695",
+    "url": "https://doi.org/10.1016/j.xcrp.2026.103695",
+    "abstract": "Reaction generality is commonly pursued through a single set of conditions that accommodates a broad substrate scope. However, many widely used transformations also rely on accumulated knowledge that enables efficient substrate-specific adaptation of the method. Building this knowledge can require decades of community effort, delaying the adoption of promising methods. Here, we demonstrate how accessible machine learning tools can use compact reaction-development datasets as reusable prior knowledge to enable substrate-adaptive optimization. We apply this approach to the modular synthesis of functionalized activated olefins via decarboxylative olefination. Bayesian optimization across representative substrate pairs generates a 120-experiment dataset that serves as prior knowledge for active transfer learning, enabling high-yielding conditions to be identified for new substrate combinations with limited additional experimentation. The resulting platform unifies access to α,β-unsaturated thioesters, esters, and amides; expands access to α-functionalized olefins, including α-halo derivatives; and provides substrate-specific conditions for challenging and complex substrates.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7140320917",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "reaction-specific datasets machine learning catalyst generality underexplored catalysts",
+      "underexplored catalysts general structures machine learning reaction-specific datasets"
+    ],
+    "citation_count": 2,
+    "score": 13.354167844223666,
+    "tags": [
+      "active_learning",
+      "h2",
+      "ml",
+      "reaction_dataset",
+      "transfer_learning"
+    ],
+    "takeaway": "Here, we demonstrate how accessible machine learning tools can use compact reaction-development datasets as reusable prior knowledge to enable substrate-adaptive optimization.",
+    "innovation": "Here, we demonstrate how accessible machine learning tools can use compact reaction-development datasets as reusable prior knowledge to enable substrate-adaptive optimization.",
+    "limitations": "Catalyst generality inferred from sparse historical reaction data can still reflect reporting bias and needs targeted validation. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Rebuild the workflow on MOF catalytic reaction families with explicit scaffold generality, reporting-bias, and validation splits. Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response.",
+    "mof_relevance": "Reaction-specific small-data workflow is useful for MOF catalysis if catalyst generality, literature bias, and scaffold validation are made explicit.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Adapt catalyst-generality scoring to MOF catalytic reaction families, biased literature data, and targeted experimental or DFT validation."
+  },
+  {
+    "title": "Physics-based molecular fingerprints from spectral graph theory provide efficient geometry-aware measures of chemical similarity",
+    "authors": [
+      "Jacob Toney",
+      "Ayleen Farnood",
+      "Samir Darouich",
+      "Heather J. Kulik"
+    ],
+    "journal": "Chemical Science",
+    "publication_date": "2026-12-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.1039/d6sc06309h",
+    "url": "https://doi.org/10.1039/d6sc06309h",
+    "abstract": "Molecular representations are essential for the evaluation of molecular similarity and the development of structure-property relationships. Despite the known importance of three-dimensional (3D) structure to determine chemical and physical properties, the most widely used molecular fingerprints encode only two-dimensional connectivity. Such representations fail to distinguish similar but distinct stereoisomers and conformers. Alternative 3D methods are typically defined pairwise, making their application to large chemical spaces prohibitive, while deep learning embeddings are expressive but uninterpretable and limited by their training data diversity. Here, we introduce novel physics-inspired molecular fingerprints based on principles from spectral graph theory. We represent a molecule as a complete graph in 3D space, with edge weights encoding heuristic physical interactions. Eigenvalue decomposition of the resulting graph Laplacian matrix results in a computationally efficient fixed-length chemical fingerprint that encodes 3D structure while obeying necessary physical symmetries of permutation and E(3) invariance. Spectral fingerprints differentiate between unique molecular structures with identical 2D connectivity, overcoming a limitation of 2D descriptors, while maintaining the low computational cost needed for efficient screening of vast chemical spaces. We evaluate our fingerprints with community detection algorithms and observe strong performance against representative baselines across datasets from organic, inorganic, biological, reticular, and reaction chemistry. Nearest-neighbor property estimation and applicability domain analyses reveal the utility of our molecular representation in machine learning and cheminformatics. We anticipate that spectral fingerprints will serve as interpretable and efficient measures of chemical similarity that incorporate 3D information at minimal cost and generalize well across diverse chemical domains.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7201852280",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "reaction-specific datasets machine learning catalyst generality underexplored catalysts",
+      "underexplored catalysts general structures machine learning reaction-specific datasets"
+    ],
+    "citation_count": 1,
+    "score": 12.93759162500439,
+    "tags": [
+      "equivariant_ml",
+      "h2",
+      "high_throughput",
+      "ml",
+      "priority_journal"
+    ],
+    "takeaway": "Here, we introduce novel physics-inspired molecular fingerprints based on principles from spectral graph theory.",
+    "innovation": "Here, we introduce novel physics-inspired molecular fingerprints based on principles from spectral graph theory.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Benchmark the representation on periodic MOF graphs with explicit node/linker chemistry and pore topology."
+  },
+  {
+    "title": "High-order tensor neural network for iteration-free structure relaxation",
+    "authors": [
+      "Shaobo Yu",
+      "Haoting Zhang",
+      "Yu Han",
+      "Zhennan Zhang",
+      "Zhiyue Guo",
+      "Junjie Wang",
+      "He Gao",
+      "J F Sun"
+    ],
+    "journal": "Nature Communications",
+    "publication_date": "2026-12-11",
+    "year": 2026,
+    "doi": "https://doi.org/10.1038/s41467-026-79929-0",
+    "url": "https://doi.org/10.1038/s41467-026-79929-0",
+    "abstract": "Structure relaxation is important for the discovery of new materials, yet conventional ab initio optimization remains a major bottleneck in high-throughput screening workflows. Machine learning potentials have accelerated relaxation, but still rely on iterative optimization and DFT force labels. Here we present HotRelax, a high-order tensor message-passing neural network for one-shot, end-to-end prediction of relaxed structures. Trained directly on paired unrelaxed and relaxed structures, HotRelax requires no DFT force labels and predicts relaxed structures in a single forward pass, without iterative inference or post-processing. Across five diverse datasets spanning 3D bulk crystals, 2D materials and catalysts, HotRelax achieves accuracy comparable to state-of-the-art models while maintaining a compact model size and efficient inference. DFT calculations show that its predictions are close in energy to DFT-relaxed structures. In catalytic workflows, HotRelax also improves the accuracy and generalization of relaxed-state energy prediction models. These results support HotRelax as an efficient framework to accelerate high-throughput materials discovery.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7166667808",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-metal coupling active site descriptor machine learning single-atom catalysts"
+    ],
+    "citation_count": 0,
+    "score": 12.766666666666667,
+    "tags": [
+      "catalysis",
+      "crystal",
+      "dft",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "ml",
+      "priority_journal",
+      "two_d_material"
+    ],
+    "takeaway": "Structure relaxation is important for the discovery of new materials, yet conventional ab initio optimization remains a major bottleneck in high-throughput screening workflows.",
+    "innovation": "Structure relaxation is important for the discovery of new materials, yet conventional ab initio optimization remains a major bottleneck in high-throughput screening workflows.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries. Electronic-structure trends may be stronger than finite-temperature dynamics, solvent, or kinetics.",
+    "next_steps": "Add kinetics, explicit environment effects, and active-site reconstruction checks. Extend training to guest-loaded, distorted, and diffusion-transition configurations.",
+    "mof_relevance": "MLIP route can transfer to MOFs if trained on flexible, guest-loaded, and charged configurations.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Rational design and activity origin analysis of high-entropy perovskite oxides for the oxygen evolution reaction via an integrated strategy",
+    "authors": [
+      "Ge Feng",
+      "Xiaoge Peng",
+      "Jie Pan",
+      "Zheng Lu",
+      "Xing Zhong",
+      "Shibin Wang",
+      "Xing Zheng",
+      "Jian-Guo Wang"
+    ],
+    "journal": "Chemical Science",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6sc07314j",
+    "url": "https://doi.org/10.1039/d6sc07314j",
+    "abstract": "High-entropy perovskite oxides (HEPOs) are promising candidates for the oxygen evolution reaction (OER) due to lattice distortion, the cocktail effect, and the hysteretic diffusion effect. However, purely data-driven approaches are insufficient to comprehend the roles of individual elements of HEPOs in governing the OER activity, which poses grand challenges for catalyst development. Herein, we establish an integrated framework that combines density functional theory (DFT) datasets, a priori oxide datasets, and a structure-sensitive equivariant graph neural network to elucidate the activity origin of HEPOs toward the OER and guide the catalyst design. The regression model for adsorption predictions achieves an RMSE of 0.30 eV, while a classification model for distinguishing distorted intermediate structures attains an AUC of 0.93. Furthermore, Apriori association rule mining reveals the activity origin of HEPOs in the OER. CoO6 can stabilize the HEPO structures and modulate the adsorption energies of intermediates, favoring the adsorbate evolution mechanism, whereas MnO6 activates surface lattice oxygen of HEPOs, promoting the lattice oxygen mechanism. Subsequently, the most promising HEPO material, La(Mn0.3Fe0.1Co0.1Ni0.3Cu0.2)O3, is identified using a two-dimensional volcano plot, with a theoretical overpotential of 0.17 V. Experimentally, the most promising catalyst (La-HEPO-5) shows excellent OER activity with an overpotential of 237 mV at 10 mA cm-2 and maintains remarkable durability with only a 3.0 mV overpotential increase after 1000 cycles. This study paves the way for the rational design and development of state-of-the-art catalysts from the immense compositional space of HEPOs.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225901505",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "electrocatalysis active-site descriptor machine learning structure activity relationship",
+      "metal-metal coupling active site descriptor machine learning single-atom catalysts",
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 12.6,
+    "tags": [
+      "adsorption",
+      "catalysis",
+      "dft",
+      "equivariant_ml",
+      "force_field",
+      "gnn",
+      "h2",
+      "md",
+      "ml",
+      "oxide",
+      "perovskite",
+      "priority_journal"
+    ],
+    "takeaway": "High-entropy perovskite oxides (HEPOs) are promising candidates for the oxygen evolution reaction (OER) due to lattice distortion, the cocktail effect, and the hysteretic diffusion effect.",
+    "innovation": "High-entropy perovskite oxides (HEPOs) are promising candidates for the oxygen evolution reaction (OER) due to lattice distortion, the cocktail effect, and the hysteretic diffusion effect.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Representation-learning advance may transfer to MOFs after adding porous-crystal topology and metal-node chemistry.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Recent applications of AI methods in PEMFC membrane electrode assembly: a review",
+    "authors": [
+      "Yiquan Rui",
+      "Xianzhi Chen",
+      "Qing Du",
+      "Jiawei Huang",
+      "Yuze Hou",
+      "Junfang Cheng",
+      "Zhi Liu"
+    ],
+    "journal": "Energy and AI",
+    "publication_date": "2026-12-01",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.egyai.2026.100996",
+    "url": "https://doi.org/10.1016/j.egyai.2026.100996",
+    "abstract": "Proton exchange membrane fuel cells (PEMFCs) are highly promising clean energy technologies, but optimizing their core component of the membrane electrode assembly (MEA) remains challenging due to the highly complex, multiscale physicochemical processes. Conventional experimental and numerical simulation methods are often constrained by high costs and computational demands, making artificial intelligence (AI) a transformative paradigm for accelerating MEA research. This review systematically summarizes recent advances in the applications of AI methodologies—including traditional machine learning, deep learning, and optimization algorithms—to the design, analysis, and optimization of MEAs. Adopting a hierarchical \"micro-meso-macro\" framework, this paper first discusses AI-driven electrocatalyst research at the microscopic scale, highlighting high-throughput screening, morphology characterization, and intrinsic descriptor identification for both platinum-based and platinum-free catalysts to boost the intrinsic kinetics of MEAs. At the mesoscopic scale, we explore AI applications across the core functional layers of proton exchange membrane, catalyst layer, and gas diffusion layer, emphasizing surrogate modeling, microstructural reconstruction, and generative design. At macroscopic level, the review covers AI-enabled co-optimization of the MEA with flow field geometries, system-level performance management, and data-driven non-intrusive lifetime prognostics of the membrane electrode system. Finally, the current bottlenecks restricting further development, such as data scarcity and model interpretability are discussed. By highlighting open-access databases, explainable AI (XAI), advanced AI models, and closed-loop experimental validations, this review provides a roadmap for transitioning AI into a systematic research paradigm to drive next-generation, high-performance PEMFCs.",
+    "type": "review",
+    "source_id": "https://openalex.org/W7250361021",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 12.455555555555554,
+    "tags": [
+      "active_learning",
+      "catalysis",
+      "h2",
+      "high_throughput",
+      "md",
+      "ml",
+      "review",
+      "surrogate_model"
+    ],
+    "takeaway": "Adopting a hierarchical \"micro-meso-macro\" framework, this paper first discusses AI-driven electrocatalyst research at the microscopic scale, highlighting high-throughput screening, morphology characterization, and intrinsic descriptor identification for both platinum-based and platinum-free catalysts to boost the intrinsic kinetics of MEAs.",
+    "innovation": "Adopting a hierarchical \"micro-meso-macro\" framework, this paper first discusses AI-driven electrocatalyst research at the microscopic scale, highlighting high-throughput screening, morphology characterization, and intrinsic descriptor identification for both platinum-based and platinum-free catalysts to boost the intrinsic kinetics of MEAs.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Toward a Spin‐Magnetic Genome in Water Oxidation Catalysis: A Review",
+    "authors": [
+      "Krishnendu Roy",
+      "Horst‐Günter Rubahn",
+      "Mirabbos Hojamberdiev"
+    ],
+    "journal": "Advanced Energy Materials",
+    "publication_date": "2026-12-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/aenm.71922",
+    "url": "https://doi.org/10.1002/aenm.71922",
+    "abstract": "The oxygen evolution reaction (OER) is the kinetic bottleneck in electrochemical (EC) and photoelectrochemical (PEC) water splitting, posing an obstacle to the realization of a hydrogen economy. Emerging evidence demonstrates that spin polarization, magnetic ordering, and external magnetic fields can influence OER through the spin‐selective formation of triplet oxygen. Although research on spin‐ and magnetism‐mediated OER has expanded rapidly, most studies have focused on enhancing catalytic performance, while the underlying physicochemical mechanisms remain insufficiently understood. Furthermore, the absence of standardized experimental protocols has limited reproducibility and hindered comparisons across different studies. This review provides an overview of advances in spin‐dependent EC/PEC‐OER, encompassing fundamental principles, theoretical frameworks, and experimental progress in magnetic catalysts, external magnetic fields, spin polarization, and spin‐magnetism synergistic effects. Particular emphasis is placed on catalyst design and modulation strategies, characterization techniques, newly proposed spin‐related activity descriptors, and critical experimental protocols required for reliable evaluation and comparison. Finally, future perspectives are discussed, including operando spin‐resolved characterization, altermagnetic materials, data‐driven catalyst discovery, and artificial intelligence‐assisted materials design. By integrating existing knowledge with emerging concepts, this review provides a unified framework for understanding spin‐dependent water oxidation. It offers guidance for the rational design of next‐generation catalysts for efficient solar‐driven water splitting.",
+    "type": "review",
+    "source_id": "https://openalex.org/W7250396406",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "electrocatalysis active-site descriptor machine learning structure activity relationship"
+    ],
+    "citation_count": 0,
+    "score": 12.255555555555556,
+    "tags": [
+      "catalysis",
+      "electrocatalysis",
+      "force_field",
+      "h2",
+      "photocatalysis",
+      "priority_journal",
+      "review",
+      "uncertainty",
+      "water"
+    ],
+    "takeaway": "Particular emphasis is placed on catalyst design and modulation strategies, characterization techniques, newly proposed spin‐related activity descriptors, and critical experimental protocols required for reliable evaluation and comparison.",
+    "innovation": "Particular emphasis is placed on catalyst design and modulation strategies, characterization techniques, newly proposed spin‐related activity descriptors, and critical experimental protocols required for reliable evaluation and comparison.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Microscale high-throughput screening-assisted discovery of a photo/copper dual catalytic system for benzylic C(sp 2)–C(sp 3) Suzuki–Miyaura coupling: data mining and mechanistic insights",
+    "authors": [
+      "Fujun Li",
+      "Yun Zou",
+      "Hongge Zhao",
+      "Peihao Cheng",
+      "Shuyang Liu",
+      "Yiming Xu",
+      "Jiayi Gao",
+      "Yunhe Jin",
+      "Shengyang Tao"
+    ],
+    "journal": "Chemical Science",
+    "publication_date": "2026-12-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.1039/d6sc05841h",
+    "url": "https://doi.org/10.1039/d6sc05841h",
+    "abstract": "Photocatalytic Suzuki-Miyaura C(sp2)-C(sp3) cross-coupling provides an attractive strategy for constructing C-C bonds under mild conditions, yet copper-based dual-catalytic variants remain comparatively underdeveloped because of the large and highly interdependent reaction-parameter space. Herein, we report a copper/photoredox catalytic system for the coupling of benzyl halides with arylboronic acids under ambient aerobic conditions, delivering up to 96% yield and enabling the synthesis of a key intermediate of Entrectinib. The method features mild conditions, broad functional-group compatibility, operational simplicity, and the use of non-noble-metal catalysis. Automated microscale high-throughput experimentation encompassing 2880 reaction conditions, combined with computational analysis and quantitative modeling, was used to evaluate chemically motivated descriptors of reaction performance. The Cu-ligand coordination distance provided modest, model-dependent incremental predictive information, whereas the calculated free-energy descriptor associated with base-activated arylboronate formation showed no stable additional predictive gain within the present dataset. Mechanistic studies support a CuI/CuII/CuIII catalytic manifold involving photoinduced single-electron-transfer processes, providing insight into catalyst and condition effects in this C(sp2)-C(sp3) coupling platform.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7223212984",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "reaction-specific datasets machine learning catalyst generality underexplored catalysts",
+      "underexplored catalysts general structures machine learning reaction-specific datasets"
+    ],
+    "citation_count": 0,
+    "score": 12.244444444444445,
+    "tags": [
+      "catalysis",
+      "catalyst_descriptor",
+      "h2",
+      "high_throughput",
+      "photocatalysis",
+      "priority_journal"
+    ],
+    "takeaway": "Herein, we report a copper/photoredox catalytic system for the coupling of benzyl halides with arylboronic acids under ambient aerobic conditions, delivering up to 96% yield and enabling the synthesis of a key intermediate of Entrectinib.",
+    "innovation": "Herein, we report a copper/photoredox catalytic system for the coupling of benzyl halides with arylboronic acids under ambient aerobic conditions, delivering up to 96% yield and enabling the synthesis of a key intermediate of Entrectinib.",
+    "limitations": "Descriptor transfer depends on whether the proposed active-site model remains physically faithful in MOF node or defect environments. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Test whether active-site descriptors transfer to MOF nodes, defects, bimetallic sites, or local-field-controlled catalytic regimes. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Active-site descriptor or model-selection idea can transfer to MOF catalysis through metal-node, defect, bimetallic, or local-field descriptors.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Adapt active-site model-selection and descriptor mining to MOF metal nodes, defects, bimetallic sites, or local-field catalytic motifs."
+  },
+  {
+    "title": "Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements",
+    "authors": [
+      "Yuhao Wang",
+      "Yang Shao‐Horn",
+      "Ju Li",
+      "Weiran Zhang"
+    ],
+    "journal": "Advanced Energy Materials",
+    "publication_date": "2026-11-29",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/aenm.71878",
+    "url": "https://doi.org/10.1002/aenm.71878",
+    "abstract": "Solid‐state batteries offer enhanced safety and higher energy density. Despite remarkable advances in solid electrolytes, with ionic conductivities approaching those of liquid, their practical implementation remains hindered by interfacial instability, lithium penetration, mechanical degradation, and limited manufacturability. Unlike liquid systems, solid electrochemical materials contain numerous internal interfaces and structural heterogeneities. Among these, grain and particle boundaries are particularly influential. Rather than simple geometric discontinuities, these boundaries can evolve through kinetically controlled segregation, interfacial reactions, deformation, cracking, and phase growth into variable‐thickness boundary interphases (BIs). Many interfacial phenomena can therefore be reinterpreted as BIs. For example, cracking, lithium dendrites, and side reaction products can be understood as void/vapor, metal, and reaction‐product BIs, respectively. Consequently, BIs govern localized ion transport, electrochemical reactions, stress evolution, and battery degradation. While most naturally formed BIs impede ion transport and promote degradation, deliberately engineered BIs can instead enable rapid ion transport together with electrochemical and mechanical stabilization. In this review, we establish BI as a unified framework for understanding and engineering diverse interfaces in solid‐state batteries. By viewing BIs as dynamic interphases rather than passive structural features, this review provides a perspective for understanding and regulating localized processes that govern battery performance, reliability, and scalability.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7241662462",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 12.133333333333333,
+    "tags": [
+      "battery",
+      "electrocatalysis",
+      "electrolyte",
+      "h2",
+      "priority_journal",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "Solid‐state batteries offer enhanced safety and higher energy density.",
+    "innovation": "Solid‐state batteries offer enhanced safety and higher energy density.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  },
+  {
+    "title": "Assessing the Transferability of General-Purpose MachineLearning Interatomic Potentials for Heterogeneous Catalysis with HetCat26",
+    "authors": [
+      "Alexandre Peuch",
+      "Angus Whiteside",
+      "Giaan Kler-Young",
+      "Kaifeng Niu",
+      "Jinwoo Hwang",
+      "Manos Mavrikakis",
+      "Angelos Michaelides",
+      "Fabian Berger"
+    ],
+    "journal": "arXiv",
+    "publication_date": "2026-09-24",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2609.30621",
+    "url": "https://arxiv.org/abs/2609.30621",
+    "abstract": "Foundation machine learning interatomic potentials (MLIPs) promise near-density functional theory (DFT) accuracy across broad areas of chemistry and materials science. However, their performance in describing systems and processes relevant to heterogeneous catalysis remains underexplored. Here, we introduce HetCat26, a collection of benchmark tests designed to assess pre-trained MLIPs across key aspects of catalytic modeling, including surface energetics, metal-metal oxide interactions, adsorption, and catalytic reaction networks. Evaluating eighteen foundation models, we find that performance on existing general materials benchmarks is only weakly predictive of performance on HetCat26; transferability to heterogeneous catalysis cannot be inferred from these general benchmarks. Across the benchmark tests, current models describe surface energetics and, perhaps surprisingly, reaction barriers well, whereas larger errors are observed for adsorption, and DFT site preferences are often not reproduced. Three models, eSEN-30M-OAM, SevenNet-Omni-i12 and MACE-MH-1-OMAT, nevertheless achieve high accuracy across the properties evaluated. Beyond model benchmarking, HetCat26 highlights the importance of training data consistency: PBE and PBE+U calculations should not be mixed within a training set. Overall, we identify challenges limiting the transferability of current foundation MLIPs to heterogeneous catalysis and, more broadly, to chemical reactions at interfaces, providing guidance for the development of the next generation of foundation models.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7214608919",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "reaction-specific datasets machine learning catalyst generality underexplored catalysts"
+    ],
+    "citation_count": 1,
+    "score": 11.693147180559945,
+    "tags": [
+      "adsorption",
+      "catalysis",
+      "dft",
+      "equivariant_ml",
+      "foundation_model",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "ml",
+      "oxide"
+    ],
+    "takeaway": "Here, we introduce HetCat26, a collection of benchmark tests designed to assess pre-trained MLIPs across key aspects of catalytic modeling, including surface energetics, metal-metal oxide interactions, adsorption, and catalytic reaction networks.",
+    "innovation": "Here, we introduce HetCat26, a collection of benchmark tests designed to assess pre-trained MLIPs across key aspects of catalytic modeling, including surface energetics, metal-metal oxide interactions, adsorption, and catalytic reaction networks.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Data-driven dimensionless analysis of CO 2 conversion and plasma non-equilibrium in plasma-catalytic systems",
+    "authors": [
+      "Haoyue Liu",
+      "Yiming Yao",
+      "Daqian Zhu",
+      "Zeming Zhang",
+      "Yuhai Ding",
+      "Qingsong Cui",
+      "Chengze Wang",
+      "Shaohua Qin",
+      "Jie Pan"
+    ],
+    "journal": "Physica Scripta",
+    "publication_date": "2026-12-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.1088/1402-4896/aec9af",
+    "url": "https://doi.org/10.1088/1402-4896/aec9af",
+    "abstract": "Plasma-catalytic CO 2 conversion offers a promising approach to sustainable carbon utilization, yet the complex coupling of operating conditions, plasma non-equilibrium, and reaction kinetics makes it challenging to identify dominant parameter combinations and develop interpretable predictive relationships. In this work, a data-driven dimensionless analysis framework is developed to investigate CO 2 conversion and plasma non-equilibrium in two representative plasma-catalytic systems: CO 2 hydrogenation to methanol and dry reforming of methane. Based on datasets generated from zero-dimensional plasma kinetic simulations, the framework integrates adaptive dimensionless surrogate modeling, uncertainty quantification, active-subspace analysis, and explicit dimensionless correlation modeling to identify response-specific dominant dimensionless descriptors for CO 2 conversion and the electron-to-gas temperature ratio (T e / T g). The results demonstrate that the identified descriptors effectively reduce the coupled operating-parameter space to compact, dimensionally consistent coordinates, with the resulting explicit correlations achieving good predictive accuracy for both responses (R 2 > 0.87). Furthermore, analysis of key reaction pathways and cross-system comparison indicate that the two systems share common features in upstream plasma-energy regulation but exhibit reaction-specific downstream chemical-utilization pathways. This approach provides an interpretable, data-driven strategy for identifying response-specific dimensionless predictive relationships in complex plasma-catalytic systems, thereby supporting the analysis, optimization, and design of sustainable plasma-assisted CO 2 utilization processes.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7242156658",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-metal coupling active site descriptor machine learning single-atom catalysts"
+    ],
+    "citation_count": 0,
+    "score": 11.355555555555556,
+    "tags": [
+      "catalysis",
+      "h2",
+      "ml",
+      "reaction_dataset",
+      "surrogate_model",
+      "uncertainty"
+    ],
+    "takeaway": "Based on datasets generated from zero-dimensional plasma kinetic simulations, the framework integrates adaptive dimensionless surrogate modeling, uncertainty quantification, active-subspace analysis, and explicit dimensionless correlation modeling to identify response-specific dominant dimensionless descriptors for CO 2 conversion and the electron-to-gas temperature ratio (T e / T g).",
+    "innovation": "Based on datasets generated from zero-dimensional plasma kinetic simulations, the framework integrates adaptive dimensionless surrogate modeling, uncertainty quantification, active-subspace analysis, and explicit dimensionless correlation modeling to identify response-specific dominant dimensionless descriptors for CO 2 conversion and the electron-to-gas temperature ratio (T e / T g).",
+    "limitations": "Catalyst generality inferred from sparse historical reaction data can still reflect reporting bias and needs targeted validation. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Rebuild the workflow on MOF catalytic reaction families with explicit scaffold generality, reporting-bias, and validation splits. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Reaction-specific small-data workflow is useful for MOF catalysis if catalyst generality, literature bias, and scaffold validation are made explicit.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Adapt catalyst-generality scoring to MOF catalytic reaction families, biased literature data, and targeted experimental or DFT validation."
+  },
+  {
+    "title": "Physics-Informed Multiobjective Bayesian Optimization for Discovering High-Entropy Alloy Catalysts for CO2-to-CO Reduction",
+    "authors": [
+      "Seyed Mohsen Hosseini-Ardali",
+      "Ahmed Ragab",
+      "Ivo A. W. Filot",
+      "Martha White",
+      "Soumaya Yacout"
+    ],
+    "journal": "Journal of Chemical Theory and Computation",
+    "publication_date": "2026-12-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jctc.6c01102",
+    "url": "https://doi.org/10.1021/acs.jctc.6c01102",
+    "abstract": "The discovery of novel catalysts is critical for reducing carbon emissions and facilitating the transition to renewable energy. High-entropy alloys (HEAs) have emerged as promising catalysts for CO2 electroreduction due to their compositional flexibility, tunable surface structures, and potential to break conventional scaling relations. However, the vast design space and tendency toward surface segregation present significant challenges for rational catalyst discovery. Here, we present a unified, physics-informed computational framework that integrates graph neural network (GNN) surrogate modeling, Monte Carlo/Molecular Dynamics (MC/MD) simulations, and multiobjective Bayesian optimization (MOBO) to accelerate the discovery of high-performance and cost-effective HEA catalysts for CO2-to-CO conversion. The GNN model enables rapid and accurate prediction of adsorption energies across diverse alloy compositions, while MC/MD simulations explicitly capture surface segregation and realistic atomic configurations. Multiobjective optimization simultaneously targets catalytic activity, resistance to CO poisoning, and suppression of the hydrogen evolution reaction. The MOBO framework explores the Ag-Au-Cu-Pd-Pt composition space and identifies multiple candidate alloys that exhibit favorable CO2-activation, CO-desorption and HER suppression. A cost-aware extension of the optimization discovers cost-effective compositions without compromising catalytic performance, and thermodynamic stability analysis assesses the single-phase HEA formability. Overall, the proposed framework provides a general, data-efficient strategy for navigating complex multicomponent catalyst spaces and is readily extensible to other electrochemical reactions and material systems.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7250216099",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "electrocatalysis active-site descriptor machine learning structure activity relationship"
+    ],
+    "citation_count": 0,
+    "score": 11.155555555555555,
+    "tags": [
+      "active_learning",
+      "adsorption",
+      "alloy",
+      "catalysis",
+      "co2",
+      "electrocatalysis",
+      "gnn",
+      "h2",
+      "md",
+      "ml",
+      "physics_informed",
+      "separation",
+      "surrogate_model"
+    ],
+    "takeaway": "Here, we present a unified, physics-informed computational framework that integrates graph neural network (GNN) surrogate modeling, Monte Carlo/Molecular Dynamics (MC/MD) simulations, and multiobjective Bayesian optimization (MOBO) to accelerate the discovery of high-performance and cost-effective HEA catalysts for CO2-to-CO conversion.",
+    "innovation": "Here, we present a unified, physics-informed computational framework that integrates graph neural network (GNN) surrogate modeling, Monte Carlo/Molecular Dynamics (MC/MD) simulations, and multiobjective Bayesian optimization (MOBO) to accelerate the discovery of high-performance and cost-effective HEA catalysts for CO2-to-CO conversion.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Machine learning-guided tuning of coordination environment in tungsten single-atom catalysts for enhanced polysulfide conversion in Li–S batteries",
+    "authors": [
+      "Wenwu Zhang",
+      "Hailin Gong",
+      "Zijun Yang",
+      "Yan Dong",
+      "Jiayi Qin",
+      "Zelin Chen",
+      "Yang Wang",
+      "Haozhi Wang",
+      "Yida Deng"
+    ],
+    "journal": "Digital Discovery",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6dd00509h",
+    "url": "https://doi.org/10.1039/d6dd00509h",
+    "abstract": "A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7240235705",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "electrocatalysis active-site descriptor machine learning structure activity relationship"
+    ],
+    "citation_count": 0,
+    "score": 10.8,
+    "tags": [
+      "battery",
+      "catalysis",
+      "ml",
+      "symbolic_regression"
+    ],
+    "takeaway": "A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.",
+    "innovation": "A SISSO-derived descriptor links local coordination with activity, offering guidance for designing efficient Li–S battery cathode catalysts.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.",
+    "next_steps": "Add kinetics, explicit environment effects, and active-site reconstruction checks. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Potentially useful as a neighboring-method reference.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Machine learning and statistical models as decision-support tools in asymmetric catalysis: a perspective",
+    "authors": [
+      "Leon Ganser",
+      "Laura Ielo",
+      "Esther Heid",
+      "Katharina Bica"
+    ],
+    "journal": "Asymmetry",
+    "publication_date": "2026-12-08",
+    "year": 2026,
+    "doi": "https://doi.org/10.55092/asymmetry20260009",
+    "url": "https://doi.org/10.55092/asymmetry20260009",
+    "abstract": "Machine learning is increasingly discussed as a tool for asymmetric catalysis, yet its adoption in everyday catalyst development remains limited. A method-development campaign in asymmetric catalysis is a sequence of experimental decisions under uncertainty: which structural handle to vary, which experiment to run next, how to assess generality, and where the method ceases to be reliable. Each decision asks a different question of the model and therefore requires a different kind of data. We organize recent examples into decisions according to four aims: analysis, optimization, generality assessment, and boundary mapping. This framework shifts attention from model performance in isolation to whether a model changes experimental action. It also exposes a central data problem for asymmetric catalysis: useful models often require deliberately shaped data, including substrate diversity, data from uncertainty-guided experiments, and informative low-performing or failed reactions. More data or higher-throughput experimentation alone is therefore insufficient unless the generated record matches the decision being made. Treating data generation as part of reaction design may help make model-supported asymmetric catalysis more transferable, interpretable, and useful at the bench.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7248814441",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "catalyst machine learning sparse biased datasets reaction generality"
+    ],
+    "citation_count": 0,
+    "score": 10.733333333333334,
+    "tags": [
+      "catalysis",
+      "force_field",
+      "h2",
+      "ml",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "Machine learning is increasingly discussed as a tool for asymmetric catalysis, yet its adoption in everyday catalyst development remains limited.",
+    "innovation": "Machine learning is increasingly discussed as a tool for asymmetric catalysis, yet its adoption in everyday catalyst development remains limited.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Machine learning aided material design, A deterministic and bayesian algorithm fusion",
+    "authors": [
+      "Ioannis Kouroudis"
+    ],
+    "journal": "arXiv",
+    "publication_date": "2026-12-04",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2612.07096",
+    "url": "https://arxiv.org/abs/2612.07096",
+    "abstract": "This thesis is a publication-based dissertation. It represents a concise summary of the cumulative scientific outcome from articles which have already been published in international peer-reviewed journals. The introduction outlines the motivation and broader context of the work regarding previous scientific contributions on the ways machine learning can aid the discovery and understanding of novel materials, as well as their adoption in large scale operational conditions. The emphasis is given on uncertainty aware machine learning to operate as a surrogate, and robust optimization approaches to expedite the achievement of the desired goal. The methods section provides a summary of the developed concepts, methodologies and models for the surrogation of synthesis, molecular and real world properties. The article summaries and the corresponding cross-article discussion demonstrate the contribution of the cumulative scientific results to progress in the associated research field. Concluding, the perspectives section discusses how the presented methods and models could be extended",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7247340934",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "catalyst machine learning sparse biased datasets reaction generality"
+    ],
+    "citation_count": 0,
+    "score": 10.68888888888889,
+    "tags": [
+      "ml",
+      "review",
+      "uncertainty"
+    ],
+    "takeaway": "This thesis is a publication-based dissertation.",
+    "innovation": "This thesis is a publication-based dissertation.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  },
+  {
+    "title": "Electronic and spin-state origins of catalytic activity in single-atom-doped RuO 2 for Mg–CO 2 batteries",
+    "authors": [
+      "Satheesh Mani",
+      "Md Mahbubul Islam"
+    ],
+    "journal": "Industrial Chemistry and Materials",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6im00401f",
+    "url": "https://doi.org/10.1039/d6im00401f",
+    "abstract": "Dopant-specific spin and oxidation-state evolution controls Mg–CO 2 overpotential, distilled by SISSO into for rational single-atom catalyst design.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7237199653",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "electrocatalysis active-site descriptor machine learning structure activity relationship",
+      "metal-metal coupling active site descriptor machine learning single-atom catalysts"
+    ],
+    "citation_count": 0,
+    "score": 9.8,
+    "tags": [
+      "battery",
+      "catalysis",
+      "symbolic_regression"
+    ],
+    "takeaway": "Dopant-specific spin and oxidation-state evolution controls Mg–CO 2 overpotential, distilled by SISSO into for rational single-atom catalyst design.",
+    "innovation": "Dopant-specific spin and oxidation-state evolution controls Mg–CO 2 overpotential, distilled by SISSO into for rational single-atom catalyst design.",
+    "limitations": "Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.",
+    "next_steps": "Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Potentially useful as a neighboring-method reference.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Large Language Model-Assisted Development of Reliable Machine Learning Models for Hydrogen Evolution Reaction Catalysts",
+    "authors": [
+      "Lanxin Guo",
+      "Haoyu Yang",
+      "Chi‐Yang Li",
+      "Ahmed Badreldin",
+      "Shengyao Wang",
+      "Rebecca Eason",
+      "Ying Li",
+      "Qingsheng Wang"
+    ],
+    "journal": "ACS Sustainable Chemistry & Engineering",
+    "publication_date": "2026-09-28",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acssuschemeng.6c03296",
+    "url": "https://doi.org/10.1021/acssuschemeng.6c03296",
+    "abstract": "Reliable experimental datasets are essential for accelerating sustainable hydrogen production through data-driven electrocatalyst discovery. Large language models (LLMs) have enabled the rapid construction of such datasets by extracting catalytic features directly from unstructured scientific literature. However, the structural reliability of such datasets for machine learning (ML) applications remains poorly understood. In this work, the reliability of LLM-extracted datasets for hydrogen evolution reaction (HER) catalysts is systematically evaluated. It is shown that high feature-level extraction accuracy does not guarantee instance-level correctness when multiple catalyst features must be jointly valid, leading to multiplicative error propagation across data records. To address this challenge, a quality control (QC)-aware data construction framework is developed. When evaluated under an identical ML pipeline, the QC-refined dataset recovered approximately 83% of the achievable predictive performance improvement toward the manually curated golden dataset. The resulting QC-refined dataset further enables compositional performance mapping of HER catalysts, revealing activity trends across dopant–active phase combinations and providing insights that can help guide HER catalyst design.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7214635143",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "reaction-specific datasets machine learning catalyst generality underexplored catalysts"
+    ],
+    "citation_count": 0,
+    "score": 9.744444444444445,
+    "tags": [
+      "catalysis",
+      "foundation_model",
+      "h2",
+      "ml",
+      "uncertainty"
+    ],
+    "takeaway": "Reliable experimental datasets are essential for accelerating sustainable hydrogen production through data-driven electrocatalyst discovery.",
+    "innovation": "Reliable experimental datasets are essential for accelerating sustainable hydrogen production through data-driven electrocatalyst discovery.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "A Large Language Model-Driven Nanozyme Database Enables Machine Learning-Guided Discovery of Hydrolase Mimics",
+    "authors": [
+      "Jiang Du",
+      "Yihan Tang",
+      "Chenxin Zhu",
+      "Bing Jiang",
+      "Yunlei Chen",
+      "Bin Zhang",
+      "Hui Wei"
+    ],
+    "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "publication_date": "2026-12-01",
+    "year": 2026,
+    "doi": "https://doi.org/10.64898/2026.11.29.770096",
+    "url": "https://doi.org/10.64898/2026.11.29.770096",
+    "abstract": "Nanozymes are nanomaterials with enzyme-like catalytic activities that have attracted considerable research interest and accumulated massive literature results. However, given the highly heterogeneous and scattered nature of nanozyme data, the absence of a highly efficient, comprehensive, and sustainable data-extraction strategy to construct the universal large-scale nanozyme database has become a critical bottleneck, seriously limiting the data-driven rational design of nanozymes. Herein, a multi-turn-large language model (LLM) framework (termed Triple LLM) integrating prompt engineering with self-reflection/correction mechanisms is developed to achieve high performance in accuracy (0.906), recall (0.873), and scalability for complex heterogeneous data extraction. Subsequently, large-scale data extraction is performed to construct the nanozyme database, comprising nearly 70000 pieces of data entries from 3939 publications with sustainable update capability. Furthermore, machine learning (ML) models are developed for multi-label classification of seven enzyme-like types and, in particular, for regression of hydrolase-like activity, achieving high performance with an area under the receiver operating characteristic curve (AUC) of 0.95 and a coefficient of determination (R2) of 0.64, respectively, which demonstrates the availability and value of the database. SHapley Additive exPlanations (SHAP) analysis reveals the relationships captured by the models between features and enzyme-like activity. Finally, the optimized classification and regression models are applied for global screening of the database, recovering potential false-negative materials in the original data and identifying candidates for highly active hydrolase-like nanozymes. This study offers a generalizable strategy for extracting complex heterogeneous data from the literature to construct large-scale databases across different research domains, and demonstrates the potential of ML for data-driven rational design based on such databases.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7241971847",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 9.655555555555555,
+    "tags": [
+      "foundation_model",
+      "h2",
+      "high_throughput",
+      "ml",
+      "separation"
+    ],
+    "takeaway": "Nanozymes are nanomaterials with enzyme-like catalytic activities that have attracted considerable research interest and accumulated massive literature results.",
+    "innovation": "Nanozymes are nanomaterials with enzyme-like catalytic activities that have attracted considerable research interest and accumulated massive literature results.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "Uncertainty-Aware Retrospective Active Learning for Electrodeposited Fe-Co-Ni Oxygen Evolution Catalysts",
+    "authors": [
+      "Samuel Brhane Alemayohu",
+      "Andraž Stariha",
+      "Marjan Bele",
+      "Črtomir Donik",
+      "Irena Paulin",
+      "Jakob Starec Oman",
+      "Vid Pungerčar",
+      "Miha Osredkar",
+      "Nejc Hodnik",
+      "Ana Rebeka Kamšek",
+      "Luka Suhadolnik"
+    ],
+    "journal": "Journal of Materials Chemistry A",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6ta06613e",
+    "url": "https://doi.org/10.1039/d6ta06613e",
+    "abstract": "The development of efficient and stable oxygen evolution catalysts based on earth-abundant elements remains a challenge for scalable water electrolysis. A strong composition-property sensitivity and substantial variability in experiments challenge...",
+    "type": "article",
+    "source_id": "https://openalex.org/W7250267325",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "electrocatalysis active-site descriptor machine learning structure activity relationship",
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 9.6,
+    "tags": [
+      "active_learning",
+      "catalysis",
+      "uncertainty",
+      "water"
+    ],
+    "takeaway": "The development of efficient and stable oxygen evolution catalysts based on earth-abundant elements remains a challenge for scalable water electrolysis.",
+    "innovation": "The development of efficient and stable oxygen evolution catalysts based on earth-abundant elements remains a challenge for scalable water electrolysis.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use reaction-specific small-data learning as a template for MOF catalytic active-site or reaction-family datasets."
+  },
+  {
+    "title": "Descriptor-Based Pre-Training Improves Reaction Property Prediction",
+    "authors": [
+      "Akshat Shirish Zalte",
+      "Cheng FANG",
+      "Yiting Zheng",
+      "Essam Metwally",
+      "Alan G. Cheng",
+      "Alec Glisman",
+      "Hao‐Wei Pang"
+    ],
+    "journal": "ChemRxiv",
+    "publication_date": "2026-09-11",
+    "year": 2026,
+    "doi": "https://doi.org/10.26434/chemrxiv.15008692/v1",
+    "url": "https://doi.org/10.26434/chemrxiv.15008692/v1",
+    "abstract": "Pre-training graph neural networks on large unlabeled datasets has substantially improved molecular property prediction, yet pre-training approaches for reaction property prediction remain underexplored. We introduce CheMeleon-Rxn, a pre-trained reaction graph neural network that adapts the CheMeleon framework to condensed graphs of reaction (CGR) and demonstrates that descriptor-regression is an effective pre-training strategy for low-data reaction property prediction. An O(10M)-parameter D-MPNN encoder was pre-trained on ∼2 million reactions by regressing onto dense reaction descriptors pooled from classical molecular descriptors, then fine-tuned on small reaction property prediction datasets. Across regression tasks spanning gasphase activation energies, reaction enthalpies, experimental yields, and rate coefficients, CheMeleon-Rxn is best or statistically tied-for-best on seven of eight tasks. It outperforms the same encoder trained from scratch, as well as classical-descriptor, fingerprint, and pre-trained-fingerprint baselines. We further tested the pre-training strategy across various graph neural network architectures and found that its benefit holds for other edge-aware backbones such as GINE, and that it is robust to the choice of descriptor set, pooling operation, and other pre-training hyperparameters. We visualized and analyzed the CheMeleon-Rxn embeddings, which reveal chemically coherent structure in the learned reaction representation space. The CheMeleon-Rxn code has been released publicly (https://github.com/MSDLLCpapers/chemeleon-rxn) to encourage adoption and extension by the community. The model weights will be released upon publication.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7212293459",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "reaction-specific datasets machine learning catalyst generality underexplored catalysts"
+    ],
+    "citation_count": 0,
+    "score": 9.355555555555556,
+    "tags": [
+      "gnn",
+      "h2",
+      "ml",
+      "self_supervised",
+      "transfer_learning"
+    ],
+    "takeaway": "We introduce CheMeleon-Rxn, a pre-trained reaction graph neural network that adapts the CheMeleon framework to condensed graphs of reaction (CGR) and demonstrates that descriptor-regression is an effective pre-training strategy for low-data reaction property prediction.",
+    "innovation": "We introduce CheMeleon-Rxn, a pre-trained reaction graph neural network that adapts the CheMeleon framework to condensed graphs of reaction (CGR) and demonstrates that descriptor-regression is an effective pre-training strategy for low-data reaction property prediction.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties.",
+    "mof_relevance": "Pretraining or transfer-learning route is promising for MOF tasks with sparse labels or many related properties.",
+    "transfer_distance": "distant method analogy",
+    "mof_transfer_route": "Fine-tune or adapt the representation on sparse MOF labels such as flexibility, defects, guest response, or adsorption regimes."
+  },
+  {
+    "title": "Mechanistic and data-driven investigation of copper (II) removal from wastewater onto a cellulose nanocrystal–chitosan composite: DFT, soft computing, and Monte Carlo simulation",
+    "authors": [
+      "Banza Jean Claude",
+      "Vhahangwele Masindi",
+      "Georgina Calypso Kalogerakis"
+    ],
+    "journal": "Cleaner Water",
+    "publication_date": "2026-12-03",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.clwat.2026.100359",
+    "url": "https://doi.org/10.1016/j.clwat.2026.100359",
+    "abstract": "The production of sustainable and efficient adsorbents for the removal of heavy metals from industrial wastewater is still indispensable. In this study, Cu (II) adsorption onto a cellulose nanocrystal–chitosan (CNCs–CS) composite was studied using an integrated experimental, density functional theory (DFT), soft-computing, and Monte Carlo (MC) simulation approach. Fourier transform infrared spectroscopy (FTIR), Brunauer–Emmett–Teller (BET) analysis, and thermogravimetric analysis (TGA) were used to characterize the synthesized composite. The characterization results revealed the presence of hydroxyl and amino functional groups, better surface properties, and better residual mass retention after composite formation. Density functional theory (DFT) calculations revealed that the HOMO–LUMO energy gap of the CNCs–CS composite was lower than that of cellulose nanocrystals (5.21 eV) and chitosan (4.36 eV), indicating greater electronic responsiveness and possible interactions with Cu (II) ions. The adsorption capacity was predicted with the help of an artificial neural network as a function of the contact time, initial solution pH, initial concentration of Cu (II), and dosage of the adsorbent. The correlation coefficient of the developed predictive model was 0.986, and the root mean square error (RMSE) was 2.8089 mg/g, which indicated good agreement between the predicted and experimental responses. Monte Carlo simulations were then carried out to evaluate the variability in adsorption under various operating conditions. A mean adsorption capacity of 275.636 mg/g and a standard deviation of 76.583 mg/g were obtained from the simulation. Sensitivity analysis revealed that the contact time was the most significant parameter, and the response surfaces revealed that the adsorption conditions were favourable at intermediate pH values.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7242241148",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "single-atom catalysts active site descriptor machine learning data mining"
+    ],
+    "citation_count": 0,
+    "score": 9.177777777777779,
+    "tags": [
+      "adsorption",
+      "crystal",
+      "dft",
+      "h2",
+      "ml",
+      "uncertainty"
+    ],
+    "takeaway": "The production of sustainable and efficient adsorbents for the removal of heavy metals from industrial wastewater is still indispensable.",
+    "innovation": "The production of sustainable and efficient adsorbents for the removal of heavy metals from industrial wastewater is still indispensable.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Active-learning or uncertainty workflow could help decide which MOF DFT/MD/GCMC labels are worth generating next.",
+    "transfer_distance": "adjacent materials",
+    "mof_transfer_route": "Use uncertainty or acquisition logic to choose which MOF DFT, MD, or GCMC labels to compute next."
+  }
+]

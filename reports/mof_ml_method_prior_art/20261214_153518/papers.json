@@ -1,0 +1,616 @@
+[
+  {
+    "title": "Thermal transport in covalent organic frameworks and metal–organic frameworks",
+    "authors": [
+      "Austin M. Evans"
+    ],
+    "journal": "Chemical Science",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6sc06748d",
+    "url": "https://doi.org/10.1039/d6sc06748d",
+    "abstract": "Metal-organic frameworks (MOFs) and covalent organic frameworks (COFs) are porous, crystalline extended solids that can be engineered with molecular-level precision. While their permanent porosity and long-range periodicity have driven extensive research into their practical utility and fundamental characteristics, the structure-property relationships governing their thermal transport remain comparatively underdeveloped. This Perspective examines the current understanding of phonon-based heat transport in MOFs and COFs. We use this foundation to describe the observed structure-property trends in the thermal conductivity of reticular materials. We also discuss the pervasive impact of structural defects, grain boundaries, and crystal size, which generally suppress thermal conductivity. Additionally, we will survey how guest incorporation or structural polymorphism can lead to switchable thermal conductivity, which may be useful in directed thermal management applications. This Perspective is informed by recent high-throughput screening studies, which provide guidance on achieving ultra-high or ultra-low thermal conductivity and dynamically switching between these states in both MOFs and COFs. Finally, we outline future directions in reticular synthesis, advanced metrologies, and defect engineering necessary to bridge the gap between idealized single-crystal framework simulations and real-world morphologies for advanced thermal management applications.",
+    "type": "review",
+    "source_id": "https://openalex.org/W7242265012",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework foundation model deep learning materials"
+    ],
+    "citation_count": 0,
+    "score": 11.5,
+    "tags": [
+      "cof",
+      "crystal",
+      "h2",
+      "high_throughput",
+      "mof",
+      "porous_material",
+      "priority_journal",
+      "review"
+    ],
+    "takeaway": "This Perspective is informed by recent high-throughput screening studies, which provide guidance on achieving ultra-high or ultra-low thermal conductivity and dynamically switching between these states in both MOFs and COFs.",
+    "innovation": "This Perspective is informed by recent high-throughput screening studies, which provide guidance on achieving ultra-high or ultra-low thermal conductivity and dynamically switching between these states in both MOFs and COFs.",
+    "limitations": "Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Validate the method on a broader material set and compare against experimental observables.",
+    "mof_relevance": "Directly relevant to MOF work, but likely less novel for this transfer-focused profile.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enhanced Sampling Simulations",
+    "authors": [
+      "Dhananjay",
+      "Nishtha Sharma",
+      "Tarak Karmakar"
+    ],
+    "journal": "The Journal of Physical Chemistry Letters",
+    "publication_date": "2026-12-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jpclett.6c03194",
+    "url": "https://doi.org/10.1021/acs.jpclett.6c03194",
+    "abstract": "Metal-organic frameworks (MOFs) with open metal sites are promising heterogeneous catalysts, but the atomistic and dynamic details that govern their reactivity are difficult to access experimentally due to spatiotemporal resolution limits. Computational studies, predominantly gas-phase density functional theory (DFT) calculations, have been used to study MOF-catalyzed reactions, but typically rely on reduced cluster models of the metal center that neglect confinement effects or treat the framework as rigid during the reaction, limiting realistic modeling of catalysis at finite temperature. Here, we investigate, as a prototypical reaction, CO2 hydrogenation inside Ni-MOF-74 using machine learning interatomic potential-based molecular dynamics and on-the-fly probability-based enhanced sampling (OPES) simulations, which provide the underlying free energy for the CO2 hydrogenation reaction in a flexible MOF. Guided by prior studies of Lewis-pair-functionalized MOFs, we consider a pathway in which H2 is activated prior to CO2 reduction. OPES simulations show that H2 undergoes heterolytic dissociation at the Ni-O site with a free energy barrier of ∼14 kcal mol-1, forming a proton and hydride species. Subsequent hydrogenation of CO2 to HCOOH proceeds via a concerted mechanism, involving simultaneous hydride and proton transfer through a single transition state with a relatively low activation barrier of ∼6 kcal mol-1. These results demonstrate that explicit treatment of framework flexibility and finite-temperature sampling is important to accurately capture reaction mechanisms and energetics in porous catalysts. Our integrated MLIP-OPES approach provides a generalizable computational framework for studying complex chemical transformations under confinement in MOFs and related framework materials.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7213347186",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework machine learned interatomic potential molecular dynamics"
+    ],
+    "citation_count": 1,
+    "score": 11.148702736115501,
+    "tags": [
+      "catalysis",
+      "co2",
+      "dft",
+      "h2",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "mof",
+      "separation"
+    ],
+    "takeaway": "Metal-organic frameworks (MOFs) with open metal sites are promising heterogeneous catalysts, but the atomistic and dynamic details that govern their reactivity are difficult to access experimentally due to spatiotemporal resolution limits.",
+    "innovation": "Metal-organic frameworks (MOFs) with open metal sites are promising heterogeneous catalysts, but the atomistic and dynamic details that govern their reactivity are difficult to access experimentally due to spatiotemporal resolution limits.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Data Infrastructure and Inverse Design in Metal‐Organic Framework‑Based Energy Storage Materials",
+    "authors": [
+      "Qixian Huang",
+      "Guoqiang Yuan",
+      "Shu Jiang",
+      "Jie Liu",
+      "Qianli Ma",
+      "Tingting Lv",
+      "Huan Pang"
+    ],
+    "journal": "The Chemical Record",
+    "publication_date": "2026-11-25",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/tcr.70279",
+    "url": "https://doi.org/10.1002/tcr.70279",
+    "abstract": "The integration of artificial intelligence (AI) and metal-organic frameworks (MOFs) is driving the shift of energy storage material research from trial-and-error screening to on-demand creation. This article systematically reviews the latest advancements in data infrastructure (including structural descriptors, text representations, and knowledge graphs) and inverse design methods, and summarizes typical applications of AI in the fields of gas storage and electrochemical energy storage. Traditional screening methods can only optimize within predefined spaces and are unable to create truly unknown structures. Inverse design, powered by generative models, is gradually achieving an inverse mapping from target properties to target structures. Finally, key challenges for moving from theory to practice are discussed, including synthesizability assessment, real‑condition adaptation, and closed‑loop validation with self‑driving labs. The goal is to provide a theoretical reference for intelligent materials design.",
+    "type": "review",
+    "source_id": "https://openalex.org/W7240037313",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework symbolic regression descriptor discovery machine learning"
+    ],
+    "citation_count": 0,
+    "score": 10.788888888888888,
+    "tags": [
+      "electrocatalysis",
+      "generative_model",
+      "high_throughput",
+      "mof",
+      "review"
+    ],
+    "takeaway": "This article systematically reviews the latest advancements in data infrastructure (including structural descriptors, text representations, and knowledge graphs) and inverse design methods, and summarizes typical applications of AI in the fields of gas storage and electrochemical energy storage.",
+    "innovation": "This article systematically reviews the latest advancements in data infrastructure (including structural descriptors, text representations, and knowledge graphs) and inverse design methods, and summarizes typical applications of AI in the fields of gas storage and electrochemical energy storage.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Design strategies and practical challenges of metal organic framework derived carbon electrocatalysts for rechargeable zinc air batteries",
+    "authors": [
+      "Mustapha Balarabe Idris",
+      "Habu Abba",
+      "Mohammed Zaharaddeen Musa",
+      "Bhekie B. Mamba",
+      "Xolile Godfrey Fuku"
+    ],
+    "journal": "Discover Electrochemistry",
+    "publication_date": "2026-12-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s44373-026-00191-6",
+    "url": "https://doi.org/10.1007/s44373-026-00191-6",
+    "abstract": "Rechargeable zinc-air batteries (ZABs) have emerged as promising next-generation energy-storage systems owing to their high theoretical energy density, low cost, environmental benignity, and intrinsic safety. However, their practical implementation remains severely limited by the sluggish kinetics of the oxygen reduction reaction (ORR) and the oxygen evolution reaction (OER), which lead to large overpotentials, poor round-trip efficiency, and limited cycling stability. In recent years, metal-organic framework (MOF)-derived carbon electrocatalysts have attracted significant attention as efficient bifunctional catalysts because of their tunable compositions, high surface areas, controllable porosity, and ability to generate atomically dispersed active sites within conductive carbon frameworks. This review provides a comprehensive analysis of the design strategies governing MOF-derived carbon electrocatalysts for rechargeable ZABs, with particular emphasis on the relationships among active-site chemistry, electronic structure modulation, interfacial engineering, and catalytic performance. The fundamental mechanisms of ORR and OER in alkaline media are first discussed, highlighting adsorption energetics, scaling relationships, and kinetic limitations associated with oxygen intermediates. Subsequently, recent advances in metal-nitrogen-carbon (M-N x) active-site engineering, heteroatom doping, and hybridisation with conductive carbon nanomaterials are systematically evaluated to elucidate their roles in regulating charge transfer, intermediate adsorption, and mass transport. In addition, this review critically examines several unresolved challenges in the field, including ambiguity in active-site identification, inconsistent benchmarking protocols, limited mechanistic understanding, scalability concerns, and insufficient integration between catalyst design and practical device engineering. Finally, emerging directions involving operando characterisation, single-atom and dual-atom catalysts, defect engineering, and scalable synthesis approaches are discussed to provide insights into the rational development of high-performance electrocatalysts for practical ZAB applications.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7250006703",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework catalysis reaction-specific dataset machine learning active site descriptor"
+    ],
+    "citation_count": 0,
+    "score": 9.944444444444445,
+    "tags": [
+      "adsorption",
+      "battery",
+      "catalysis",
+      "force_field",
+      "high_throughput",
+      "mof",
+      "porous_material",
+      "review"
+    ],
+    "takeaway": "Rechargeable zinc-air batteries (ZABs) have emerged as promising next-generation energy-storage systems owing to their high theoretical energy density, low cost, environmental benignity, and intrinsic safety.",
+    "innovation": "Rechargeable zinc-air batteries (ZABs) have emerged as promising next-generation energy-storage systems owing to their high theoretical energy density, low cost, environmental benignity, and intrinsic safety.",
+    "limitations": "Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility. Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Directly relevant to MOF work, but likely less novel for this transfer-focused profile.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential",
+    "authors": [
+      "Sunghyun Yoon",
+      "Juhwan Noh",
+      "Yongchul G. Chung"
+    ],
+    "journal": "arXiv",
+    "publication_date": "2026-12-04",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2612.07458",
+    "url": "https://arxiv.org/abs/2612.07458",
+    "abstract": "Hydrophobicity determines whether metal-organic frameworks (MOFs) suit gas separation under humid conditions or water harvesting. It is commonly characterized by the Henry's constant of water ($K_\\mathrm{H}$), simulated for each structure. Machine learning is faster, but most models omit the framework-water electrostatics. We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$. On 2,674 experimental MOFs without open metal sites, in five-fold cross-validation with duplicate structures grouped, CMoNet reached an area under the receiver operating characteristic curve (ROC-AUC) of 0.88, compared with 0.84 for PMTransformer and CGCNN, 0.75 for MOFormer, and 0.79 for a descriptor-based random forest. The charges helped through the grid: adding the electrostatic grid to the crystal graph raised the ROC-AUC by 0.02 to 0.03, a grid marking only the accessible points lowered it, and the charges in the graph added 0.01 without the grid and nothing with it. As a prescreening filter taking approximately 1 s per structure, CMoNet discarded a fifth of the candidates while keeping 94% of the hydrophobic MOFs, and approximately half while keeping 90% of the hydrophilic MOFs. On MOFs first deposited after 2018, every model was 0.08 to 0.15 lower in ROC-AUC than on held-out older MOFs. Without grouping, test MOFs with duplicates in training reached the ROC-AUC obtained from the duplicate labels alone, so duplicates need to be grouped before splitting.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7247604268",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework machine learned interatomic potential molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 9.88888888888889,
+    "tags": [
+      "crystal",
+      "gnn",
+      "h2",
+      "high_throughput",
+      "ml",
+      "mof",
+      "multimodal",
+      "physics_informed",
+      "separation",
+      "water"
+    ],
+    "takeaway": "We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$.",
+    "innovation": "We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "An interpretable CatBoost–Grey Wolf Optimizer framework for cross-study modeling of COF/MOF photocatalytic pesticide degradation",
+    "authors": [
+      "Mostafa Khajeh",
+      "Mansour Ghaffari‐Moghaddam"
+    ],
+    "journal": "Next Materials",
+    "publication_date": "2026-11-16",
+    "year": 2026,
+    "doi": "https://doi.org/10.1016/j.nxmate.2026.104070",
+    "url": "https://doi.org/10.1016/j.nxmate.2026.104070",
+    "abstract": "Covalent organic frameworks and metal-organic frameworks have been proposed as effective photocatalysts for the degradation of pesticides, yet large variations in catalyst chemistry, reaction conditions, and reporting within and across individual research articles have thus far precluded the development of universal, quantitative design rules. Herein, a harmonized dataset is collected and curated for 644 records published across eight peer-reviewed studies for a selection of 29 experimental condition-catalyst material combinations (18 parent framework designs, nine pesticides and one binary pesticide mixture) and supplemented with structure-derived molecular descriptors for the pesticides. A gradient-boosting CatBoost regression model is trained, guided by the Grey Wolf Optimizer tuning algorithm, for the prediction of normalized residual concentration of the target pollutant (C/C 0 ) as a function of operating parameters and catalyst-level features. The refined model gives a pooled out-of-fold R 2 of 0.939 (RMSE = 0.073, MAE = 0.045) under repeated random five-fold cross-validation, which reflects interpolation along the degradation curves of the compiled experiments. However, when entire experiments are held out, R 2 drops to 0.670 (RMSE = 0.171). Leave-one-catalyst-out and leave-one-study-out validation did not outperform a training-mean baseline overall (pooled R² = −1.14 and −0.53), so prediction for unseen catalysts is not supported. Shapley additive explanation analysis reveals that treatment time, oxidant/additive usage conditions, and solution pH are paramount explanatory factors, whereas pollutant molecular descriptors play a comparatively minor role. An auxiliary catalyst-ranking model that includes catalyst identity reproduces four within-study catalyst contrasts that are part of its training data, but these contrasts are not recovered when the studies are held out. Symbolic regression yields a single-variable hyperbolic expression of irradiation time that is equivalent to a conventional second-order-type kinetic form and adds no predictive information beyond it. Overall, the model provides an interpretable analysis of the compiled dataset and may help formulate hypotheses for further experiments, whereas prediction or optimization beyond the studied experimental systems requires additional data and independent validation.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7234052717",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework symbolic regression descriptor discovery machine learning"
+    ],
+    "citation_count": 0,
+    "score": 9.68888888888889,
+    "tags": [
+      "catalysis",
+      "cof",
+      "h2",
+      "mof",
+      "photocatalysis",
+      "review",
+      "symbolic_regression"
+    ],
+    "takeaway": "Herein, a harmonized dataset is collected and curated for 644 records published across eight peer-reviewed studies for a selection of 29 experimental condition-catalyst material combinations (18 parent framework designs, nine pesticides and one binary pesticide mixture) and supplemented with structure-derived molecular descriptors for the pesticides.",
+    "innovation": "Herein, a harmonized dataset is collected and curated for 644 records published across eight peer-reviewed studies for a selection of 29 experimental condition-catalyst material combinations (18 parent framework designs, nine pesticides and one binary pesticide mixture) and supplemented with structure-derived molecular descriptors for the pesticides.",
+    "limitations": "Catalytic conclusions are likely thermodynamics-heavy unless kinetics or explicit environment are included.",
+    "next_steps": "Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Fine-tuning universal machine-learning interatomic potentials for adsorption isotherms",
+    "authors": [
+      "Nancy Semwal",
+      "Utkarsh Bhardwaj",
+      "Manoj Kumar Warrier"
+    ],
+    "journal": "arXiv",
+    "publication_date": "2026-12-03",
+    "year": 2026,
+    "doi": "https://doi.org/10.48550/arxiv.2612.05566",
+    "url": "https://arxiv.org/abs/2612.05566",
+    "abstract": "Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature. Grand-canonical Monte Carlo simulations are an established method for obtaining adsorption properties of MOFs and recently, machine-learning interatomic potentials (MLIPs) have been aiming to bring first-principles energetics to these simulations at a fraction of the cost. Universal MLIPs are trained on broad, diverse chemistry and their pretrained weights already encode transferable physics, but none is specialised to a given system. Fine-tuning pretrained models is a proven machine learning practice for improving accuracy in a specific domain with less data and compute when compared with training from scratch. In this work, we fine-tune the foundational models UMA-S and UMA-M on a Density Functional Theory (DFT) dataset for CO$_2$ in Mg-MOF-74 and evaluate their energies, forces and adsorption predictions. Fine-tuning substantially reduces interaction-energy and adsorbate-force errors for both models, improves agreement with experimental uptake, and brings the predicted heat of adsorption closer to experiment. Both models capture Mg-MOF-74's signature open metal sites which are the driver behind its exemplary low-pressure uptake. To assess the amount of reference data needed to achieve these improvements, we fine-tune UMA-S on nested subsets of different sizes spanning a range of CO$_2$ loadings. These subsets recover much of the improvement in adsorption predictions using fewer trajectories than the full dataset. The proposed methodology once again demonstrates the efficacy of targeted fine tuning and can be extended to more such host-guest pairs.",
+    "type": "preprint",
+    "source_id": "https://openalex.org/W7242615922",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework machine learned interatomic potential molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 9.377777777777778,
+    "tags": [
+      "adsorption",
+      "dft",
+      "foundation_model",
+      "h2",
+      "interatomic_potential",
+      "ml",
+      "mof",
+      "separation",
+      "transfer_learning"
+    ],
+    "takeaway": "Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature.",
+    "innovation": "Metal-organic frameworks (MOFs) offer chemically tuneable pores for gas adsorption, and Mg-MOF-74 stands out for one of the highest room-temperature CO$_2$ uptakes in the literature.",
+    "limitations": "Pretraining benefits may fade for underrepresented MOF metal nodes, defects, or guest-loaded structures. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Fine-tune on MOF datasets and test whether transfer helps scarce labels such as flexibility, defects, or guest response. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "The representation defines the evidence: a descriptor grammar for chemically auditable MOF adsorption machine learning",
+    "authors": [
+      "Hosein Alimardani",
+      "Shayan Abaei",
+      "Fatemeh Masoudi",
+      "Mehrdad Asgari"
+    ],
+    "journal": "Journal of Materials Chemistry A",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6ta06884g",
+    "url": "https://doi.org/10.1039/d6ta06884g",
+    "abstract": "A descriptor grammar for MOF adsorption machine learning reveals how structural representation influences prediction accuracy, ranking stability and candidate selection, enabling more chemically auditable screening.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7169546597",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework graph neural network property prediction",
+      "metal-organic framework uncertainty quantification out-of-distribution machine learning"
+    ],
+    "citation_count": 0,
+    "score": 9.0,
+    "tags": [
+      "adsorption",
+      "high_throughput",
+      "ml",
+      "mof"
+    ],
+    "takeaway": "A descriptor grammar for MOF adsorption machine learning reveals how structural representation influences prediction accuracy, ranking stability and candidate selection, enabling more chemically auditable screening.",
+    "innovation": "A descriptor grammar for MOF adsorption machine learning reveals how structural representation influences prediction accuracy, ranking stability and candidate selection, enabling more chemically auditable screening.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Directly relevant to MOF work, but likely less novel for this transfer-focused profile.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "A Machine-Learned Interatomic Potential Free-Energy Surface for the First Step of MIL-101(Cr) Secondary Building Unit Formation",
+    "authors": [
+      "Orlando A. Mendible-Barreto",
+      "Yamil Javier Colon"
+    ],
+    "journal": "Materials Advances",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6ma01471b",
+    "url": "https://doi.org/10.1039/d6ma01471b",
+    "abstract": "Metal-organic framework (MOF) self-assembly mechanisms remain poorly characterized because ab initio molecular dynamics (AIMD) are accurate but too computationally expensive to converge the free-energy surfaces (FES) that govern secondary building...",
+    "type": "article",
+    "source_id": "https://openalex.org/W7215123433",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework foundation model deep learning materials",
+      "metal-organic framework graph neural network property prediction",
+      "metal-organic framework machine learned interatomic potential molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 9.0,
+    "tags": [
+      "dft",
+      "interatomic_potential",
+      "md",
+      "mof"
+    ],
+    "takeaway": "Metal-organic framework (MOF) self-assembly mechanisms remain poorly characterized because ab initio molecular dynamics (AIMD) are accurate but too computationally expensive to converge the free-energy surfaces (FES) that govern secondary building...",
+    "innovation": "Metal-organic framework (MOF) self-assembly mechanisms remain poorly characterized because ab initio molecular dynamics (AIMD) are accurate but too computationally expensive to converge the free-energy surfaces (FES) that govern secondary building...",
+    "limitations": "Abstract-level evidence is promising, but validation breadth is unclear without reading the full paper.",
+    "next_steps": "Extend training to guest-loaded, distorted, and diffusion-transition configurations.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Computational Investigation of Nanoporous Materials for Environmental Sustainability Applications",
+    "authors": [
+      "Jierui Zhang"
+    ],
+    "journal": "UNSWorks (University of New South Wales, Sydney, Australia)",
+    "publication_date": "2026-12-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.26190/unsworks/32948",
+    "url": "http://hdl.handle.net/1959.4/109410",
+    "abstract": "Metal-organic frameworks (MOFs) are highly porous crystalline materials that have been used in many sustainability applications. They are constructed of metal nodes and organic linkers, and their properties can be tuned by varying the node-linker combinations, linker functionality and defect chemistry. This thesis uses computational tools to unveil structure-property relationships for MOFs in the context of different applications: UiO-66 for clean water technologies and H8-BINOL for green analytical chemistry. We studied pristine, functionalized, and defective UiO-66 for atmospheric water harvesting. Force field models were developed for classical molecular dynamics (MD) simulations of UiO-66 and its functionalized and defective forms. The pristine and defective μ3-OH show preferential water-binding across all variants, which drives hydration of tetrahedral and defective pores. Significant water uptake occurs when water clusters form in octahedral pores, coinciding with the adsorption step observed in experimental isotherms. Functional groups and defects promote water clustering at lower relative humidity, while defects also increase water capacity through larger cavities without reducing water diffusivity. The UiO-66 force field models were then extended to study Pb(II) removal from water. In pristine UiO-66, no Pb(II)-MOF interactions were observed. In defective MOFs, OH-/H2O capped defects coordinate Pb(II) and lower the octahedral-tetrahedral pore energy boundary barrier, resulting in greater pore accessibility and adsorption capacity. Then we studied MOFs with chiral recognition properties that are relevant to green analytical chemistry applications. We focus on recent experimental findings showing that H8-BINOL MOFs demonstrate chiral selectivity towards (L)-aspartic acid dimethyl ester. To examine the origin of such selectivity, machine-learned interatomic potentials benchmarked against ab initio data were used to perform MD modeling. Our results show that such selectivity is driven by additional guest-host hydrogen bonds and dispersion interactions. Overall, this thesis demonstrates the application of computational tools to provide fundamental insights into how functionalization, defects, and the pore environment govern host-guest interactions that affect macroscopic properties observed in experiments. These insights are critical for the rational design of advanced porous materials for sustainable environmental and analytical applications.",
+    "type": "dissertation",
+    "source_id": "https://openalex.org/W7249382610",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework machine learned interatomic potential molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 8.944444444444445,
+    "tags": [
+      "adsorption",
+      "crystal",
+      "dft",
+      "force_field",
+      "h2",
+      "high_throughput",
+      "interatomic_potential",
+      "md",
+      "mof",
+      "porous_material",
+      "separation",
+      "water"
+    ],
+    "takeaway": "Metal-organic frameworks (MOFs) are highly porous crystalline materials that have been used in many sustainability applications.",
+    "innovation": "Metal-organic frameworks (MOFs) are highly porous crystalline materials that have been used in many sustainability applications.",
+    "limitations": "Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Extend training to guest-loaded, distorted, and diffusion-transition configurations.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Adsorption-based Hydrogen Storage with Metal-Organic Frameworks using Deep Learning and Monte Carlo Simulation",
+    "authors": [
+      "Yuting Bai"
+    ],
+    "journal": "Curtin University Research Data Collection",
+    "publication_date": "2026-12-03",
+    "year": 2026,
+    "doi": "https://doi.org/10.25917/curtin.35200717",
+    "url": "https://doi.org/10.25917/curtin.35200717.v1",
+    "abstract": "Safe, efficient, and economical hydrogen storage remains a major barrier to achieving a carbonneutral energy system. Metal–organic frameworks (MOFs) offer substantial promise due to their adjustable porosity and high surface areas, but the vast design space renders exhaustive molecular simulations impractical. Here, a hybrid deep-learning framework was introduced that leverages multi-level structural descriptors—including geometric descriptors, atomic-level structural information, and crystallographic features—to predict hydrogen uptake in MOFs. The training set comprises 10,736 experimentally synthesised MOFs, while hydrogen storage capacities were obtained from Grand-Canonical Monte Carlo (GCMC) simulations. Three neural architectures were benchmarked: a multilayer perceptron (MLP), a Transformer, and an edge-free MEGNet—a simplified variant that omits edge features. All three models performed comparably, with high prediction accuracy across gravimetric and volumetric capacities under both pressure-swing and temperature–pressure-swing conditions. The multi-target edge-free MEGNet, which predicts all four storage metrics simultaneously (mean R² = 0.95, MAE = 1.11), was used for screening. Applying this model to 137,953 hypothetical MOFs (hMOFs) identified 630 candidates exceeding 50g H₂/L (77 K/100 bar to 160 K/5 bar), with all predictions completed within five minutes. Analysis of the top-performing structures reveals that multinuclear Zn clusters, aromatic carboxylate linkers, nitrogen incorporation, and selective halogen functionalization are key features associated with high hydrogen uptake. These findings demonstrate that multi-level structural descriptors support both rapid computational screening and structural analysis of candidate MOFs, prioritising them for further simulation and experimental evaluation.",
+    "type": "dissertation",
+    "source_id": "https://openalex.org/W7242538766",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework machine learned interatomic potential molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 8.877777777777778,
+    "tags": [
+      "adsorption",
+      "crystal",
+      "gcmc",
+      "gnn",
+      "h2",
+      "high_throughput",
+      "ml",
+      "mof",
+      "porous_material"
+    ],
+    "takeaway": "Here, a hybrid deep-learning framework was introduced that leverages multi-level structural descriptors—including geometric descriptors, atomic-level structural information, and crystallographic features—to predict hydrogen uptake in MOFs.",
+    "innovation": "Here, a hybrid deep-learning framework was introduced that leverages multi-level structural descriptors—including geometric descriptors, atomic-level structural information, and crystallographic features—to predict hydrogen uptake in MOFs.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Reliable methane storage screening and inverse design of metal organic frameworks under distribution shift",
+    "authors": [
+      "Safiul Haque Chowdhury",
+      "Rakib Ahammed Diptho",
+      "Pial Ghosh"
+    ],
+    "journal": "Discover Artificial Intelligence",
+    "publication_date": "2026-10-31",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s44163-026-02574-5",
+    "url": "https://doi.org/10.1007/s44163-026-02574-5",
+    "abstract": "Adsorbed natural gas storage in metal-organic frameworks (MOFs) is a leading route to energy-dense methane storage, but the design space is too large for exhaustive simulation. We study the methane deliverable (working) capacity across a public database of 252,353 frameworks described by 14 geometric and 148 chemical descriptors, with uptake from grand canonical Monte Carlo simulation at 5.8 and 65 bar. The database is 97.58% computationally enumerated and 2.42% derived from experimentally reported crystal structures, a composition that shapes every result. A gradient boosting regressor reaches $$R^{2}=0.9963$$ (MAE 0.329 mmol/g) under a random split. Accuracy degrades only modestly under eight structure-aware protocols (topology-grouped $$R^{2}=0.9877$$), but training on enumerated frameworks and testing on experimental ones reduces the Spearman correlation from 0.998 to 0.879. Ablation shows 14 geometric descriptors alone recover $$R^{2}=0.9903$$ under a grouped split, so the chemical descriptors buy mainly ranking quality. Split-conformal intervals attain nominal marginal coverage (90.1 and 95.1%) but only 74.7% in the top capacity percentile, and 54.8−87.3% when a whole library is held out. Mondrian and shift-weighted variants restore near-nominal coverage within a fixed split. Reporting all three engineering units together, no framework meets the 263 cm 3 (STP) cm −3 volumetric target, while 1405 (0.56%) exceed 0.5 g g −1. Benchmarked against direct screening, descriptor-space optimisation falls short: ranking recovers the 57.9 mmol/g record holder in a top-ten shortlist, whereas optimise-then-retrieve returns 17.7−28.8 mmol/g and none of the true top ten. Candidates are database-enumerated; no experimental validation is reported.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7225019846",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework symbolic regression descriptor discovery machine learning"
+    ],
+    "citation_count": 0,
+    "score": 8.511111111111111,
+    "tags": [
+      "adsorption",
+      "crystal",
+      "gcmc",
+      "generative_model",
+      "h2",
+      "high_throughput",
+      "mof"
+    ],
+    "takeaway": "We study the methane deliverable (working) capacity across a public database of 252,353 frameworks described by 14 geometric and 148 chemical descriptors, with uptake from grand canonical Monte Carlo simulation at 5.8 and 65 bar.",
+    "innovation": "We study the methane deliverable (working) capacity across a public database of 252,353 frameworks described by 14 geometric and 148 chemical descriptors, with uptake from grand canonical Monte Carlo simulation at 5.8 and 65 bar.",
+    "limitations": "Generative candidates may need explicit topology, charge-balance, and synthesizability constraints before MOF transfer. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Recast the generator with MOF topology, linker-node compatibility, charge, and synthetic-accessibility constraints. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs)",
+    "authors": [
+      "Ashiat Bakare",
+      "Etinosa Osaro",
+      "Krishnendu Mukherjee",
+      "Zhongyu Cheng",
+      "Alexander William Dowling",
+      "Yamil Javier Colon"
+    ],
+    "journal": "Digital Discovery",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6dd00631k",
+    "url": "https://doi.org/10.1039/d6dd00631k",
+    "abstract": "Metal-organic frameworks (MOFs) are strong candidates for adsorption-based processes that are important for achieving global sustainable energy demands. The vast chemical and structural diversity of MOFs makes laboratory screening prohibitive,...",
+    "type": "article",
+    "source_id": "https://openalex.org/W7250257912",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework active learning Bayesian optimization materials discovery",
+      "metal-organic framework foundation model deep learning materials",
+      "metal-organic framework transfer learning self-supervised property prediction"
+    ],
+    "citation_count": 0,
+    "score": 8.0,
+    "tags": [
+      "active_learning",
+      "adsorption",
+      "high_throughput",
+      "mof"
+    ],
+    "takeaway": "Metal-organic frameworks (MOFs) are strong candidates for adsorption-based processes that are important for achieving global sustainable energy demands.",
+    "innovation": "Metal-organic frameworks (MOFs) are strong candidates for adsorption-based processes that are important for achieving global sustainable energy demands.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Stability‐Aware Structural Cleaning of Metal–Organic Frameworks for Reliable Molecular Simulation and High‐Throughput Screening",
+    "authors": [
+      "Guobin Zhao",
+      "Kairui Liang",
+      "Xiaoyan Li"
+    ],
+    "journal": "Advanced Functional Materials",
+    "publication_date": "2026-12-09",
+    "year": 2026,
+    "doi": "https://doi.org/10.1002/adfm.80156",
+    "url": "https://doi.org/10.1002/adfm.80156",
+    "abstract": "Residual solvents in experimentally reported metal–organic framework (MOF) structures can block pores, alter metal coordination environments, and distort predicted adsorption properties, whereas indiscriminate solvent removal may generate unstable or unrealistic frameworks. Here, we develop a stability‐aware structural post‐processing strategy integrating two complementary modules. The first is a graph neural network (GNN)‐based tool for solvent removal, termed GTsR, which identifies and removes free solvents or both free and bonded solvents at the atomic level. The corresponding models achieved test‐set area under the receiver operating characteristic curve (ROC–AUC) values of 0.9993 and 0.9970, respectively. The second module uses a random forest (RF) model to assess framework stability after desolvation, achieving a test‐set ROC–AUC of 0.8911. Benchmarking and representative cases show that GTsR can process disordered solvents, coordinated species, and charge‐balancing ions that are difficult to handle using predefined chemical rules. Large‐scale structural analyses and molecular simulations further reveal substantial effects of residual solvents on pore geometry, water affinity, CO 2 /N 2 selectivity, and open‐metal‐site exposure. The integrated GTsR–RF strategy therefore generates stability‐aware, computation‐ready MOF structures for reliable molecular simulation and high‐throughput screening.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7171382088",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework graph neural network property prediction",
+      "metal-organic framework machine learned interatomic potential molecular dynamics"
+    ],
+    "citation_count": 0,
+    "score": 7.944444444444445,
+    "tags": [
+      "adsorption",
+      "gnn",
+      "h2",
+      "high_throughput",
+      "ml",
+      "mof",
+      "separation",
+      "water"
+    ],
+    "takeaway": "Here, we develop a stability‐aware structural post‐processing strategy integrating two complementary modules.",
+    "innovation": "Here, we develop a stability‐aware structural post‐processing strategy integrating two complementary modules.",
+    "limitations": "Representation gains depend on whether periodicity, long-range electrostatics, and porous-framework topology are handled. Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Benchmark node/linker-aware periodic graphs against generic crystal representations on MOF properties. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Polyetheramine grafted zirconium metal organic frameworks for superior clay swelling inhibition",
+    "authors": [
+      "Mohammed Jamal Awl",
+      "Elaf Fadhil Salih",
+      "Gonay Nadhim Rashid",
+      "Pshtiwan T. Jaf",
+      "Ahmed Rafiq AlBajalan",
+      "Samim Sherzod"
+    ],
+    "journal": "Discover Nano",
+    "publication_date": "2026-12-12",
+    "year": 2026,
+    "doi": "https://doi.org/10.1186/s11671-026-05204-2",
+    "url": "https://doi.org/10.1186/s11671-026-05204-2",
+    "abstract": "Wellbore instability in water-sensitive shale formations remains a critical operational challenge, demanding high-performance inhibitors that avoid the environmental and logistical penalties of bulk commodity salts. This study engineered and evaluated a polyetheramine-grafted zirconium metal-organic framework (PGZ-MOF) to suppress clay swelling and stabilize water-based drilling fluids at ultra-low dosages. The nanocomposite was synthesized via a solvothermal route followed by two-step covalent modification with cyanuric chloride and Jeffamine M-600. Its inhibitory mechanism and fluidic performance were systematically evaluated through linear swelling, dynamic hot-rolling, rheological, and filtration testing. At an optimal dosage of 500 ppm, PGZ-MOF suppressed 24-hour bentonite linear swelling to 11.2% and achieved 89.3% shale cuttings recovery at 105 °C, thereby outperforming the 3 wt% KCl benchmark. While this potent inhibition naturally increases free-water drainage in simple, unformulated clay dispersions due to particle aggregation, the introduction of PGZ-MOF into fully formulated polymeric and barite-weighted drilling fluids synergistically reduced HPHT filtration volume and filter-cake permeability without degrading rheological stability after 16 h of aging at 120 °C. In conclusion, the multiscale mechanism of electrostatic anchoring and steric pore-plugging positions PGZ-MOF as a highly efficient nanoscale alternative to traditional shale inhibitors, supported by illustrative technoeconomic modeling projecting substantial operational savings.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7250708877",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework foundation model deep learning materials"
+    ],
+    "citation_count": 0,
+    "score": 6.977777777777778,
+    "tags": [
+      "h2",
+      "high_throughput",
+      "mof",
+      "polymer"
+    ],
+    "takeaway": "Wellbore instability in water-sensitive shale formations remains a critical operational challenge, demanding high-performance inhibitors that avoid the environmental and logistical penalties of bulk commodity salts.",
+    "innovation": "Wellbore instability in water-sensitive shale formations remains a critical operational challenge, demanding high-performance inhibitors that avoid the environmental and logistical penalties of bulk commodity salts.",
+    "limitations": "Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Validate the method on a broader material set and compare against experimental observables.",
+    "mof_relevance": "Directly relevant to MOF work, but likely less novel for this transfer-focused profile.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  }
+]

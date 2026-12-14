@@ -1,0 +1,40 @@
+{
+  "report_path": "/home/runner/work/mof-literature-tool/mof-literature-tool/reports/method_transfer_novelty/20261214_153411/report.md",
+  "counts": {
+    "fresh": 9,
+    "prior_art": 21,
+    "recent_active": 22
+  },
+  "top_ideas": [
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Strength of Interlayer Metal–Metal Coupling as Key Active Site Configuration and Atomic Descriptor for Single-Atom Catalysts",
+      "candidate_source": "Reaction/catalyst ML transfer",
+      "transfer_distance": "adjacent materials"
+    },
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Physics-based molecular fingerprints from spectral graph theory provide efficient geometry-aware measures of chemical similarity",
+      "candidate_source": "Reaction/catalyst ML transfer",
+      "transfer_distance": "distant method analogy"
+    },
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Toward a Spin‐Magnetic Genome in Water Oxidation Catalysis: A Review",
+      "candidate_source": "Reaction/catalyst ML transfer",
+      "transfer_distance": "adjacent materials"
+    },
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Microscale high-throughput screening-assisted discovery of a photo/copper dual catalytic system for benzylic C(sp 2)–C(sp 3) Suzuki–Miyaura coupling: data mining and mechanistic insights",
+      "candidate_source": "Reaction/catalyst ML transfer",
+      "transfer_distance": "adjacent materials"
+    },
+    {
+      "status": "Fresh MOF transfer candidate",
+      "title": "Boundary Interphases in Solid‐State Batteries: From Structural Defects to Design Elements",
+      "candidate_source": "Cross-material ML transfer",
+      "transfer_distance": "distant method analogy"
+    }
+  ]
+}

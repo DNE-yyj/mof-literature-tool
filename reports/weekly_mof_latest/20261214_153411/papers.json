@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Concerted, Facile CO2 Hydrogenation in Ni-MOF-74 Revealed by Machine Learning Interatomic Potential-Based Enhanced Sampling Simulations",
+    "authors": [
+      "Dhananjay",
+      "Nishtha Sharma",
+      "Tarak Karmakar"
+    ],
+    "journal": "The Journal of Physical Chemistry Letters",
+    "publication_date": "2026-12-10",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.jpclett.6c03194",
+    "url": "https://doi.org/10.1021/acs.jpclett.6c03194",
+    "abstract": "Metal-organic frameworks (MOFs) with open metal sites are promising heterogeneous catalysts, but the atomistic and dynamic details that govern their reactivity are difficult to access experimentally due to spatiotemporal resolution limits. Computational studies, predominantly gas-phase density functional theory (DFT) calculations, have been used to study MOF-catalyzed reactions, but typically rely on reduced cluster models of the metal center that neglect confinement effects or treat the framework as rigid during the reaction, limiting realistic modeling of catalysis at finite temperature. Here, we investigate, as a prototypical reaction, CO2 hydrogenation inside Ni-MOF-74 using machine learning interatomic potential-based molecular dynamics and on-the-fly probability-based enhanced sampling (OPES) simulations, which provide the underlying free energy for the CO2 hydrogenation reaction in a flexible MOF. Guided by prior studies of Lewis-pair-functionalized MOFs, we consider a pathway in which H2 is activated prior to CO2 reduction. OPES simulations show that H2 undergoes heterolytic dissociation at the Ni-O site with a free energy barrier of ∼14 kcal mol-1, forming a proton and hydride species. Subsequent hydrogenation of CO2 to HCOOH proceeds via a concerted mechanism, involving simultaneous hydride and proton transfer through a single transition state with a relatively low activation barrier of ∼6 kcal mol-1. These results demonstrate that explicit treatment of framework flexibility and finite-temperature sampling is important to accurately capture reaction mechanisms and energetics in porous catalysts. Our integrated MLIP-OPES approach provides a generalizable computational framework for studying complex chemical transformations under confinement in MOFs and related framework materials.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7213347186",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework interatomic potential molecular dynamics adsorption"
+    ],
+    "citation_count": 1,
+    "score": 14.148702736115501,
+    "tags": [
+      "catalysis",
+      "co2",
+      "dft",
+      "h2",
+      "interatomic_potential",
+      "md",
+      "ml",
+      "mof",
+      "separation"
+    ],
+    "takeaway": "Metal-organic frameworks (MOFs) with open metal sites are promising heterogeneous catalysts, but the atomistic and dynamic details that govern their reactivity are difficult to access experimentally due to spatiotemporal resolution limits.",
+    "innovation": "Metal-organic frameworks (MOFs) with open metal sites are promising heterogeneous catalysts, but the atomistic and dynamic details that govern their reactivity are difficult to access experimentally due to spatiotemporal resolution limits.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Add kinetics, explicit environment effects, and active-site reconstruction checks.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "The representation defines the evidence: a descriptor grammar for chemically auditable MOF adsorption machine learning",
+    "authors": [
+      "Hosein Alimardani",
+      "Shayan Abaei",
+      "Fatemeh Masoudi",
+      "Mehrdad Asgari"
+    ],
+    "journal": "Journal of Materials Chemistry A",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6ta06884g",
+    "url": "https://doi.org/10.1039/d6ta06884g",
+    "abstract": "A descriptor grammar for MOF adsorption machine learning reveals how structural representation influences prediction accuracy, ranking stability and candidate selection, enabling more chemically auditable screening.",
+    "type": "article",
+    "source_id": "https://openalex.org/W7169546597",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework water adsorption diffusion machine learning"
+    ],
+    "citation_count": 0,
+    "score": 10.0,
+    "tags": [
+      "adsorption",
+      "high_throughput",
+      "ml",
+      "mof"
+    ],
+    "takeaway": "A descriptor grammar for MOF adsorption machine learning reveals how structural representation influences prediction accuracy, ranking stability and candidate selection, enabling more chemically auditable screening.",
+    "innovation": "A descriptor grammar for MOF adsorption machine learning reveals how structural representation influences prediction accuracy, ranking stability and candidate selection, enabling more chemically auditable screening.",
+    "limitations": "Likely sensitive to training-set coverage and transferability across chemistries. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Test humid or multicomponent conditions and connect material metrics to process-level targets. Benchmark uncertainty and out-of-domain behavior before broad screening claims.",
+    "mof_relevance": "Directly relevant to MOF work, but likely less novel for this transfer-focused profile.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  },
+  {
+    "title": "Gaussian Process Transfer Active Learning for Data-Efficient Gas Mixtures Adsorption Predictions in Metal Organic Frameworks (MOFs)",
+    "authors": [
+      "Ashiat Bakare",
+      "Etinosa Osaro",
+      "Krishnendu Mukherjee",
+      "Zhongyu Cheng",
+      "Alexander William Dowling",
+      "Yamil Javier Colon"
+    ],
+    "journal": "Digital Discovery",
+    "publication_date": "2027-01-01",
+    "year": 2027,
+    "doi": "https://doi.org/10.1039/d6dd00631k",
+    "url": "https://doi.org/10.1039/d6dd00631k",
+    "abstract": "Metal-organic frameworks (MOFs) are strong candidates for adsorption-based processes that are important for achieving global sustainable energy demands. The vast chemical and structural diversity of MOFs makes laboratory screening prohibitive,...",
+    "type": "article",
+    "source_id": "https://openalex.org/W7250257912",
+    "sources": [
+      "openalex"
+    ],
+    "queries": [
+      "metal-organic framework catalysis machine learning density functional theory"
+    ],
+    "citation_count": 0,
+    "score": 9.0,
+    "tags": [
+      "active_learning",
+      "adsorption",
+      "high_throughput",
+      "mof"
+    ],
+    "takeaway": "Metal-organic frameworks (MOFs) are strong candidates for adsorption-based processes that are important for achieving global sustainable energy demands.",
+    "innovation": "Metal-organic frameworks (MOFs) are strong candidates for adsorption-based processes that are important for achieving global sustainable energy demands.",
+    "limitations": "Acquisition functions and uncertainty estimates may be poorly calibrated outside the original chemistry domain. Screening conclusions may depend on idealized structures, force fields, and missing defects/flexibility.",
+    "next_steps": "Use uncertainty-aware active learning to choose MOF calculations that probe new nodes, linkers, and guest-loaded states. Test humid or multicomponent conditions and connect material metrics to process-level targets.",
+    "mof_relevance": "Already in the MOF literature; keep it only if the method adds a new representation, label space, or uncertainty/active-learning angle.",
+    "transfer_distance": "direct MOF",
+    "mof_transfer_route": "Use as direct MOF prior art or a benchmark for a more specific MOF task."
+  }
+]
